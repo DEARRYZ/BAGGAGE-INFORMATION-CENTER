@@ -479,6 +479,17 @@ body.adm-on #wdock{bottom:calc(66px + env(safe-area-inset-bottom,0px))}
 .em-r{display:flex;align-items:center;gap:8px;padding:4px 2px;border-bottom:1px dashed var(--line);transition:background-color .2s}.em-r:last-child{border:0}.em-r input{width:18px;height:18px;min-height:0!important;flex:none;accent-color:var(--pri2)}.em-r.ok{background:rgba(22,163,74,.18)}
 .em-a{flex:1;min-width:0;font-family:ui-monospace,Menlo,monospace;font-size:13.5px;color:var(--pri2);cursor:pointer;overflow-wrap:anywhere}.em-a:hover{text-decoration:underline}.em-r small{color:var(--mut);flex:none;max-width:36%}
 @media(max-width:700px){.em .row{flex-wrap:wrap}.em .row select{flex:1 1 100%}.em-list{max-height:240px}}
+
+
+/* v1.11.0 feedback + roadmap inbox */
+.pd-h{cursor:grab;touch-action:none;user-select:none;padding:2px 6px;color:var(--mut);font-size:15px;line-height:1}.pd-h:hover{color:var(--pri2)}.pd-hh{font-weight:800}.pd-src{opacity:.4}
+.pd-ghost{position:fixed;z-index:300;pointer-events:none;transform:translate(-50%,-130%);background:var(--pri2);color:#fff;border-radius:14px;padding:4px 12px;font-size:13px;box-shadow:0 8px 22px rgba(0,0,0,.4);max-width:80vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rm-d.over{border-color:var(--pri2);background:rgba(14,111,192,.16)}
+.rm-in{border:1px solid var(--line);border-radius:14px;padding:10px;margin:8px 0 4px;background:var(--soft)}.rm-ih{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}.rm-il{max-height:230px;overflow:auto;display:flex;flex-direction:column;gap:6px}
+.rm-ic{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line);border-radius:11px;padding:8px;background:var(--card)}.rm-ia{display:flex;flex-direction:column;gap:4px;flex:none}.rm-ia .btn{min-height:0;padding:2px 9px;font-size:12px}.rm-fx{font-size:13px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
+.rm-ths{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}.rm-th{width:54px;height:54px;border-radius:8px;object-fit:cover;border:1px solid var(--line);cursor:zoom-in;background:var(--soft);display:flex;align-items:center;justify-content:center}
+.rm-lk{border:1px dashed var(--pri2);border-radius:10px;padding:8px 10px;margin-top:8px;font-size:13px}
+@media(max-width:700px){.rm-ic{flex-wrap:wrap}.rm-ia{flex-direction:row;width:100%;justify-content:flex-end}}
 /* v1.9.1 temporary files: select, bulk actions, preview */
 .tmp-sel{position:absolute;top:10px;left:10px;z-index:2;background:rgba(255,255,255,.92);border-radius:7px;padding:3px 4px;line-height:0;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25)}.tmp-sel input{width:18px;height:18px;min-height:0!important;margin:0;accent-color:var(--pri2)}
 .tmpc{position:relative;transition:box-shadow .12s,border-color .12s}.tmpc.sel{border-color:var(--pri2);box-shadow:0 0 0 2px var(--pri2)}.tmp-t{cursor:zoom-in}.tmp-nm{cursor:pointer}.tmp-nm:hover{text-decoration:underline}
@@ -687,7 +698,7 @@ tbody tr.jrow-due{background:color-mix(in srgb,#f0a000 16%,var(--card))}tbody tr
 </div></header><div id="bellPanel" hidden></div>
 <nav class="bar" id="nav"></nav>
 <main id="main"></main>
-<div id="toolFab"><div id="optMenu" hidden><button class="om-i" data-om="admin"><span id="om-ai">🔐</span><div><b id="om-at">Administrator</b><small id="om-as">Log in to edit or delete content</small></div></button><button class="om-i adm" data-om="custom"><span>🛠</span><div><b>Customize home</b><small>Move, resize and edit home cards &amp; widgets</small></div></button><button class="om-i adm" data-om="data"><span>💾</span><div><b>Data &amp; backup</b><small>Export / import backup, reset templates</small></div></button><button class="om-i adm" data-om="rename"><span>🏷️</span><div><b>Rename sections</b><small>Change the names of the main sections</small></div></button><button class="om-i adm" data-om="roadmap"><span>🗓</span><div><b>Update roadmap</b><small>Calendar of planned updates (admin only)</small></div></button><button class="om-i" data-om="lock"><span>🔒</span><div><b>Icons are locked in place</b><small>Tap to allow moving the tools / settings icons</small></div></button></div><div id="toolMenu" hidden><button class="om-i" data-tm="reduce"><span>🗜</span><div><b>Reduce file size</b><small>Make PDF &amp; images smaller</small></div></button><button class="om-i" data-tm="convert"><span>🔄</span><div><b>Convert files</b><small>PNG ⇄ JPG ⇄ PDF · combine into one PDF</small></div></button><button class="om-i" data-tm="paging"><span>🪧</span><div><b>Paging sign</b><small>A4 landscape sign for delayed-bag passengers</small></div></button><button class="om-i" data-tm="temp"><span>🗂</span><div><b>Temporary files</b><small id="tm-sub">Kept for 2 days · synced in the cloud</small></div></button></div><button id="gearBtn" class="fabb" title="Options" aria-label="Open options menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="toolBtn" class="fabb" title="File tools — reduce, convert, temporary files" aria-label="Open file tools menu"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M12 9v7m-3-3 3 3 3-3"/></svg></button></div>
+<div id="toolFab"><div id="optMenu" hidden><button class="om-i" data-om="admin"><span id="om-ai">🔐</span><div><b id="om-at">Administrator</b><small id="om-as">Log in to edit or delete content</small></div></button><button class="om-i adm" data-om="custom"><span>🛠</span><div><b>Customize home</b><small>Move, resize and edit home cards &amp; widgets</small></div></button><button class="om-i adm" data-om="data"><span>💾</span><div><b>Data &amp; backup</b><small>Export / import backup, reset templates</small></div></button><button class="om-i adm" data-om="rename"><span>🏷️</span><div><b>Rename sections</b><small>Change the names of the main sections</small></div></button><button class="om-i" data-om="feedback"><span>🐞</span><div><b>Report a bug / suggest</b><small>Tell the administrator — add a photo</small></div></button><button class="om-i adm" data-om="roadmap"><span>🗓</span><div><b>Update roadmap</b><small>Calendar of planned updates (admin only)</small></div></button><button class="om-i" data-om="lock"><span>🔒</span><div><b>Icons are locked in place</b><small>Tap to allow moving the tools / settings icons</small></div></button></div><div id="toolMenu" hidden><button class="om-i" data-tm="reduce"><span>🗜</span><div><b>Reduce file size</b><small>Make PDF &amp; images smaller</small></div></button><button class="om-i" data-tm="convert"><span>🔄</span><div><b>Convert files</b><small>PNG ⇄ JPG ⇄ PDF · combine into one PDF</small></div></button><button class="om-i" data-tm="paging"><span>🪧</span><div><b>Paging sign</b><small>A4 landscape sign for delayed-bag passengers</small></div></button><button class="om-i" data-tm="temp"><span>🗂</span><div><b>Temporary files</b><small id="tm-sub">Kept for 2 days · synced in the cloud</small></div></button></div><button id="gearBtn" class="fabb" title="Options" aria-label="Open options menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="toolBtn" class="fabb" title="File tools — reduce, convert, temporary files" aria-label="Open file tools menu"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M12 9v7m-3-3 3 3 3-3"/></svg></button></div>
 <footer class="pub">Published by Kongkit C.</footer>
 <footer class="ver"><button class="btn sm" id="verBtn">v<span id="verNum"></span> · Update history</button></footer>
 
@@ -695,7 +706,7 @@ tbody tr.jrow-due{background:color-mix(in srgb,#f0a000 16%,var(--card))}tbody tr
 /* ============ CONFIG ============ */
 const VERSION="1.11.0";
 const CHANGELOG=[
- {v:"1.11.0",d:"2026-11-24",items:["⏱ Administrator mode: the auto log-out time can now be set to 5 – 60 minutes (⚙ › Administrator mode › Auto log-out).","🔎 Advance Search Bar now finds airline documents by their attached file names, airline system users (system name and user ID, with a Copy button — never the password) and the entries of your own Airline Hub tabs.","✨ Assistant can look up airline system users: “qr system”, “amadeus user id”. System names and user IDs are shown on a card with copy buttons; passwords are never sent to the AI."/*CL1110*/]},
+ {v:"1.11.0",d:"2026-11-24",items:["⏱ Administrator mode: the auto log-out time can now be set to 5 – 60 minutes (⚙ › Administrator mode › Auto log-out).","🔎 Advance Search Bar now finds airline documents by their attached file names, airline system users (system name and user ID, with a Copy button — never the password) and the entries of your own Airline Hub tabs.","✨ Assistant can look up airline system users: “qr system”, “amadeus user id”. System names and user IDs are shown on a card with copy buttons; passwords are never sent to the AI.","🐞💡 New “Report a bug / suggest” in the ⚙ menu (for everyone): send a bug report or a feature suggestion with up to 3 photos. The administrator sees them in the Update roadmap’s 📥 Inbox and can drag them onto a day of the calendar (or tap ＋ Roadmap) to plan the fix or update; the status follows the plan (Planned → Done) and senders can see it."/*CL1110*/]},
  {v:"1.10.8",d:"2026-11-23",items:["✉️ Email Templates: the Pre-draft recipients and the Draft / Push to Outlook feature were discontinued and removed.","New in every template: ✉ Airline e-mails — search the template’s airline (or 🔎 all airlines) by station, staff name or address, then tap an address to copy it, Copy all per group, or tick several and Copy selected. It uses the ; / , separator you chose in the e-mail directory."]},
  {v:"1.10.7",d:"2026-11-22",items:["✉️ Email Templates: the recipients (To / CC) now sit right under the template and the normal 📧 Draft in Outlook button pushes everything together — recipients, subject and content (the button shows “To 2 · CC 1”). The separate Pre-draft button is gone; use ＋ Add recipients (opens by itself the first time) and ✎ Edit subject & content when you need them.","Fixed: CC was not filled in Outlook. Drafts now use Outlook’s mail-handler link format, which carries To and CC; the old direct-link style stays as an alternative in the list.","New option “📋 My already-open Outlook tab — copy & paste (no new tab)” with a paste helper (To, CC, Subject, Body one tap each), and a Paste helper / Copy To / Copy CC safety net after every push. A browser may isolate the Outlook tab and open a new one anyway; the paste option never opens a tab."]},
  {v:"1.10.6",d:"2026-11-22",items:["✍ Email Templates › Pre-draft (To / CC): open any template and press ✍ Pre-draft. Pick an airline (the template’s airline is chosen for you) and drag its station / staff e-mails — by the ⠿ handle, works on phones too — into To or CC, or just tap an address (CC button for CC; ＋ To all / ＋ CC all per group). Type or paste extra addresses, edit the subject and content, then ↗ Push to Outlook: the draft opens with the recipients filled in, in your reusable Outlook tab. Recipients are remembered per template; Copy To / Copy CC and Clear are included."]},
@@ -794,7 +805,7 @@ let SV=0;
 function save(){SV++;try{localStorage.setItem(LS,JSON.stringify(DB))}catch(e){}}
 DB=load()||{};
 DB.templates=DB.templates||JSON.parse(JSON.stringify(SEED));
-DB.phone=DB.phone||[];DB.office=DB.office||[];DB.sorting=DB.sorting||[];DB.emaildir=DB.emaildir||[];DB.policy=DB.policy||[];DB.telex=DB.telex||JSON.parse(JSON.stringify(TELEX_SEED));DB.home=DB.home||JSON.parse(JSON.stringify(HOME_SEED));DB.docs=DB.docs||[];DB.settings=DB.settings||[];DB.notices=DB.notices||[];DB.airdata=DB.airdata||[];DB.briefings=DB.briefings||[];DB.ui=DB.ui||{lang:"en"};
+DB.phone=DB.phone||[];DB.office=DB.office||[];DB.sorting=DB.sorting||[];DB.emaildir=DB.emaildir||[];DB.policy=DB.policy||[];DB.telex=DB.telex||JSON.parse(JSON.stringify(TELEX_SEED));DB.home=DB.home||JSON.parse(JSON.stringify(HOME_SEED));DB.docs=DB.docs||[];DB.settings=DB.settings||[];DB.notices=DB.notices||[];DB.airdata=DB.airdata||[];DB.briefings=DB.briefings||[];DB.feedback=DB.feedback||[];DB.ui=DB.ui||{lang:"en"};
 applySectionNames();
 save();
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -1421,7 +1432,7 @@ function mountLog(root,cfg){
 }
 
 /* ============ DATA LAYER + FIREBASE SYNC ============ */
-const COLS=["templates","phone","office","sorting","emaildir","policy","telex","home","docs","settings","notices","airdata","briefings"];
+const COLS=["templates","phone","office","sorting","emaildir","policy","telex","home","docs","settings","notices","airdata","briefings","feedback"];
 const FB_CFG={apiKey:"AIzaSyBl1SJ5VovqKTe7DkOExqs-385ubRSkNO0",authDomain:"baggage-service-information.firebaseapp.com",projectId:"baggage-service-information",storageBucket:"baggage-service-information.firebasestorage.app",messagingSenderId:"252352402486",appId:"1:252352402486:web:dacbb1b299363fe25cb497",measurementId:"G-7DF8RXQ33V"};
 const FB_VER="10.12.2";
 let fdb=null;const CLOUD={state:"connecting",msg:""},seen={},smeta={};
@@ -1430,7 +1441,7 @@ function normalize(){DB.templates.forEach(t=>{if(t.ord==null)t.ord=parseInt(Stri
 normalize();
 function cloudErr(e){CLOUD.err=e?.code||String(e);setCloud("error",CLOUD.err)}
 function putItem(col,o){o=clean(o);const i=DB[col].findIndex(x=>x.id===o.id);if(i>=0)DB[col][i]=o;else DB[col].push(o);save();refreshAll();if(fdb)fdb.collection(col).doc(o.id).set(o).catch(cloudErr)}
-function delItem(col,id){if(["templates","emaildir","policy","telex","home","docs","settings","notices","airdata"].includes(col)&&!(typeof ADM!=="undefined"&&ADM.on)){toast("Administrator login required");return}DB[col]=DB[col].filter(x=>x.id!==id);save();refreshAll();if(fdb)fdb.collection(col).doc(id).delete().catch(cloudErr)}
+function delItem(col,id){if(["templates","emaildir","policy","telex","home","docs","settings","notices","airdata","feedback"].includes(col)&&!(typeof ADM!=="undefined"&&ADM.on)){toast("Administrator login required");return}DB[col]=DB[col].filter(x=>x.id!==id);save();refreshAll();if(fdb)fdb.collection(col).doc(id).delete().catch(cloudErr)}
 function batchOps(ops){if(!fdb)return;for(let i=0;i<ops.length;i+=400){const b=fdb.batch();ops.slice(i,i+400).forEach(o=>{const r=fdb.collection(o.col).doc(o.id);o.data?b.set(r,o.data):b.delete(r)});b.commit().catch(cloudErr)}}
 function replaceAll(d){const ops=[];COLS.forEach(c=>{const nw=(d[c]||[]).map(clean);DB[c].forEach(x=>{if(!nw.some(y=>y.id===x.id))ops.push({col:c,id:x.id})});nw.forEach(x=>ops.push({col:c,id:x.id,data:x}));DB[c]=nw});normalize();save();batchOps(ops);render()}
 function resetTemplates(){const sd=clean(SEED),ops=[];DB.templates.forEach(x=>{if(!sd.some(y=>y.id===x.id))ops.push({col:"templates",id:x.id})});sd.forEach(x=>ops.push({col:"templates",id:x.id,data:x}));DB.templates=sd;normalize();save();batchOps(ops);render()}
@@ -4372,43 +4383,105 @@ const _admAi=admApply;admApply=function(){_admAi();aiGate()};
 const RM_ST=[["plan","Planned","#2563eb"],["wip","In progress","#d97706"],["done","Done","#16a34a"],["drop","Dropped","#6b7280"]];
 const rmItems=()=>{const d=DB.settings.find(x=>x.id==="roadmap");return d&&Array.isArray(d.items)?d.items:[]};
 const rmSave=l=>putItem("settings",{id:"roadmap",items:l});
+/* ============ 🐞 BUG REPORTS & 💡 SUGGESTIONS (everyone can send · the administrator plans them in the roadmap) ============ */
+const FB_ST={new:["New","#2563eb"],planned:["Planned","#d97706"],done:["Done","#16a34a"],rejected:["Not planned","#6b7280"]};
+const fbNew=()=>DB.feedback.filter(f=>f.status==="new").length;
+async function fbCompress(file){
+  if(!/^image\//.test(file.type))return file;
+  try{const bm=await createImageBitmap(file,{imageOrientation:"from-image"}),k=Math.min(1,1400/Math.max(bm.width,bm.height)),c=document.createElement("canvas");c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0,c.width,c.height);
+    const bl=await canvasBlob(c,"image/jpeg",.82);return new File([bl],file.name.replace(/\.[^.]+$/,"")+".jpg",{type:"image/jpeg"})}catch(e){return file}}
+function openFeedback(){
+  let kind="bug",files=[];
+  modal(`<div class="mhead"><div><h3>🐞 Report a bug · 💡 Suggest</h3><span class="hint">It goes straight to the administrator’s update roadmap</span></div><button class="btn sm x" data-close>✕</button></div>
+   <div class="segc" id="fb-k" style="margin-top:8px"><button data-k="bug" class="on">🐞 Bug report</button><button data-k="idea">💡 Feature suggestion</button></div>
+   <div class="fg" style="margin-top:8px"><div class="full"><label>Title *</label><input id="fb-t" maxlength="120" placeholder="Short summary"></div>
+   <div class="full"><label id="fb-xl">What happened? *</label><textarea id="fb-x" rows="5" placeholder="Steps, what you expected, what you saw…"></textarea></div>
+   <div class="full"><label>Photos <span style="font-weight:400;text-transform:none">(optional · up to 3)</span></label><div id="fb-f" class="bb-files"></div><div><button class="btn sm" id="fb-add" type="button">📷 Add photo</button><input id="fb-file" type="file" accept="image/*" multiple hidden></div></div>
+   <div class="full"><label>From (optional)</label><input id="fb-n" maxlength="40" placeholder="your name / shift"></div></div>
+   <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" data-close>Cancel</button><button class="btn pri" id="fb-s" type="button">✔ Send</button></div>
+   <div id="fb-mine" style="margin-top:14px"></div>`,(bg,close)=>{
+    const $b=s=>$(s,bg);$b("#fb-n").value=lsGet(BELL_FROM,"");
+    const drawF=()=>{$b("#fb-f").innerHTML=files.map((f,i)=>`<span class="bb-fc new" title="${esc(f.name)}">🖼 <b>${esc(f.name.length>24?f.name.slice(0,22)+"…":f.name)}</b> <small>${fmtSize(f.size)}</small><button type="button" data-fx="${i}" aria-label="Remove">✕</button></span>`).join("")||`<span class="hint">No photo attached</span>`};
+    const drawM=()=>{const mine=DB.feedback.filter(f=>f.dev===devId()).sort((a,b)=>b.ts.localeCompare(a.ts)).slice(0,6);
+      $b("#fb-mine").innerHTML=mine.length?`<div class="lbl">Your recent reports</div>`+mine.map(f=>{const st=FB_ST[f.status]||FB_ST.new;return `<div class="rm-i"><span class="rm-dot" style="background:${st[1]}"></span><div style="flex:1;min-width:0"><b>${f.kind==="bug"?"🐞":"💡"} ${esc(f.title)}</b><div class="crumb">${esc(fmt(f.ts))} · ${st[0]}${(f.files||[]).length?` · 📎 ${f.files.length}`:""}</div></div></div>`}).join(""):""};
+    drawF();drawM();
+    $b("#fb-k").addEventListener("click",e=>{const k=e.target.closest("[data-k]");if(!k)return;kind=k.dataset.k;$$("#fb-k button",bg).forEach(x=>x.classList.toggle("on",x===k));$b("#fb-xl").textContent=kind==="bug"?"What happened? *":"What would you like? *"});
+    $b("#fb-add").onclick=()=>$b("#fb-file").click();
+    $b("#fb-file").onchange=e=>{for(const f of [...e.target.files]){if(files.length>=3){toast("Up to 3 photos");break}if(!/^image\//.test(f.type)){toast("Photos only");continue}files.push(f)}e.target.value="";drawF()};
+    $b("#fb-f").addEventListener("click",e=>{const x=e.target.closest("[data-fx]");if(x){files.splice(+x.dataset.fx,1);drawF()}});
+    $b("#fb-s").onclick=async()=>{
+      const t=$b("#fb-t").value.trim(),x=$b("#fb-x").value.trim(),from=$b("#fb-n").value.trim();if(!t||!x){toast("Please fill in the title and the details");return}
+      const btn=$b("#fb-s");btn.disabled=true;btn.textContent="Sending…";lsSet(BELL_FROM,from);
+      const fid="fb"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),metas=[];
+      if(files.length)toast(`Uploading ${files.length} photo${files.length>1?"s":""}…`);
+      for(const f of files){const m=await bfUpload(await fbCompress(f),fid);if(m)metas.push(m)}
+      putItem("feedback",{id:fid,ts:new Date().toISOString(),kind,title:t,text:x,from,dev:devId(),status:"new",files:metas,ctx:`${VIEW.mode==="home"?"home":VIEW.a} · v${VERSION}`,ua:navigator.userAgent.slice(0,120)});
+      toast("Thank you — sent to the administrator ✓");$b("#fb-t").value="";$b("#fb-x").value="";files=[];drawF();drawM();btn.disabled=false;btn.textContent="✔ Send";
+    };
+  });
+}
+/* ============ 🗓 UPDATE ROADMAP (administrator only): calendar · plans · inbox of bug reports and suggestions ============ */
+function syncFb(rec){const f=DB.feedback.find(x=>x.id===rec.fb);if(!f)return;const st=rec.status==="done"?"done":rec.status==="drop"?"rejected":"planned";if(f.status!==st||f.rid!==rec.id)putItem("feedback",{...f,status:st,rid:rec.id})}
+function planFb(fid,date){
+  const f=DB.feedback.find(x=>x.id===fid);if(!f)return;const rid=uid("r");
+  const rec={id:rid,date,title:(f.kind==="bug"?"🐞 Fix: ":"💡 ")+f.title,ver:"",note:`${f.kind==="bug"?"Bug report":"Suggestion"} from ${f.from||"a user"}${f.text?": "+f.text.slice(0,400):""}`,status:"plan",fb:fid};
+  rmSave(rmItems().filter(x=>x.fb!==fid).concat([rec]));putItem("feedback",{...f,status:"planned",rid});toast(`Planned on ${date} ✓`)}
 function openRoadmap(){
   if(!ADM.on){toast("Administrator login required");return}
-  let ym=new Date(todayStr()+"T00:00:00");ym.setDate(1);let filt="open",edit=null;
-  modal(`<div class="mhead"><div><h3>🗓 Update roadmap</h3><span class="hint">Notes and plans for future updates · Administrator mode only · saved in the cloud</span></div><button class="btn sm x" data-close>✕</button></div><div id="rm-body"></div>`,(bg,close)=>{
-    bg.firstChild.style.maxWidth="920px";const body=$("#rm-body",bg),stOf=s=>RM_ST.find(x=>x[0]===s)||RM_ST[0],pad2=n=>String(n).padStart(2,"0"),ymd=(y,m,d)=>`${y}-${pad2(m+1)}-${pad2(d)}`;
+  let ym=new Date(todayStr()+"T00:00:00");ym.setDate(1);let filt="open",edit=null,inF="new";
+  modal(`<div class="mhead"><div><h3>🗓 Update roadmap</h3><span class="hint">Plans for future updates · Administrator mode only · saved in the cloud</span></div><button class="btn sm x" data-close>✕</button></div><div id="rm-body"></div>`,(bg,close)=>{
+    bg.firstChild.style.maxWidth="940px";const body=$("#rm-body",bg),stOf=s=>RM_ST.find(x=>x[0]===s)||RM_ST[0],pad2=n=>String(n).padStart(2,"0"),ymd=(y,m,d)=>`${y}-${pad2(m+1)}-${pad2(d)}`;
+    const thumbs=f=>(f.files||[]).length?`<div class="rm-ths">${f.files.map(x=>x.thumb?`<img class="rm-th" src="${x.thumb}" alt="" data-fbo="${f.id}:${x.id}" title="${esc(x.name)}">`:`<span class="rm-th f" data-fbo="${f.id}:${x.id}" title="${esc(x.name)}">📎</span>`).join("")}</div>`:"";
     function draw(){
       const y=ym.getFullYear(),m=ym.getMonth(),first=new Date(y,m,1).getDay(),dim=new Date(y,m+1,0).getDate(),all=rmItems(),td=todayStr();
       const by={};all.forEach(i=>(by[i.date]=by[i.date]||[]).push(i));
       let cells="";for(let i=0;i<first;i++)cells+=`<div class="rm-d off"></div>`;
       for(let d=1;d<=dim;d++){const k=ymd(y,m,d),l=by[k]||[];cells+=`<div class="rm-d${k===td?" today":""}" data-day="${k}"><span class="rm-n">${d}</span>${l.slice(0,2).map(i=>`<span class="rm-c${i.status==="done"?" dn":""}" data-ri="${i.id}" style="--c:${stOf(i.status)[2]}" title="${esc(i.title)}">${esc(i.title)}</span>`).join("")}${l.length>2?`<span class="rm-m">+${l.length-2}</span>`:""}</div>`}
       const list=all.filter(i=>filt==="all"||(filt==="open"?(i.status==="plan"||i.status==="wip"):i.status===filt)).sort((a,b)=>a.date.localeCompare(b.date));
-      const f=edit;
-      body.innerHTML=`<div class="rm-nav"><button class="btn sm" data-rm="prev">◀</button><b class="rm-t">${ym.toLocaleDateString("en-GB",{month:"long",year:"numeric"})}</b><button class="btn sm" data-rm="next">▶</button><button class="btn sm" data-rm="today">Today</button><span style="flex:1"></span><button class="btn sm pri" data-rm="add">＋ Add plan</button></div>
+      const inbox=DB.feedback.filter(f=>inF==="all"||f.status==="new").sort((a,b)=>b.ts.localeCompare(a.ts));
+      const f=edit,lk=f&&f.fb?DB.feedback.find(x=>x.id===f.fb):null;
+      body.innerHTML=`<div class="rm-in"><div class="rm-ih"><b>📥 Inbox</b><span class="chip">${fbNew()} new</span><span class="hint">Bug reports &amp; suggestions — drag <span class="pd-hh">⠿</span> onto a day, or tap ＋ Roadmap</span><span style="flex:1"></span><div class="segc" id="rm-if"><button data-if="new" class="${inF==="new"?"on":""}">New</button><button data-if="all" class="${inF==="all"?"on":""}">All</button></div></div>
+        <div class="rm-il">${inbox.length?inbox.map(x=>{const st=FB_ST[x.status]||FB_ST.new;return `<div class="rm-ic" data-fb="${x.id}"><span class="pd-h" data-fbh title="Drag onto a day">⠿</span><div style="flex:1;min-width:0"><b>${x.kind==="bug"?"🐞":"💡"} ${esc(x.title)}</b><div class="crumb">${esc(x.from||"anonymous")} · ${esc(fmt(x.ts))} · <span style="color:${st[1]}">${st[0]}</span>${x.ctx?` · ${esc(x.ctx)}`:""}</div>${x.text?`<div class="rm-fx">${esc(x.text)}</div>`:""}${thumbs(x)}</div><div class="rm-ia">${x.status==="new"?`<button class="btn sm pri" data-fbplan="${x.id}">＋ Roadmap</button><button class="btn sm" data-fbst="${x.id}:done" title="Mark as done / handled">✓</button><button class="btn sm" data-fbst="${x.id}:rejected" title="Not planned">✕</button>`:`<button class="btn sm" data-fbst="${x.id}:new" title="Back to the inbox">↩</button>`}<button class="btn sm danger" data-fbdel="${x.id}" title="Delete">🗑</button></div></div>`}).join(""):`<div class="empty" style="padding:12px">${inF==="new"?"Inbox is empty 🎉 — bug reports and suggestions from users appear here.":"No reports yet."}</div>`}</div></div>
+        <div class="rm-nav"><button class="btn sm" data-rm="prev">◀</button><b class="rm-t">${ym.toLocaleDateString("en-GB",{month:"long",year:"numeric"})}</b><button class="btn sm" data-rm="next">▶</button><button class="btn sm" data-rm="today">Today</button><span style="flex:1"></span><button class="btn sm pri" data-rm="add">＋ Add plan</button></div>
         <div class="rm-g"><b>Sun</b><b>Mon</b><b>Tue</b><b>Wed</b><b>Thu</b><b>Fri</b><b>Sat</b>${cells}</div>
         ${f?`<div class="rm-f"><div class="fg"><div><label>Date *</label><input id="rm-d" type="date" value="${esc(f.date)}"></div><div><label>Status</label><select id="rm-s">${RM_ST.map(s=>`<option value="${s[0]}"${f.status===s[0]?" selected":""}>${s[1]}</option>`).join("")}</select></div>
           <div class="full"><label>What to update *</label><input id="rm-t" value="${esc(f.title)}" maxlength="140" placeholder="e.g. Add baggage tag search by photo"></div>
           <div><label>Target version (optional)</label><input id="rm-v" value="${esc(f.ver||"")}" placeholder="e.g. v1.6.0" maxlength="20"></div>
           <div class="full"><label>Notes</label><textarea id="rm-x" rows="3">${esc(f.note||"")}</textarea></div></div>
+          ${lk?`<div class="rm-lk"><b>${lk.kind==="bug"?"🐞 Linked bug report":"💡 Linked suggestion"}</b> · ${esc(lk.from||"a user")} · ${esc(fmt(lk.ts))}<div class="bp-bx" style="margin:4px 0">${esc(lk.text||"")}</div>${thumbs(lk)}</div>`:""}
           <div class="row" style="justify-content:flex-end;margin-top:8px">${f.id?`<button class="btn danger" id="rm-del">🗑 Delete</button>`:""}<span style="flex:1"></span><button class="btn" id="rm-cx">Cancel</button><button class="btn pri" id="rm-ok">✔ Save</button></div></div>`:""}
         <div class="row" style="margin:12px 0 6px"><b>Plans</b><div class="segc" id="rm-ft" style="margin-left:6px">${[["open","Open"],["all","All"],["done","Done"]].map(([k,l])=>`<button data-rf="${k}" class="${filt===k?"on":""}">${l}</button>`).join("")}</div></div>
-        ${list.length?list.map(i=>{const st=stOf(i.status),late=(i.status==="plan"||i.status==="wip")&&i.date<td;return `<div class="rm-i${i.status==="done"?" dn":""}" data-ri="${i.id}"><span class="rm-dot" style="background:${st[2]}"></span><div style="flex:1;min-width:0"><b>${esc(i.title)}</b>${i.ver?` <span class="chip ty">${esc(i.ver)}</span>`:""}<div class="crumb">${esc(i.date)} · ${st[1]}${late?` · <span style="color:var(--bad)">⚠ overdue</span>`:""}</div>${i.note?`<div class="crumb">${esc(i.note).replace(/\n/g,"<br>")}</div>`:""}</div><button class="btn sm" data-re="${i.id}" title="Edit">✏️</button></div>`}).join(""):`<div class="empty">No plans here yet — press ＋ Add plan or tap a day on the calendar.</div>`}`;
+        ${list.length?list.map(i=>{const st=stOf(i.status),late=(i.status==="plan"||i.status==="wip")&&i.date<td,lf=i.fb?DB.feedback.find(x=>x.id===i.fb):null;return `<div class="rm-i${i.status==="done"?" dn":""}" data-ri="${i.id}"><span class="rm-dot" style="background:${st[2]}"></span><div style="flex:1;min-width:0"><b>${esc(i.title)}</b>${i.ver?` <span class="chip ty">${esc(i.ver)}</span>`:""}<div class="crumb">${esc(i.date)} · ${st[1]}${late?` · <span style="color:var(--bad)">⚠ overdue</span>`:""}</div>${i.note?`<div class="crumb">${esc(i.note).replace(/\n/g,"<br>")}</div>`:""}${lf?thumbs(lf):""}</div><button class="btn sm" data-re="${i.id}" title="Edit">✏️</button></div>`}).join(""):`<div class="empty">No plans here yet — press ＋ Add plan, tap a day, or drag a report from the inbox.</div>`}`;
     }
     body.addEventListener("click",e=>{
+      const th=e.target.closest("[data-fbo]");if(th){const[fid,xid]=th.dataset.fbo.split(":"),f=DB.feedback.find(z=>z.id===fid);if(f)filePreview(f.files||[],xid,bfLoad);return}
       const r=e.target.closest("[data-rm]");
       if(r){const k=r.dataset.rm;if(k==="prev")ym.setMonth(ym.getMonth()-1);else if(k==="next")ym.setMonth(ym.getMonth()+1);else if(k==="today"){ym=new Date(todayStr()+"T00:00:00");ym.setDate(1)}else if(k==="add")edit={id:"",date:todayStr(),title:"",ver:"",note:"",status:"plan"};draw();return}
       const fl=e.target.closest("[data-rf]");if(fl){filt=fl.dataset.rf;draw();return}
+      const ifl=e.target.closest("[data-if]");if(ifl){inF=ifl.dataset.if;draw();return}
+      const fp=e.target.closest("[data-fbplan]");if(fp){const f=DB.feedback.find(x=>x.id===fp.dataset.fbplan);if(f){edit={id:"",date:todayStr(),title:(f.kind==="bug"?"🐞 Fix: ":"💡 ")+f.title,ver:"",note:`${f.kind==="bug"?"Bug report":"Suggestion"} from ${f.from||"a user"}`,status:"plan",fb:f.id};draw();body.scrollIntoView({block:"start"})}return}
+      const fs=e.target.closest("[data-fbst]");if(fs){const[fid,st]=fs.dataset.fbst.split(":"),f=DB.feedback.find(x=>x.id===fid);if(f){putItem("feedback",{...f,status:st,rid:st==="new"?"":f.rid});setTimeout(draw,0)}return}
+      const fd=e.target.closest("[data-fbdel]");if(fd){const f=DB.feedback.find(x=>x.id===fd.dataset.fbdel);if(f&&confirm(`Delete this ${f.kind==="bug"?"bug report":"suggestion"} and its photos?`)){bfDeleteFiles(f.files);delItem("feedback",f.id);setTimeout(draw,0)}return}
       const ed=e.target.closest("[data-ri],[data-re]");
       if(ed){const id=ed.dataset.ri||ed.dataset.re,it=rmItems().find(x=>x.id===id);if(it){edit={...it};draw();body.scrollIntoView({block:"start"})}return}
       const dy=e.target.closest("[data-day]");if(dy){edit={id:"",date:dy.dataset.day,title:"",ver:"",note:"",status:"plan"};draw();$("#rm-t",bg)&&$("#rm-t",bg).focus();return}
       if(e.target.closest("#rm-cx")){edit=null;draw();return}
-      if(e.target.closest("#rm-del")){if(confirm("Delete this plan?")){rmSave(rmItems().filter(x=>x.id!==edit.id));edit=null;draw()}return}
+      if(e.target.closest("#rm-del")){if(confirm("Delete this plan?")){const old=rmItems().find(x=>x.id===edit.id);rmSave(rmItems().filter(x=>x.id!==edit.id));if(old&&old.fb){const f=DB.feedback.find(x=>x.id===old.fb);if(f)putItem("feedback",{...f,status:"new",rid:""})}edit=null;draw()}return}
       if(e.target.closest("#rm-ok")){
         const t=$("#rm-t",bg).value.trim(),d=$("#rm-d",bg).value;if(!t||!d){toast("Please enter the date and what to update");return}
-        const rec={id:edit.id||uid("r"),date:d,title:t,ver:$("#rm-v",bg).value.trim(),note:$("#rm-x",bg).value.trim(),status:$("#rm-s",bg).value},l=rmItems().filter(x=>x.id!==rec.id);l.push(rec);rmSave(l);
+        const rec={id:edit.id||uid("r"),date:d,title:t,ver:$("#rm-v",bg).value.trim(),note:$("#rm-x",bg).value.trim(),status:$("#rm-s",bg).value,...(edit.fb?{fb:edit.fb}:{})},l=rmItems().filter(x=>x.id!==rec.id);l.push(rec);rmSave(l);if(rec.fb)syncFb(rec);
         ym=new Date(d+"T00:00:00");ym.setDate(1);edit=null;draw();toast("Saved ✓");
       }
     });
+    /* drag a report from the inbox onto a day of the calendar */
+    body.addEventListener("pointerdown",e=>{
+      const h=e.target.closest("[data-fbh]");if(!h||e.button>0)return;e.preventDefault();
+      const card=h.closest("[data-fb]"),fid=card.dataset.fb,f=DB.feedback.find(x=>x.id===fid);if(!f)return;
+      const ghost=document.createElement("div");ghost.className="pd-ghost";ghost.textContent=(f.kind==="bug"?"🐞 ":"💡 ")+f.title;document.body.appendChild(ghost);card.classList.add("pd-src");try{h.setPointerCapture(e.pointerId)}catch(x){}
+      const dayAt=ev=>{const el=document.elementFromPoint(ev.clientX,ev.clientY);return el&&el.closest("[data-day]")};
+      const mv=ev=>{ghost.style.left=ev.clientX+"px";ghost.style.top=ev.clientY+"px";const d=dayAt(ev);body.querySelectorAll("[data-day]").forEach(x=>x.classList.toggle("over",x===d))};
+      const up=ev=>{h.removeEventListener("pointermove",mv);h.removeEventListener("pointerup",up);h.removeEventListener("pointercancel",up);const d=dayAt(ev);ghost.remove();card.classList.remove("pd-src");body.querySelectorAll("[data-day]").forEach(x=>x.classList.remove("over"));if(d&&ev.type!=="pointercancel"){planFb(fid,d.dataset.day);const dd=new Date(d.dataset.day+"T00:00:00");ym=new Date(dd.getFullYear(),dd.getMonth(),1);setTimeout(draw,0)}};
+      h.addEventListener("pointermove",mv);h.addEventListener("pointerup",up);h.addEventListener("pointercancel",up);mv(e)});
     draw();
   });
 }
@@ -4554,7 +4627,7 @@ document.addEventListener("keydown",e=>{
 /* ============ VERSION / DATA / THEME ============ */
 if(matchMedia("(max-width:700px)").matches)$("#gq").placeholder="Search anything…";
 $("#verNum").textContent=VERSION;$("#vtag").textContent="v"+VERSION;
-$("#verBtn").onclick=()=>modal(`<div class="mhead"><h3>Update history</h3><button class="btn sm x" data-close>✕</button></div><p style="color:var(--mut);margin-top:0">Current version: <b>v${VERSION}</b></p>${ADM.on?'<div class="row" style="margin-bottom:8px"><button class="btn sm pri" id="rm-open">🗓 Update roadmap (admin)</button></div>':""}${CHANGELOG.map(c=>`<div><span class="vb">v${c.v}</span> <small>${c.d}</small><ul class="hist">${c.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`).join("")}`,(bg,close)=>{const b=$("#rm-open",bg);if(b)b.onclick=()=>{close();openRoadmap()}});
+$("#verBtn").onclick=()=>modal(`<div class="mhead"><h3>Update history</h3><button class="btn sm x" data-close>✕</button></div><p style="color:var(--mut);margin-top:0">Current version: <b>v${VERSION}</b></p>${ADM.on?'<div class="row" style="margin-bottom:8px"><button class="btn sm pri" id="rm-open">🗓 Update roadmap (admin)${fbNew()?` · ${fbNew()} new`:""}</button></div>':""}${CHANGELOG.map(c=>`<div><span class="vb">v${c.v}</span> <small>${c.d}</small><ul class="hist">${c.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`).join("")}`,(bg,close)=>{const b=$("#rm-open",bg);if(b)b.onclick=()=>{close();openRoadmap()}});
 window.openData=()=>modal(`<div class="mhead"><h3>Data &amp; backup</h3><button class="btn sm x" data-close>✕</button></div>
  <p style="color:var(--mut)">Data is stored in this browser. Export a backup regularly, or import one to move data to another computer.</p>
  <div class="row"><button class="btn pri" id="d-exp">⬇ Export backup (JSON)</button><label class="btn" style="margin:0">⬆ Import backup<input id="d-imp" type="file" accept=".json,application/json" hidden></label><button class="btn danger" id="d-reset">↺ Reset email templates to original</button></div>`,(bg,close)=>{
@@ -5231,6 +5304,7 @@ function admPanel(){
   tmenu.addEventListener("click",e=>{const i=e.target.closest("[data-tm]");if(!i)return;closeMenu();({reduce:openReduceTool,convert:openConvertTool,paging:openPagingTool,temp:openTempTool})[i.dataset.tm]()});
   bind(gear,()=>menu.hidden?openMenu():closeMenu());lockUI();
   menu.addEventListener("click",e=>{const i=e.target.closest("[data-om]");if(!i)return;closeMenu();
+    if(i.dataset.om==="feedback"){openFeedback();return}
     if(i.dataset.om==="lock"){lsSet(LK,locked()?"0":"1");lockUI();toast(locked()?"Icons locked 🔒":"You can now drag the icons 🔓");return}
     if(i.dataset.om==="admin"){openAdmin();return}
     if(!ADM.on){openAdmin();return}
