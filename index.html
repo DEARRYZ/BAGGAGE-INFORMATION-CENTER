@@ -490,6 +490,62 @@ body.adm-on #wdock{bottom:calc(66px + env(safe-area-inset-bottom,0px))}
 .rm-ths{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}.rm-th{width:54px;height:54px;border-radius:8px;object-fit:cover;border:1px solid var(--line);cursor:zoom-in;background:var(--soft);display:flex;align-items:center;justify-content:center}
 .rm-lk{border:1px dashed var(--pri2);border-radius:10px;padding:8px 10px;margin-top:8px;font-size:13px}
 @media(max-width:700px){.rm-ic{flex-wrap:wrap}.rm-ia{flex-direction:row;width:100%;justify-content:flex-end}}
+
+
+/* v2.0.0 interface */
+body.ui2 header{background:linear-gradient(120deg,var(--hdr1,#07345e),var(--hdr2,#0b4f8a) 60%,var(--hdr3,#0e6fc0))}
+body.ui2 .card,body.ui2 .tile,body.ui2 .hcard,body.ui2 .modal,body.ui2 .win{border-radius:var(--ui-rad,14px)}body.ui2 main{zoom:var(--ui-fs,1)}
+body.ui-cmp .btn{padding-top:4px;padding-bottom:4px}body.ui-cmp .card,body.ui-cmp .tile,body.ui-cmp .hcard{padding:10px}
+body.ui-side nav.bar{position:fixed;left:0;top:calc(var(--hh,64px) + env(safe-area-inset-top,0px));bottom:0;width:var(--side);flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:4px;padding:12px 10px 230px;overflow-y:auto;background:var(--card);border-right:1px solid var(--line);box-shadow:none;z-index:26}
+body.ui-side nav.bar .btn{display:flex;align-items:center;gap:10px;justify-content:flex-start;width:100%;border-radius:12px;padding:9px 12px;text-align:left;white-space:nowrap}
+body.ui-side nav.bar .ni,#sideFoot .ni{font-size:18px;width:24px;text-align:center;flex:none}body.ui-side nav.bar .sp{margin:12px 0 0;display:flex;flex-direction:column;gap:6px;align-items:stretch}body.ui-side nav.bar .sp .hint{display:none}
+body.ui-side main{margin-left:var(--side);max-width:none;padding:0 22px;margin-top:14px}
+body.ui-rail nav.bar .nl,body.ui-rail #sideFoot .nl,body.ui-rail nav.bar .sp{display:none}body.ui-rail nav.bar .btn,body.ui-rail #sideFoot button{justify-content:center;padding:9px 0}
+#sideFoot{display:none;position:fixed;left:0;bottom:0;width:var(--side);padding:8px 10px 12px;background:var(--card);border-top:1px solid var(--line);border-right:1px solid var(--line);flex-direction:column;gap:3px;z-index:27}body.ui-side #sideFoot{display:flex}
+#sideFoot button{display:flex;align-items:center;gap:10px;border:0;background:transparent;color:var(--ink);border-radius:10px;padding:8px 12px;font-weight:600;cursor:pointer;min-height:0;text-align:left}#sideFoot button:hover{background:var(--soft)}
+body.ui-side .fabb{display:none}body.ui-side #toolFab{left:calc(var(--side) + 10px)!important;right:auto!important;top:auto!important;bottom:16px!important}body.ui-side #wdock{left:calc(var(--side) + 12px)}
+body.ui2 button[onclick="openTagAir()"]{display:none}body:not(.ui2) .ui-2{opacity:.45;pointer-events:none}
+#winLayer{position:fixed;inset:0;pointer-events:none;z-index:90}.win{position:fixed;pointer-events:auto;display:flex;flex-direction:column;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--ui-rad,14px);box-shadow:0 18px 50px rgba(8,20,40,.35);min-width:340px;min-height:240px;overflow:hidden}
+.win.min{display:none}.win.max{left:0!important;top:var(--hh,64px)!important;width:100vw!important;height:calc(100vh - var(--hh,64px))!important;border-radius:0}
+.win-h{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px 8px 14px;background:linear-gradient(120deg,var(--hdr1,#07345e),var(--hdr2,#0b4f8a) 60%,var(--hdr3,#0e6fc0));color:#fff;cursor:grab;user-select:none;touch-action:none}.win-t{font-weight:800;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.win-bt{display:flex;gap:4px}.win-bt button{width:28px;height:28px;border:0;border-radius:8px;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;min-height:0;padding:0;font-size:14px}.win-bt button:hover{background:rgba(255,255,255,.32)}
+.win-b{flex:1;min-height:0;overflow:auto;padding:12px 14px}.win-rs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;touch-action:none;background:linear-gradient(135deg,transparent 50%,var(--mut) 50%,var(--mut) 58%,transparent 58%,transparent 70%,var(--mut) 70%,var(--mut) 78%,transparent 78%)}
+#taskbar{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:91;display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:5px;box-shadow:0 8px 24px rgba(8,20,40,.3);max-width:calc(100vw - 20px);overflow-x:auto}#taskbar[hidden]{display:none}#taskbar button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:12px;padding:5px 12px;font-weight:700;font-size:13px;cursor:pointer;min-height:0;white-space:nowrap}#taskbar button.on{background:var(--pri2);color:#fff;border-color:var(--pri2)}
+.tc-top{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}.tc-tabs{display:flex;gap:6px;flex-wrap:wrap}.tc-tabs button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:12px;padding:6px 12px;font-weight:700;cursor:pointer;min-height:0}.tc-tabs button.on{background:var(--pri2);color:#fff;border-color:var(--pri2)}.tc-opt{display:flex;align-items:center;gap:6px}.tl-pane .mhead .x,.tl-pane [data-close]{display:none}
+.ui-p .lbl{margin-top:12px}.ui-sw{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.ui-sw button{width:30px;height:30px;border-radius:50%;border:3px solid transparent;cursor:pointer;min-height:0;padding:0}.ui-sw button.on{border-color:var(--ink)}.ui-sw .ui-rs{background:var(--soft)!important;color:var(--ink);border:1px solid var(--line)}.ui-sw input[type=color]{width:34px;height:30px;padding:0;border:0;background:none}
+.ui-nr{display:flex;gap:6px;align-items:center;margin:4px 0}.ui-nr input{flex:1;min-width:0}.ui-nr button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;width:30px;height:30px;cursor:pointer;min-height:0;padding:0}.ui-nr button.off{opacity:.5}
+@media(max-width:700px){.win{inset:0!important;width:auto!important;height:auto!important;border-radius:0;min-width:0}.win-h{cursor:default}.win-rs{display:none}#taskbar{bottom:calc(64px + env(safe-area-inset-bottom,0px))}}
+
+
+/* v2.0.0 assistant — slimmer */
+#aiPanel{width:380px;border-radius:16px;top:auto;height:min(620px,calc(100vh - 90px));bottom:16px;right:16px}#aiPanel.wide{width:min(620px,calc(100vw - 32px))}
+.ai-h{padding:8px 10px;gap:8px}.ai-av{width:28px;height:28px}.ai-av svg{width:17px;height:17px}.ai-ht b{font-size:14px}.ai-ht small{font-size:10.5px}.ai-hb button{width:26px;height:26px;font-size:12px}.ai-mode{font-size:10px;padding:1px 7px}
+.ai-msgs{padding:10px;gap:8px}.ai-m{font-size:14px;line-height:1.45;padding:7px 10px}.ai-m.bot p:first-child:not(:last-child){font-size:14.5px}
+.ai-m.hero{gap:6px}.ai-hico{display:none}.ai-hero{flex-direction:row;align-items:center;text-align:left;gap:8px;padding:2px 2px}.ai-hero b{font-size:15px}.ai-hero small{font-size:11.5px;max-width:none}
+.ai-tiles{grid-template-columns:1fr 1fr;gap:6px}.ai-tile{padding:6px 8px;border-radius:10px;gap:7px}.ai-tile>span{font-size:16px}.ai-tile code{font-size:12px}.ai-tile small{font-size:10.5px}
+.ai-chips{padding:0 8px 6px}.ai-chip{padding:3px 10px;font-size:12px}.ai-in{margin:0 8px 6px;padding:4px 4px 4px 6px}.ai-in textarea{min-height:32px;padding:6px 6px;font-size:14px}.ai-cmd,.ai-in button[type=submit]{width:32px;height:32px}.ai-ft{display:none}
+.pa{border-radius:12px;box-shadow:0 1px 6px rgba(15,35,60,.08)}.pa-h{padding:6px 10px;gap:8px}.pa-air{padding:2px 7px;font-size:12.5px}.pa-t b{font-size:13.5px}.pa-t small{font-size:11px}.pa-l{padding:6px 10px 4px;gap:6px}.pa-l li{font-size:13.5px}.pa-f{padding:2px 10px 8px}.pa-m{padding:4px 10px 2px}.pa-tiles{padding:8px 10px 10px}
+.tpl-tabs{display:flex;gap:4px;padding:6px 10px 0}.tpl-tabs button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:9px;padding:2px 12px;font-weight:700;font-size:12px;cursor:pointer;min-height:0}.tpl-tabs button.on{background:var(--pri2);color:#fff;border-color:var(--pri2)}
+.pa-body{padding:8px 10px;font-size:13.5px;line-height:1.5;max-height:230px;overflow:auto;overflow-wrap:anywhere}
+@media(max-width:700px){#aiPanel,#aiPanel.wide{top:0;bottom:0;right:0;left:0;width:auto;height:auto;border-radius:0}}
+
+
+/* v2.0.0 widgets + help */
+#wgLayer{position:fixed;inset:0;pointer-events:none;z-index:60}.wgt{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--ui-rad,14px);box-shadow:0 2px 10px rgba(15,35,60,.08);overflow:hidden}.wgt.fl{position:fixed;pointer-events:auto;width:270px;box-shadow:0 10px 30px rgba(8,20,40,.3)}
+.wgt-h{display:flex;align-items:center;gap:6px;padding:6px 8px;background:var(--soft)}.wgt.fl .wgt-h{cursor:grab;touch-action:none}.wgt-ti{flex:1;min-width:0;border:0!important;background:transparent!important;font-weight:800;font-size:13.5px;padding:2px 4px!important;min-height:0!important;box-shadow:none!important}
+.wgt-b{display:flex;gap:2px}.wgt-b button{border:0;background:transparent;cursor:pointer;min-height:0;padding:2px 5px;font-size:13px;color:var(--mut);border-radius:6px}.wgt-b button:hover{background:var(--card);color:var(--ink)}.wgt-c{padding:8px 10px 10px;display:flex;flex-direction:column;gap:6px}
+.wg-note{width:100%;resize:vertical;min-height:90px;font-size:13.5px}.wg-in{width:100%;font-size:13px;min-height:32px}.wg-2{display:flex;gap:4px}.wg-2 .wg-in{flex:1;min-width:0}
+.wg-li{display:flex;flex-direction:column;gap:3px}.wg-r{display:flex;align-items:center;gap:6px;font-size:13.5px}.wg-r span{flex:1}.wg-r.done span{text-decoration:line-through;opacity:.6}.wg-r button{border:0;background:transparent;color:var(--mut);cursor:pointer;min-height:0;padding:0 4px}
+.wg-ck .wg-r{justify-content:space-between}.wg-ck b{font-size:13px}.wg-ck span{font-variant-numeric:tabular-nums;font-weight:700;flex:none}
+.wg-cn{display:flex;align-items:center;justify-content:center;gap:12px}.wg-cn b{font-size:30px;min-width:50px;text-align:center}.wg-cn button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--soft);font-size:20px;cursor:pointer;min-height:0;padding:0;color:var(--ink)}
+.wg-big{font-size:20px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}.wg-st{display:grid;grid-template-columns:1fr 1fr;gap:6px}.wg-st div{background:var(--soft);border-radius:10px;padding:6px;text-align:center;display:flex;flex-direction:column}.wg-st b{font-size:20px}.wg-st small{color:var(--mut);font-size:11px}
+.wg-ch{display:flex;flex-wrap:wrap;gap:5px}.wg-chip{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden}.wg-chip button{border:0;background:transparent;cursor:pointer;min-height:0;padding:3px 8px;font-weight:700;color:var(--ink)}.wg-chip button+button{padding:3px 6px;color:var(--mut);font-weight:400}
+.wg-bf{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:9px;padding:4px 8px;cursor:pointer;min-height:0;color:var(--ink)}.wg-bf small{color:var(--mut)}
+.wg-home{margin:14px 0}.wg-hh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}.wg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;align-items:start}
+.wg-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}.wg-gt{display:flex;flex-direction:column;gap:2px;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px;cursor:pointer;min-height:0}.wg-gt:hover{border-color:var(--pri2);background:var(--soft)}.wg-gt>span{font-size:22px}.wg-gt small{color:var(--mut);font-size:11.5px}.wg-row{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed var(--line)}
+body:not(.ui2) #wgLayer,body:not(.ui2) #wgHome,body:not(.ui2) [data-om="widgets"]{display:none!important}
+.hq{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--pri2);background:transparent;color:var(--pri2);font-weight:800;font-size:13px;cursor:pointer;margin-left:8px;padding:0;min-height:0;vertical-align:middle;line-height:1;flex:none}.hq:hover{background:var(--pri2);color:#fff}h1 .hq{border-color:rgba(255,255,255,.85);color:#fff}.tabs .hq,#hb-tabs .hq{align-self:center;margin-left:auto}
+#helpPop{position:fixed;z-index:310;width:360px;max-width:calc(100vw - 16px);max-height:70vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--pri2);border-radius:14px;box-shadow:0 16px 44px rgba(8,20,40,.4);animation:aiIn .15s ease}#helpPop[hidden]{display:none}.hp-h{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;background:var(--soft);border-radius:14px 14px 0 0}.hp-h button{border:0;background:transparent;color:var(--mut);cursor:pointer;font-size:15px;min-height:0}.hp-b{padding:8px 14px 12px;font-size:13.5px;line-height:1.5}.hp-b ul{margin:4px 0;padding-left:18px}.hp-b li{margin:3px 0}.hp-x{margin-top:8px;padding-top:6px;border-top:1px dashed var(--line)}
+@media(max-width:700px){#helpPop{left:8px!important;right:8px;top:auto!important;bottom:70px;width:auto}.wgt.fl{width:230px}}
 /* v1.9.1 temporary files: select, bulk actions, preview */
 .tmp-sel{position:absolute;top:10px;left:10px;z-index:2;background:rgba(255,255,255,.92);border-radius:7px;padding:3px 4px;line-height:0;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25)}.tmp-sel input{width:18px;height:18px;min-height:0!important;margin:0;accent-color:var(--pri2)}
 .tmpc{position:relative;transition:box-shadow .12s,border-color .12s}.tmpc.sel{border-color:var(--pri2);box-shadow:0 0 0 2px var(--pri2)}.tmp-t{cursor:zoom-in}.tmp-nm{cursor:pointer}.tmp-nm:hover{text-decoration:underline}
@@ -698,19 +754,20 @@ tbody tr.jrow-due{background:color-mix(in srgb,#f0a000 16%,var(--card))}tbody tr
 </div></header><div id="bellPanel" hidden></div>
 <nav class="bar" id="nav"></nav>
 <main id="main"></main>
-<div id="toolFab"><div id="optMenu" hidden><button class="om-i" data-om="admin"><span id="om-ai">🔐</span><div><b id="om-at">Administrator</b><small id="om-as">Log in to edit or delete content</small></div></button><button class="om-i adm" data-om="custom"><span>🛠</span><div><b>Customize home</b><small>Move, resize and edit home cards &amp; widgets</small></div></button><button class="om-i adm" data-om="data"><span>💾</span><div><b>Data &amp; backup</b><small>Export / import backup, reset templates</small></div></button><button class="om-i adm" data-om="rename"><span>🏷️</span><div><b>Rename sections</b><small>Change the names of the main sections</small></div></button><button class="om-i" data-om="feedback"><span>🐞</span><div><b>Report a bug / suggest</b><small>Tell the administrator — add a photo</small></div></button><button class="om-i adm" data-om="roadmap"><span>🗓</span><div><b>Update roadmap</b><small>Calendar of planned updates (admin only)</small></div></button><button class="om-i" data-om="lock"><span>🔒</span><div><b>Icons are locked in place</b><small>Tap to allow moving the tools / settings icons</small></div></button></div><div id="toolMenu" hidden><button class="om-i" data-tm="reduce"><span>🗜</span><div><b>Reduce file size</b><small>Make PDF &amp; images smaller</small></div></button><button class="om-i" data-tm="convert"><span>🔄</span><div><b>Convert files</b><small>PNG ⇄ JPG ⇄ PDF · combine into one PDF</small></div></button><button class="om-i" data-tm="paging"><span>🪧</span><div><b>Paging sign</b><small>A4 landscape sign for delayed-bag passengers</small></div></button><button class="om-i" data-tm="temp"><span>🗂</span><div><b>Temporary files</b><small id="tm-sub">Kept for 2 days · synced in the cloud</small></div></button></div><button id="gearBtn" class="fabb" title="Options" aria-label="Open options menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="toolBtn" class="fabb" title="File tools — reduce, convert, temporary files" aria-label="Open file tools menu"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M12 9v7m-3-3 3 3 3-3"/></svg></button></div>
+<div id="toolFab"><div id="optMenu" hidden><button class="om-i" data-om="admin"><span id="om-ai">🔐</span><div><b id="om-at">Administrator</b><small id="om-as">Log in to edit or delete content</small></div></button><button class="om-i adm" data-om="custom"><span>🛠</span><div><b>Customize home</b><small>Move, resize and edit home cards &amp; widgets</small></div></button><button class="om-i adm" data-om="data"><span>💾</span><div><b>Data &amp; backup</b><small>Export / import backup, reset templates</small></div></button><button class="om-i adm" data-om="rename"><span>🏷️</span><div><b>Rename sections</b><small>Change the names of the main sections</small></div></button><button class="om-i" data-om="ui"><span>🎨</span><div><b>Interface</b><small>Colours, menu, text size, Classic (v1) mode</small></div></button><button class="om-i" data-om="widgets"><span>🧩</span><div><b>Widgets</b><small>Notes, checklist, clocks… on your screen</small></div></button><button class="om-i" data-om="feedback"><span>🐞</span><div><b>Report a bug / suggest</b><small>Tell the administrator — add a photo</small></div></button><button class="om-i adm" data-om="roadmap"><span>🗓</span><div><b>Update roadmap</b><small>Calendar of planned updates (admin only)</small></div></button><button class="om-i" data-om="lock"><span>🔒</span><div><b>Icons are locked in place</b><small>Tap to allow moving the tools / settings icons</small></div></button></div><div id="toolMenu" hidden><button class="om-i" data-tm="reduce"><span>🗜</span><div><b>Reduce file size</b><small>Make PDF &amp; images smaller</small></div></button><button class="om-i" data-tm="convert"><span>🔄</span><div><b>Convert files</b><small>PNG ⇄ JPG ⇄ PDF · combine into one PDF</small></div></button><button class="om-i" data-tm="paging"><span>🪧</span><div><b>Paging sign</b><small>A4 landscape sign for delayed-bag passengers</small></div></button><button class="om-i" data-tm="temp"><span>🗂</span><div><b>Temporary files</b><small id="tm-sub">Kept for 2 days · synced in the cloud</small></div></button></div><button id="gearBtn" class="fabb" title="Options" aria-label="Open options menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="toolBtn" class="fabb" title="File tools — reduce, convert, temporary files" aria-label="Open file tools menu"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M12 9v7m-3-3 3 3 3-3"/></svg></button></div>
 <footer class="pub">Published by Kongkit C.</footer>
 <footer class="ver"><button class="btn sm" id="verBtn">v<span id="verNum"></span> · Update history</button></footer>
 
 <script>
 /* ============ CONFIG ============ */
-const VERSION="1.11.0";
+const VERSION="2.0.0";
 const CHANGELOG=[
+ {v:"2.0.0",d:"2026-11-30",items:["✨ Version 2.0 — a new interface: menu on the left (or compact / top, your choice), floating windows you can move, resize, minimise and keep open together (taskbar at the bottom), and one Tools window that holds every tool.","🎨 Everything is editable: ⚙ › Interface (or the 🎨 button) — accent colour, density, text size, corner roundness, menu position, and rename / reorder / hide the menu items. Saved on your device.","🕰 Classic (v1) mode: switch the whole layout back to the v1 look from the Interface panel at any time.","Quick access was removed from Home. The ✈ Airline codes button moved from Sorting Bag Record into the Tools window.","Downloading several files now saves them as separate files by default (choose “One ZIP” in the Tools window if you prefer a ZIP).","🧩 Widgets are redesigned: open ⚙ › Widgets (or the 🧩 button), tap a widget to add it — note, checklist, world clocks, links, airlines, counter, countdown, today’s counts, briefings. They live on Home; 📍 keeps one on your screen in every section and you can drag it by its title bar. Saved on your device.","❓ A small “?” button now sits beside every section title and sub-section tab (and in the Tools, Widgets and Interface windows). The tips and descriptions that used to be written on the page moved into it.","✨ The Assistant is now available to everyone (not only the administrator) with a slimmer window. An administrator can share one Gemini key with the whole team from the assistant’s ⚙ settings.","✨ Assistant answers now show the thing itself in the chat — a template with Subject / EN / TH copy buttons, a document with 👁 preview and ⬇ download of its files, a system user card, a record or a bag — instead of jumping to another section (an Open ↗ button is still there)."/*CL2000*/]},
  {v:"1.11.0",d:"2026-11-24",items:["⏱ Administrator mode: the auto log-out time can now be set to 5 – 60 minutes (⚙ › Administrator mode › Auto log-out).","🔎 Advance Search Bar now finds airline documents by their attached file names, airline system users (system name and user ID, with a Copy button — never the password) and the entries of your own Airline Hub tabs.","✨ Assistant can look up airline system users: “qr system”, “amadeus user id”. System names and user IDs are shown on a card with copy buttons; passwords are never sent to the AI.","🐞💡 New “Report a bug / suggest” in the ⚙ menu (for everyone): send a bug report or a feature suggestion with up to 3 photos. The administrator sees them in the Update roadmap’s 📥 Inbox and can drag them onto a day of the calendar (or tap ＋ Roadmap) to plan the fix or update; the status follows the plan (Planned → Done) and senders can see it."/*CL1110*/]},
  {v:"1.10.8",d:"2026-11-23",items:["✉️ Email Templates: the Pre-draft recipients and the Draft / Push to Outlook feature were discontinued and removed.","New in every template: ✉ Airline e-mails — search the template’s airline (or 🔎 all airlines) by station, staff name or address, then tap an address to copy it, Copy all per group, or tick several and Copy selected. It uses the ; / , separator you chose in the e-mail directory."]},
  {v:"1.10.7",d:"2026-11-22",items:["✉️ Email Templates: the recipients (To / CC) now sit right under the template and the normal 📧 Draft in Outlook button pushes everything together — recipients, subject and content (the button shows “To 2 · CC 1”). The separate Pre-draft button is gone; use ＋ Add recipients (opens by itself the first time) and ✎ Edit subject & content when you need them.","Fixed: CC was not filled in Outlook. Drafts now use Outlook’s mail-handler link format, which carries To and CC; the old direct-link style stays as an alternative in the list.","New option “📋 My already-open Outlook tab — copy & paste (no new tab)” with a paste helper (To, CC, Subject, Body one tap each), and a Paste helper / Copy To / Copy CC safety net after every push. A browser may isolate the Outlook tab and open a new one anyway; the paste option never opens a tab."]},
  {v:"1.10.6",d:"2026-11-22",items:["✍ Email Templates › Pre-draft (To / CC): open any template and press ✍ Pre-draft. Pick an airline (the template’s airline is chosen for you) and drag its station / staff e-mails — by the ⠿ handle, works on phones too — into To or CC, or just tap an address (CC button for CC; ＋ To all / ＋ CC all per group). Type or paste extra addresses, edit the subject and content, then ↗ Push to Outlook: the draft opens with the recipients filled in, in your reusable Outlook tab. Recipients are remembered per template; Copy To / Copy CC and Clear are included."]},
- {v:"1.10.5",d:"2026-11-17",items:["📎 Briefings can now carry attached files (up to 5 per briefing, 10 MB each). Add them with 📎 Add file when you post or edit a briefing; readers see them in the briefing with 👁 preview (images, PDF, text, audio / video), ⬇ download, and ⬇ All (ZIP). Files are removed together with the briefing, and the 🔍 search also finds file names."]},
+ {v:"1.10.5",d:"2026-11-17",items:["📎 Briefings can now carry attached files (up to 5 per briefing, 10 MB each). Add them with 📎 Add file when you post or edit a briefing; readers see them in the briefing with 👁 preview (images, PDF, text, audio / video), ⬇ download, and ⬇ All. Files are removed together with the briefing, and the 🔍 search also finds file names."]},
  {v:"1.10.4",d:"2026-11-17",items:["✉️ Email Templates › Draft in Outlook: drafts now open in one reusable “Outlook” tab instead of a new tab each time. Press ↗ Open my Outlook tab once (or just make the first draft) and every later draft goes to that same tab. You can switch this off with ♻ Reuse one Outlook tab. (Browsers cannot take over an Outlook tab you opened yourself — close it once and use the tab opened from here.)"]},
  {v:"1.10.3",d:"2026-11-16",items:["✨ Assistant: fixed words such as “must / not” turning into circles in policy steps, an empty bubble under your question, the cut-off welcome screen, and the Policy button that kept showing the overview — “tg policy” now lists the airline’s policy topics.","Assistant and Ask button now use the web app’s own colours (navy blue with the gold accent).","Easier copying: every answer card has a Copy button, e-mail rows have a copy icon, Copy all (uses your ; / , separator) and As lines, and several answers can be copied together.","Smarter overall: greetings, “summary” (today at a glance), counts (“how many phone records today”), “what is AHL / DPR / OHD / PIR”, “latest phone record”, follow-ups such as “and qr?”, and a helpful reply when it does not understand."]},
  {v:"1.10.2",d:"2026-11-15",items:["✨ Assistant overhaul: new look, a ✨ Ask button in the header next to the bell (floating button on phones), a home screen of one-tap commands, ⌘ command list, and live typing help (airline names complete themselves, topics appear as chips).","Smarter Airline Hub answers from very short commands — “tg email”, “qr email bkk”, “tg docs delay”, “tg ahl email”, “qr contacts” (your own tabs), “tg” (overview), “compare tg qr email”, “code for qatar” — with e-mail copy buttons, document cards and typo-tolerant airline names. Answers show a one-line headline first, then the card."]},
@@ -2955,7 +3012,7 @@ function initDock(){
 }
 function mountHome(root){
   const S={edit:false,first:true};
-  const cards=()=>{const l=DB.home.slice().sort((a,b)=>(a.ord??0)-(b.ord??0));if(S.edit)return l;let seen=false;   /* merged sections -> a single Airline Hub card */
+  const cards=()=>{const l=DB.home.slice().sort((a,b)=>(a.ord??0)-(b.ord??0)).filter(c=>!(UI2()&&c.type==="quick"));if(S.edit)return l;let seen=false;   /* merged sections -> a single Airline Hub card */
     return l.filter(c=>{if(c.type!=="section"||!secHidden(c.sec))return true;if(seen)return false;return seen=true}).map(c=>c.type==="section"&&secHidden(c.sec)?{...c,sec:"hub",title:"",desc:"",icon:""}:c)};
   const secOf=id=>SECTIONS.find(s=>s.id===id);
   const nl=t=>esc(t||"").replace(/\n/g,"<br>").replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
@@ -3259,7 +3316,7 @@ let NAVSIG="",NAVPOP=false;
 function syncHistory(){const sig=VIEW.mode+"|"+VIEW.a+"|"+VIEW.b;if(sig===NAVSIG)return;const st={mode:VIEW.mode,a:VIEW.a,b:VIEW.b};try{if(!NAVSIG||NAVPOP)history.replaceState(st,"");else history.pushState(st,"")}catch(e){}NAVSIG=sig}
 window.addEventListener("popstate",e=>{const s=e.state;if(!s||!s.mode)return;VIEW.mode=s.mode;VIEW.a=s.a;VIEW.b=s.b;NAVPOP=true;try{render()}finally{NAVPOP=false}});
 function renderNav(){
-  $("#nav").innerHTML=`<button class="btn ${VIEW.mode==="home"?"on":""}" data-v="home">🏠 Home</button>`+VSEC().map(s=>`<button class="btn ${VIEW.mode==="single"&&VIEW.a===s.id?"on":""}" data-s="${s.id}" draggable="true">${s.icon} ${s.short}</button>`).join("")+
+  $("#nav").innerHTML=`<button class="btn ${VIEW.mode==="home"?"on":""}" data-v="home"><span class="ni">🏠</span><span class="nl">Home</span></button>`+uiNav().map(s=>`<button class="btn ${VIEW.mode==="single"&&VIEW.a===s.id?"on":""}" data-s="${s.id}" draggable="true"><span class="ni">${s.icon}</span><span class="nl">${s.short}</span></button>`).join("")+
   `<div class="sp"><span class="hint" title="Tip: drag a section button onto the page to split the view">↕</span><button class="btn ${VIEW.mode==="split"?"on":""}" data-v="split" title="Show two sections side by side (or drag a section button onto the page)">⫿⫿ Split view</button>${VIEW.mode==="split"?`<select data-sel="a">${VSEC().map(s=>`<option value="${s.id}"${VIEW.a===s.id?" selected":""}>${s.short}</option>`).join("")}</select><span>＋</span><select data-sel="b">${VSEC().map(s=>`<option value="${s.id}"${VIEW.b===s.id?" selected":""}>${s.short}</option>`).join("")}</select>`:""}</div>`;
 }
 const _rn=renderNav;renderNav=function(){_rn();const n=$("#nav"),b=$("#nav .btn.on");if(b&&n.scrollWidth>n.clientWidth)n.scrollLeft=b.offsetLeft-n.clientWidth/2+b.offsetWidth/2};
@@ -3684,7 +3741,7 @@ function bellPaint(){
     p.innerHTML=`<div class="bp-h"><button class="btn sm" data-bp="backv">← Back</button><span class="row" style="gap:5px"><button class="btn sm" data-bv="-1" ${i>0?"":"disabled"} title="Previous">‹</button><span class="hint">${i>=0?i+1:"–"} / ${bellOrder.length}</span><button class="btn sm" data-bv="1" ${i>=0&&i<bellOrder.length-1?"":"disabled"} title="Next">›</button><button class="btn sm${b.pin?" pri":""}" data-bpin="${b.id}" title="${b.pin?"Unpin":"Pin to the top"}">📌 ${b.pin?"Pinned":"Pin"}</button></span></div>
       <div class="bp-view"><h3>${esc(b.title)}</h3><div class="bp-sec">${b.pri==="imp"?`<span class="bp-chip imp">⚠ Important</span>`:""}${stChip(un)}<small>${esc(b.from?b.from+" · ":"")}${esc(fmt(b.ts))}${b.upd?" · edited":""}</small></div>
       <div class="bp-body">${nlHTML(b.text)||'<span class="hint">No further details.</span>'}</div>
-      ${(b.files||[]).length?`<div class="bp-files"><div class="bp-fh">📎 Attachments (${b.files.length})${b.files.length>1?` <button class="btn sm" data-bfall="${b.id}">⬇ All (ZIP)</button>`:""}</div>${b.files.map(f=>`<div class="bp-file"><span class="bp-fi" data-bfo="${f.id}">${f.thumb?`<img src="${f.thumb}" alt="">`:tmpIcon(f.type)}</span><div class="bp-fn" data-bfo="${f.id}"><b>${esc(f.name)}</b><small>${fmtSize(f.size)}</small></div><button class="btn sm" data-bfo="${f.id}" title="Preview">👁</button><button class="btn sm" data-bfd="${f.id}" title="Download">⬇</button></div>`).join("")}</div>`:""}<div class="row bp-va"><button class="btn sm" data-bcopy="${b.id}">📋 Copy</button><button class="btn sm" data-brd="${b.id}">${un?"✓ Mark read":"↺ Mark unread"}</button>${can?`<button class="btn sm" data-bbe="${b.id}">✏️ Edit</button><button class="btn sm danger" data-bbd="${b.id}">🗑 Delete</button>`:""}</div></div>`;return}
+      ${(b.files||[]).length?`<div class="bp-files"><div class="bp-fh">📎 Attachments (${b.files.length})${b.files.length>1?` <button class="btn sm" data-bfall="${b.id}">⬇ All</button>`:""}</div>${b.files.map(f=>`<div class="bp-file"><span class="bp-fi" data-bfo="${f.id}">${f.thumb?`<img src="${f.thumb}" alt="">`:tmpIcon(f.type)}</span><div class="bp-fn" data-bfo="${f.id}"><b>${esc(f.name)}</b><small>${fmtSize(f.size)}</small></div><button class="btn sm" data-bfo="${f.id}" title="Preview">👁</button><button class="btn sm" data-bfd="${f.id}" title="Download">⬇</button></div>`).join("")}</div>`:""}<div class="row bp-va"><button class="btn sm" data-bcopy="${b.id}">📋 Copy</button><button class="btn sm" data-brd="${b.id}">${un?"✓ Mark read":"↺ Mark unread"}</button>${can?`<button class="btn sm" data-bbe="${b.id}">✏️ Edit</button><button class="btn sm danger" data-bbd="${b.id}">🗑 Delete</button>`:""}</div></div>`;return}
   /* ---- list ---- */
   const ups=bellList(),brs=briefList(),cu=ups.filter(n=>!isRead(n)).length,cb=brs.filter(n=>!isRead(n)).length,q=bellQ.trim();
   let list=bellTab==="upd"?ups.filter(n=>updMatch(n,q)):briefList(q);
@@ -3838,7 +3895,7 @@ function pgPrint(sheets,c){
   f.onload=()=>{setTimeout(()=>{try{f.contentWindow.focus();f.contentWindow.print()}catch(e){toast("Printing is not available — use Download PDF")}setTimeout(()=>f.remove(),60000)},300)};
   f.srcdoc=html;
 }
-function openPagingTool(){
+function _openPaging(){
   const last=(()=>{try{return JSON.parse(lsGet(PGT_KEY,"{}"))}catch(e){return{}}})();
   const defaults={heading:"BAGGAGE DELAY",contact:"**Please contact Staff**\n**at Airlines Baggage Service Counter**",desk:"",under:true};
   modal(toolHead("🪧","Paging sign","Print an A4 landscape sign for passengers of a delayed bag. Text and names are sized to the page automatically.")+
@@ -3930,7 +3987,9 @@ function openPagingTool(){
 const AI_CFG="bfs-ai-cfg",GEM_BASE="https://generativelanguage.googleapis.com/v1beta";
 const AI_DEFAULT="gemini-3.8-flash";
 const AI_MODELS=[["gemini-3.8-flash","Gemini 3.8 Flash — recommended"],["gemini-flash-latest","Gemini Flash (latest alias)"]];
-const aiCfg=()=>{let c;try{c={on:true,key:"",model:AI_DEFAULT,...JSON.parse(lsGet(AI_CFG,"{}"))}}catch(e){c={on:true,key:"",model:AI_DEFAULT}}if(/^gemini-2\./.test(c.model))c.model=AI_DEFAULT;return c};   /* 2.x models no longer work -> use the current default */
+const aiShared=()=>{const d=(DB.settings||[]).find(x=>x.id==="aicfg");return d&&d.key?d:null};
+const aiLocal=()=>{try{return JSON.parse(lsGet(AI_CFG,"{}"))}catch(e){return{}}};
+const aiCfg=()=>{let c;try{c={on:true,key:"",model:AI_DEFAULT,...JSON.parse(lsGet(AI_CFG,"{}"))}}catch(e){c={on:true,key:"",model:AI_DEFAULT}}if(/^gemini-2\./.test(c.model))c.model=AI_DEFAULT;if(!c.key){const sh=aiShared();if(sh){c.key=sh.key;c.shared=true;if(sh.model)c.model=sh.model}}return c};   /* 2.x models no longer work -> use the current default */
 const aiSave=o=>lsSet(AI_CFG,JSON.stringify({...aiCfg(),...o}));
 const aiUsesAI=()=>{const c=aiCfg();return c.on&&!!c.key};
 const AIS={api:[],busy:false,view:"chat",drafts:{},hits:[],last:null};
@@ -4028,8 +4087,8 @@ function hubNotes(a,tab,rest){
     ui:`<div class="pa" style="--pc:#d97706"><div class="pa-h"><span class="pa-air">${esc(a.code)}</span><div class="pa-t"><b>${esc(tab.icon)} ${esc(tab.label)}</b><small>${esc(a.name)} · ${items.length} entr${items.length>1?"ies":"y"}</small></div></div>
     <div class="pa-m">${items.map(i=>`<div class="pa-ms"><div class="pa-mt">${esc(i.title)}</div><div class="pa-tx">${polFmt(txt(i.text)).replace(/\n/g,"<br>")}</div></div>`).join("")}</div>
     <div class="pa-f"><button class="btn sm" data-aiopen="air:${a.id}:${tab.id}">Open in ${esc(tab.label)} ↗</button></div></div>`}}
-function hubSystems(a,rest){
-  const l=(adFor(a).systems||[]).filter(s=>!rest.length||rest.every(k=>[s.name,s.user,s.url,s.note].join(" ").toLowerCase().includes(k)));
+function hubSystems(a,rest,onlyId){
+  const l=(adFor(a).systems||[]).filter(s=>(!onlyId||s.id===onlyId)&&(!rest.length||rest.every(k=>[s.name,s.user,s.url,s.note].join(" ").toLowerCase().includes(k))));
   if(!l.length)return hubMiss(a,`system${rest.length?" matching “"+rest.join(" ")+"”":""}`,"sys");
   return{text:`[${a.code} · ${a.name}] Systems:\n`+l.map(s=>`${s.name} | user ID: ${s.user||"—"} | password: ${s.pass?"saved (never shown to the AI)":"none"}${s.url?" | "+s.url:""}`).join("\n"),
     ui:`<div class="pa" style="--pc:#475569"><div class="pa-h"><span class="pa-air">${esc(a.code)}</span><div class="pa-t"><b>🔐 Systems</b><small>${esc(a.name)} · ${l.length} system${l.length>1?"s":""}</small></div></div>
@@ -4067,6 +4126,31 @@ const AI_TOOLS_HUB=({airlines,section,query})=>{
   else if(s==="notes"){const nt=noteTabs(),hit=nt.filter(t=>q.toLowerCase().includes(t.label.toLowerCase()));pq.notes=hit.length?hit:nt;pq.rest=hubRest(q,airs,pq.notes)}
   else if(s==="overview"||!s){pq.rest=q?hubRest(q,airs,[]):[]}
   return hubAnswer(airs,pq)};
+/* ---- inline answers: the thing itself is shown in the chat (no jump to another section) ---- */
+const dataBlob=async f=>{const d=await loadFile(f);if(!d)throw new Error("The file is not available (check the connection)");return await (await fetch(d)).blob()};
+function aiShow(html,plain){if(!html){toast("Nothing to show");return}turnCards=[];turnPlain=[];aiCards(html,plain||"");aiMsgs().scrollTop=aiMsgs().scrollHeight}
+function tplCard(id){
+  const t=DB.templates.find(x=>x.id===id);if(!t)return"";const L=[["EN",t.en],["TH",t.th]].filter(l=>txt(l[1]));
+  return `<div class="pa" style="--pc:#0e6fc0"><div class="pa-h"><span class="pa-air">✉</span><div class="pa-t"><b>${esc(t.titleEn||t.titleTh)}</b><small>${esc(airLabel(t.airline))} · ${esc(t.type)} · ${esc(t.aud)}</small></div></div>
+  ${t.subject?`<div class="pa-m"><div class="pa-ms"><div class="pa-mt">Subject</div><div class="pa-tx">${esc(t.subject)}</div></div></div>`:""}
+  ${L.length>1?`<div class="tpl-tabs">${L.map((l,i)=>`<button data-tl="${i}" class="${i?"":"on"}">${l[0]}</button>`).join("")}</div>`:""}
+  ${L.map((l,i)=>`<div class="pa-body" data-tb="${i}"${i?" hidden":""}>${esc(txt(l[1])).replace(/\n/g,"<br>")}</div>`).join("")}
+  <div class="pa-f">${t.subject?`<button class="btn sm" data-aicopyt="${esc(t.subject)}">${AI_COPY} Subject</button>`:""}${L.map(l=>`<button class="btn sm pri" data-aicopyt="${esc(txt(l[1]))}">${AI_COPY} ${l[0]} text</button>`).join("")}<button class="btn sm" data-aiopen="tplgo:${t.id}">Open ↗</button></div></div>`}
+function docCard(airId,did){
+  const a=DB.emaildir.find(x=>x.id===airId),it=a&&docFor(a).items.find(x=>x.id===did);if(!it)return"";const fs=[...(it.files||[]),...(it.exFiles||[])];
+  return `<div class="pa" style="--pc:#4f46e5"><div class="pa-h"><span class="pa-air">${esc(a.code)}</span><div class="pa-t"><b>${esc(it.title)}</b><small>${esc(a.name)} · ${esc(catName(it.cat))}</small></div></div>${it.note?`<div class="pa-m"><div class="pa-tx">${esc(it.note)}</div></div>`:""}
+  <div class="pa-m">${fs.length?fs.map(f=>`<div class="pa-mr"><a>${tmpIcon(f.type||"")} ${esc(f.name)}</a><small>${fmtSize(f.size||0)}</small><button class="ai-ib" data-aidf="${a.id}:${it.id}:${f.id}:v" title="Preview">👁</button><button class="ai-ib" data-aidf="${a.id}:${it.id}:${f.id}:d" title="Download">⬇</button></div>`).join(""):`<div class="hint">No file attached.</div>`}</div>
+  <div class="pa-f"><button class="btn sm" data-aiopen="docgo:${a.id}:${it.id}">Open ↗</button></div></div>`}
+function recCard(log,key){
+  const l=DB[log].filter(r=>(r.ref||r.contact||"")===key).sort((a,b)=>String(b.ts).localeCompare(String(a.ts))).slice(0,3);if(!l.length)return"";
+  return l.map(r=>`<div class="pa" style="--pc:#0d9488"><div class="pa-h"><span class="pa-air">${log==="phone"?"📞":"🏢"}</span><div class="pa-t"><b>${esc(r.ref||r.contact||"(no ref)")}</b><small>${esc(r.topic)} · ${esc(r.status)} · ${esc(fmt(r.ts))}</small></div></div><ul class="pa-l">${[["Contact",r.contact],["Reference",r.ref],["Type",r.rtype],["Remark",r.remark]].filter(x=>txt(x[1])).map(x=>`<li class="kv"><em>${x[0]}</em><span>${esc(txt(x[1]))}</span></li>`).join("")}</ul><div class="pa-f">${r.ref?`<button class="btn sm" data-aicopyt="${esc(r.ref)}">${AI_COPY} Reference</button>`:""}<button class="btn sm" data-aiopen="recgo:${log}:${esc(key)}">Open ↗</button></div></div>`).join("")}
+function bagCard(id){
+  const r=DB.sorting.find(z=>z.id===id);if(!r)return"";const j=zoneOf(r)==="jaat";
+  return `<div class="pa" style="--pc:#d97706"><div class="pa-h"><span class="pa-air">🧳</span><div class="pa-t"><b>${esc(tIata(r)||r.tagNumber)}</b><small>${j?"Office / JAAT":"Sorting Area"} · ${esc(r.status)}</small></div></div><ul class="pa-l">${[["Tag",r.tagNumber],["Flights",legsTxt(r)],["AHL / case",r.ahlCase],["Bag",bagTxt(r)],["Found at",r.foundLoc],["Due",j&&!r.noDates?jDue(r):""],["Note",r.note||r.remark]].filter(x=>txt(x[1])).map(x=>`<li class="kv"><em>${x[0]}</em><span>${esc(txt(x[1]))}</span></li>`).join("")}</ul><div class="pa-f"><button class="btn sm" data-aicopyt="${esc(r.tagNumber)}">${AI_COPY} Tag no.</button><button class="btn sm" data-aiopen="baggo:${r.id}">Open ↗</button></div></div>`}
+function aiShowRef(ref){
+  if(ref.k==="tpl")return aiShow(tplCard(ref.id),"");
+  if(ref.k==="doc")return aiShow(docCard(ref.air,ref.id),"");
+  if(ref.k==="sys"){const a=DB.emaildir.find(x=>x.id===ref.air);if(a)return aiShow(hubSystems(a,[],ref.id).ui,"")}}
 /* ---- tools (used by Gemini and by basic mode). Each returns {text for the model, ui cards for the chat} ---- */
 const AI_TOOLS={
   search_templates({query,airline,type,audience}){
@@ -4115,7 +4199,7 @@ const AI_TOOLS={
     const w=words(query);if(!w.length)return{text:"Give some keywords."};
     const hits=getIndex().filter(i=>w.every(x=>i.text.includes(x))).map(i=>({i,sc:w.reduce((n,x)=>n+(String(i.title).toLowerCase().includes(x)?3:0)+(String(i.sub||"").toLowerCase().includes(x)?1:0),0)})).sort((a,b)=>b.sc-a.sc).slice(0,10);
     if(!hits.length)return{text:"Nothing found in the app."};
-    AIS.hits=hits.map(h=>h.i.go);
+    AIS.hits=hits.map(h=>h.i);
     return{text:hits.map(({i})=>`${i.title} | ${i.crumb||i.secName} | ${txt(i.sub).slice(0,80)}`).join("\n"),ui:`<div class="ai-list">${hits.map(({i},n)=>`<button class="ai-it" data-aigo="${n}"><b>${esc(i.title)}</b><small>${esc(i.crumb||i.secName||"")}${i.sub?" · "+esc(String(i.sub).slice(0,60)):""}</small></button>`).join("")}</div>`}},
   find_baggage({query}){
     const w=words(query),res=DB.sorting.filter(r=>!isMockRec(r)).filter(r=>{const hay=[r.tagNumber,r.tagIata,r.ahlCase,r.flightNumber,r.foundLoc,r.color].join(" ").toLowerCase();return w.length&&w.every(x=>hay.includes(x))}).slice(0,8);
@@ -4237,7 +4321,7 @@ const aiCards=(h,plain)=>{const d=aiAdd("cards",h);turnCards.push(d);if(plain){d
 const aiBot=t=>{if(!String(t||"").trim())return null;const d=aiAdd("bot",aiFmt(t),t);if(turnCards.length)turnCards[0].before(d);aiMsgs().scrollTop=aiMsgs().scrollHeight;return d};   /* the headline answer always sits above the cards */
 function aiSystem(){
   const c=aiCtx(),types=[...new Set(DB.templates.map(t=>t.type))].join(", "),auds=[...new Set(DB.templates.map(t=>t.aud))].join(", ");
-  return `You are the built-in assistant of the "BFS Baggage Service Information Center", a web app used by baggage service / ground-handling staff at Bangkok-Suvarnabhumi Airport (BKK). You are talking to the administrator. Help them find things and work faster.
+  return `You are the built-in assistant of the "BFS Baggage Service Information Center", a web app used by baggage service / ground-handling staff at Bangkok-Suvarnabhumi Airport (BKK). You are talking to a member of the team. Help them find things and work faster.
 Today is ${todayStr()}. The user is currently on: ${c.sec}${c.air?` (Airline Hub, airline ${c.air.code} · ${c.air.name})`:""}.
 App sections: Email Templates (e-mail/TELEX templates), Airline Hub (policy, documents, e-mail directory, custom notes per airline), Contact History (phone pick-up log and office 1st-floor log), Sorting Bag Record (Sorting Area and Office/JAAT bag records), tools (file size reducer, converter, paging sign, temporary files).
 Rules:
@@ -4268,7 +4352,8 @@ function aiSettings(){
   AIS.view="set";const c=aiCfg(),known=AI_MODELS.some(m=>m[0]===c.model);
   aiMsgs().innerHTML=`<div class="ai-set"><b>⚙ Assistant settings</b>
    <label class="chk"><input type="checkbox" id="ai-on"${c.on?" checked":""}> Use Gemini AI when a key is saved</label>
-   <label>Google Gemini API key<input type="password" id="ai-key" value="${esc(c.key)}" placeholder="paste your key here" autocomplete="off"></label>
+   <label>Google Gemini API key<input type="password" id="ai-key" value="${esc(aiLocal().key||"")}" placeholder="${aiShared()&&!aiLocal().key?"using the shared key — or paste your own":"paste your key here"}" autocomplete="off"></label>
+   ${ADM.on?`<label class="chk"><input type="checkbox" id="ai-share"${aiShared()?" checked":""}> Share this key with everyone who uses the app <span class="hint">(stored in the cloud — anyone who opens the page could read it)</span></label>`:(aiShared()&&!aiLocal().key?`<div class="hint">Using the shared key set by your administrator.</div>`:"")}
    <label>Model<select id="ai-model">${AI_MODELS.map(m=>`<option value="${m[0]}"${m[0]===c.model?" selected":""}>${m[1]}</option>`).join("")}${known?"":`<option value="${esc(c.model)}" selected>${esc(c.model)}</option>`}</select></label>
    <label>…or type a model name<input id="ai-mc" placeholder="e.g. gemini-3.8-flash" autocomplete="off"></label>
    <div class="ai-row"><button class="btn sm" id="ai-ld">↻ Load available models</button><button class="btn sm" id="ai-test">Test connection</button></div>
@@ -4303,7 +4388,6 @@ async function aiAsk(text){
   aiBot("I stopped after several steps — please ask again more specifically.")}
 async function aiSend(text){
   text=text.trim();if(!text||AIS.busy)return;
-  if(!ADM.on){aiBot("The assistant is available in Administrator mode only.");return}
   AIS.view="chat";turnCards=[];turnPlain=[];aiSuggest();aiAdd("user",esc(text).replace(/\n/g,"<br>"));AIS.busy=true;const th=aiAdd("bot think","<span class='dots'><i></i><i></i><i></i></span> <small>thinking…</small>");$("#ai-send").disabled=true;
   try{if(aiUsesAI())await aiAsk(text);else basicHandle(text).forEach(o=>{if(o.text)aiBot(o.text);if(o.ui)aiCards(o.ui,o.text)})}
   catch(e){aiBot("⚠ AI error: "+e.message+"\nCheck the key / model in ⚙ — or switch AI off to use basic mode.")}
@@ -4324,12 +4408,12 @@ function aiPalette(){
   const c=aiCtx(),pc=DB.emaildir.filter(x=>policyFor(x).doc.cards.length).map(x=>x.code),X=(c.air&&c.air.code)||pc[0]||"TG",A=pc[0]||"TG",B=pc.find(x=>x!==A)||"QR",nt=noteTabs();
   const G=[["📘 Policy",[`${X} ahl`,`${X} dpr kit`,`${X} rush`,`compare ${A} ${B} ohd`,"ahl (airline open / last asked)"]],["📇 E-mails",[`${X} email`,`${X} email bkk`,`${A} ${B} email`]],["🗂 Documents & files",[`${X} docs`,`${X} docs delay`,"find file delay"]],...(nt.length?[[`${nt[0].icon} ${nt.map(t=>t.label).join(" · ")}`,nt.slice(0,3).map(t=>`${X} ${t.label.toLowerCase()}`)]]:[]),["🧳 Records & bags",["new phone record","new office record","find bag 0738123221","bags due today"]],["🔎 Anything",["template delivery address","code for qatar","open airline hub"]]];
   p.innerHTML=`<div class="ai-pt">Command list — tap one to put it in the box</div>`+G.map(([t,l])=>`<div class="ai-pg"><b>${t}</b><div>${l.map(x=>`<button data-aiins="${esc(x.replace(/ \(.*\)$/,""))}">${esc(x)}</button>`).join("")}</div></div>`).join("")}
-function aiOpenPanel(){if(!ADM.on)return;aiPanel.hidden=false;aiBtn.classList.add("hid");aiHdr&&aiHdr.classList.add("on");if(!aiMsgs().children.length)aiWelcome();else if(AIS.view==="chat")aiChips();aiMode();setTimeout(()=>$("#ai-in").focus(),60)}
+function aiOpenPanel(){aiPanel.hidden=false;aiBtn.classList.add("hid");aiHdr&&aiHdr.classList.add("on");if(!aiMsgs().children.length)aiWelcome();else if(AIS.view==="chat")aiChips();aiMode();setTimeout(()=>$("#ai-in").focus(),60)}
 function aiClose(){aiPanel.hidden=true;aiBtn.classList.remove("hid");aiHdr&&aiHdr.classList.remove("on")}
-function aiGate(){const on=!!ADM.on;if(aiBtn)aiBtn.style.display=on?"":"none";if(aiHdr)aiHdr.style.display=on?"":"none";if(!on&&aiPanel&&!aiPanel.hidden){aiClose();AIS.api=[];AIS.drafts={};AIS.view="chat";aiMsgs().innerHTML=""}}
+function aiGate(){if(aiBtn)aiBtn.style.display="";if(aiHdr)aiHdr.style.display=""}
 function aiInit(){
-  aiBtn=document.createElement("button");aiBtn.id="aiBtn";aiBtn.type="button";aiBtn.title="Assistant — administrator (Alt+A)";aiBtn.setAttribute("aria-label","Open the assistant");aiBtn.innerHTML=AI_ICON;document.body.appendChild(aiBtn);
-  {const bell=$("#bellBtn");if(bell){aiHdr=document.createElement("button");aiHdr.id="aiHdr";aiHdr.type="button";aiHdr.className="ai-hbtn";aiHdr.title="Assistant — administrator (Alt+A)";aiHdr.innerHTML=AI_ICON.replace('width="22" height="22"','width="18" height="18"')+"<span>Ask</span>";bell.parentNode.insertBefore(aiHdr,bell);aiHdr.onclick=()=>aiPanel.hidden?aiOpenPanel():aiClose()}}
+  aiBtn=document.createElement("button");aiBtn.id="aiBtn";aiBtn.type="button";aiBtn.title="Assistant (Alt+A)";aiBtn.setAttribute("aria-label","Open the assistant");aiBtn.innerHTML=AI_ICON;document.body.appendChild(aiBtn);
+  {const bell=$("#bellBtn");if(bell){aiHdr=document.createElement("button");aiHdr.id="aiHdr";aiHdr.type="button";aiHdr.className="ai-hbtn";aiHdr.title="Assistant (Alt+A)";aiHdr.innerHTML=AI_ICON.replace('width="22" height="22"','width="18" height="18"')+"<span>Ask</span>";bell.parentNode.insertBefore(aiHdr,bell);aiHdr.onclick=()=>aiPanel.hidden?aiOpenPanel():aiClose()}}
   aiPanel=document.createElement("div");aiPanel.id="aiPanel";aiPanel.hidden=true;aiPanel.setAttribute("role","dialog");aiPanel.setAttribute("aria-label","Assistant");
   aiPanel.innerHTML=`<div class="ai-h"><span class="ai-av">${AI_ICON}</span><div class="ai-ht"><b>Assistant</b><small id="ai-sub"></small></div><span class="ai-mode" id="ai-mode"></span><span class="ai-hb"><button data-ai="wide" title="Wider / narrower">⤢</button><button data-ai="new" title="New chat">🗑</button><button data-ai="set" title="Settings">⚙</button><button data-ai="x" title="Close">✕</button></span></div>
    <div class="ai-msgs" id="ai-msgs"></div>
@@ -4340,6 +4424,9 @@ function aiInit(){
   aiPanel.addEventListener("click",async e=>{
     const a=e.target.closest("[data-ai]");if(a){const k=a.dataset.ai;if(k==="x")aiClose();else if(k==="pal")aiPalette();else if(k==="wide")aiPanel.classList.toggle("wide");else if(k==="new"){AIS.api=[];AIS.drafts={};AIS.view="chat";aiWelcome();aiMode()}else if(k==="set")aiSettings();return}
     const flash=b=>{if(!b)return;b.classList.add("ok");setTimeout(()=>b.classList.remove("ok"),1200)};
+    const tl=e.target.closest("[data-tl]");if(tl){const c=tl.closest(".pa");c.querySelectorAll("[data-tl]").forEach(x=>x.classList.toggle("on",x===tl));c.querySelectorAll("[data-tb]").forEach(x=>x.hidden=x.dataset.tb!==tl.dataset.tl);return}
+    const df=e.target.closest("[data-aidf]");if(df){const[ai,di,fi,m]=df.dataset.aidf.split(":"),a=DB.emaildir.find(x=>x.id===ai),it=a&&docFor(a).items.find(x=>x.id===di),fs=it?[...(it.files||[]),...(it.exFiles||[])]:[],f=fs.find(x=>x.id===fi);
+      if(f){if(m==="v")filePreview(fs,fi,dataBlob);else dataBlob(f).then(b=>dlFile(f.name,b,f.type)).catch(x=>toast(x.message))}return}
     const ys=e.target.closest("[data-aisys]");if(ys){const[k,ai,si]=ys.dataset.aisys.split(":"),a=DB.emaildir.find(x=>x.id===ai),s=a&&(adFor(a).systems||[]).find(z=>z.id===si);if(s){hubCopy(k==="user"?s.user:s.pass);flash(ys)}return}
     const cpt=e.target.closest("[data-aicopyt]");if(cpt){hubCopy(cpt.dataset.aicopyt);flash(cpt);return}
     const cp2=e.target.closest("[data-aicopy2]");if(cp2){hubCopy(cp2.parentElement.dataset.plain||"");flash(cp2);return}
@@ -4347,11 +4434,15 @@ function aiInit(){
     const ins=e.target.closest("[data-aiins]");if(ins){const t=$("#ai-in");t.value=ins.dataset.aiins;$("#ai-pal").hidden=true;aiSuggest();t.focus();return}
     const sg=e.target.closest("[data-aisg]");if(sg){const[m,...r]=sg.dataset.aisg.split("|"),v=r.join("|"),t=$("#ai-in");if(m==="send"){t.value="";aiSend(v)}else{t.value=v;aiSuggest();t.focus()}return}
     const ch=e.target.closest("[data-aichip]");if(ch){$("#ai-pal").hidden=true;aiSend(ch.dataset.aichip);return}
-    const go_=e.target.closest("[data-aigo]");if(go_){const f=AIS.hits[+go_.dataset.aigo];if(f){f();if(innerWidth<=700)aiClose()}return}
+    const go_=e.target.closest("[data-aigo]");if(go_){const it=AIS.hits[+go_.dataset.aigo];if(it){if(it.ref)aiShowRef(it.ref);else{it.go();if(innerWidth<=700)aiClose()}}return}
     const op=e.target.closest("[data-aiopen]");if(op){const[k,x,y]=op.dataset.aiopen.split(":");
-      if(k==="tpl")aiOpen("email",{tpl:x});else if(k==="pol")aiOpen("policy",{air:x,cid:y});else if(k==="air")aiOpen("hub",{air:x,tab:y});else if(k==="rec")aiOpen("contact",{tab:x,q:y});
-      else if(k==="doc")aiOpen("documents",{air:x,did:y});else if(k==="tmp")tmpPreview(x);
-      else if(k==="bag"){const r=DB.sorting.find(z=>z.id===x);aiOpen("sorting",{});if(r)setTimeout(()=>{const q=document.querySelector("#main [data-f=q]");if(q){q.value=r.tagNumber;q.dispatchEvent(new Event("input",{bubbles:true}))}},500)}
+      if(k==="tpl")aiShow(tplCard(x),"");else if(k==="tplgo")aiOpen("email",{tpl:x});
+      else if(k==="pol")aiOpen("policy",{air:x,cid:y});else if(k==="air")aiOpen("hub",{air:x,tab:y});
+      else if(k==="rec")aiShow(recCard(x,y),"");else if(k==="recgo")aiOpen("contact",{tab:x,q:y});
+      else if(k==="doc")aiShow(docCard(x,y),"");else if(k==="docgo")aiOpen("documents",{air:x,did:y});
+      else if(k==="tmp")tmpPreview(x);
+      else if(k==="bag")aiShow(bagCard(x),"");
+      else if(k==="baggo"){const r=DB.sorting.find(z=>z.id===x);aiOpen("sorting",{});if(r)setTimeout(()=>{const q=document.querySelector("#main [data-f=q]");if(q){q.value=r.tagNumber;q.dispatchEvent(new Event("input",{bubbles:true}))}},500)}
       return}
     const cp=e.target.closest("[data-aicopy]");if(cp){hubCopy(cp.parentElement.dataset.raw||"");flash(cp);return}
     const ds=e.target.closest("[data-dr-save]");if(ds){draftSave(ds.closest("[data-dr]"));return}
@@ -4359,7 +4450,7 @@ function aiInit(){
     const id=e.target.id;
     if(id==="ai-bk"){AIS.view="chat";aiWelcome();aiMode();return}
     if(id==="ai-sv"||id==="ai-test"){const mc=$("#ai-mc").value.trim();aiSave({on:$("#ai-on").checked,key:$("#ai-key").value.trim(),model:mc||$("#ai-model").value});aiMode();const t=$("#ai-tr");
-      if(id==="ai-sv"){t.textContent="Saved ✓";return}
+      if(id==="ai-sv"){if(ADM.on){const sh=$("#ai-share");if(sh){const k=$("#ai-key").value.trim();if(sh.checked&&k)putItem("settings",{id:"aicfg",key:k,model:aiCfg().model});else if(!sh.checked&&aiShared())delItem("settings","aicfg")}}t.textContent="Saved ✓";return}
       if(!aiCfg().key){t.textContent="Enter the API key first.";return}
       t.textContent="Testing…";try{const call=m=>fetch(`${GEM_BASE}/models/${encodeURIComponent(m)}:generateContent`,{method:"POST",headers:aiKeyHdr(),body:JSON.stringify({contents:[{role:"user",parts:[{text:"Reply with the single word OK."}]}],generationConfig:{maxOutputTokens:40}})});
         let r=await call(aiCfg().model);if(r.status===404){const m=await aiAutoModel();if(m){r=await call(m);$("#ai-model").innerHTML=`<option selected>${esc(m)}</option>`}}
@@ -4374,11 +4465,268 @@ function aiInit(){
   f.addEventListener("submit",e=>{e.preventDefault();const v=ta.value;ta.value="";ta.style.height="";aiSend(v)});
   ta.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();f.requestSubmit()}});
   ta.addEventListener("input",()=>{ta.style.height="auto";ta.style.height=Math.min(ta.scrollHeight,120)+"px";aiSuggest()});
-  document.addEventListener("keydown",e=>{if(e.altKey&&e.key.toLowerCase()==="a"&&ADM.on){e.preventDefault();aiPanel.hidden?aiOpenPanel():aiClose()}else if(e.key==="Escape"&&!aiPanel.hidden&&!document.querySelector(".modalbg,#tmpView"))aiClose()});
+  document.addEventListener("keydown",e=>{if(e.altKey&&e.key.toLowerCase()==="a"){e.preventDefault();aiPanel.hidden?aiOpenPanel():aiClose()}else if(e.key==="Escape"&&!aiPanel.hidden&&!document.querySelector(".modalbg,#tmpView"))aiClose()});
   const _rnAi=render;render=function(){const r=_rnAi.apply(this,arguments);if(aiPanel&&!aiPanel.hidden&&AIS.view==="chat")aiChips();return r};
   aiGate()}
 setTimeout(aiInit,0);
 const _admAi=admApply;admApply=function(){_admAi();aiGate()};
+/* ============ 2.0 — NEW INTERFACE: personalisation · floating windows · Tools window · Classic (v1) mode ============ */
+const UI_KEY="bfs-ui2",UI_ACC=[["Ocean","#0e6fc0"],["Teal","#0d9488"],["Indigo","#4f46e5"],["Rose","#e11d48"],["Forest","#15803d"],["Amber","#d97706"],["Slate","#475569"]];
+const uiPref=()=>{let p={};try{p=JSON.parse(lsGet(UI_KEY,"{}"))}catch(e){}return{mode:"2",side:"full",accent:"",dens:"cozy",fs:100,rad:14,hide:[],ord:[],lbl:{},...p}};
+const UI2=()=>uiPref().mode!=="1";
+const mixHex=(h,k)=>{const n=parseInt(h.slice(1),16),f=c=>Math.max(0,Math.min(255,Math.round(c*k)));return "#"+[n>>16,(n>>8)&255,n&255].map(f).map(x=>x.toString(16).padStart(2,"0")).join("")};
+function uiLayout(){const p=uiPref(),on=p.mode!=="1"&&p.side!=="top"&&innerWidth>700,w=!on?0:(p.side==="rail"||innerWidth<980)?72:236,b=document.body;b.style.setProperty("--side",w+"px");b.classList.toggle("ui-side",on);b.classList.toggle("ui-rail",on&&w===72)}
+function uiApply(){
+  const p=uiPref(),b=document.body,r=document.documentElement.style,dark=document.documentElement.getAttribute("data-theme")==="dark";
+  b.classList.toggle("ui2",p.mode!=="1");b.classList.toggle("ui-cmp",p.dens==="compact");
+  r.setProperty("--ui-fs",String(p.mode!=="1"?p.fs/100:1));r.setProperty("--ui-rad",p.rad+"px");
+  if(p.mode!=="1"&&p.accent){r.setProperty("--pri2",dark?mixHex(p.accent,1.25):p.accent);r.setProperty("--pri",dark?mixHex(p.accent,1.05):mixHex(p.accent,.72));r.setProperty("--hdr1",mixHex(p.accent,.45));r.setProperty("--hdr2",mixHex(p.accent,.72));r.setProperty("--hdr3",p.accent)}
+  else["--pri2","--pri","--hdr1","--hdr2","--hdr3"].forEach(k=>r.removeProperty(k));
+  uiLayout()}
+function uiSave(o){lsSet(UI_KEY,JSON.stringify({...uiPref(),...o}));uiApply();try{renderNav();render()}catch(e){}}
+function uiNav(){
+  const p=uiPref();let l=VSEC().slice();if(!UI2())return l;
+  const pos=id=>{const i=p.ord.indexOf(id);return i<0?999:i};l=l.map((s,i)=>({s,i})).sort((a,b)=>pos(a.s.id)-pos(b.s.id)||a.i-b.i).map(x=>x.s);
+  return l.filter(s=>!p.hide.includes(s.id)).map(s=>p.lbl[s.id]?{...s,short:p.lbl[s.id]}:s)}
+addEventListener("resize",uiLayout);
+new MutationObserver(()=>uiApply()).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+const fakeTap=el=>{const o={bubbles:true,pointerId:1,pointerType:"mouse",button:0,clientX:0,clientY:0};el.dispatchEvent(new PointerEvent("pointerdown",o));el.dispatchEvent(new PointerEvent("pointerup",o))};
+
+/* ---- floating windows (work on several things at once) ---- */
+const WINS={};let WZ=300;
+function winBar(){
+  const t=document.getElementById("taskbar");if(!t)return;const l=Object.values(WINS);t.hidden=!l.length;
+  t.innerHTML=l.map(w=>`<button data-wt="${w.key}" class="${!w.min&&w.el.style.zIndex==WZ?"on":""}" title="${esc(w.title)}"><span>${w.icon||""}</span>${esc(w.title)}${w.min?" ▾":""}</button>`).join("")}
+function winFocus(k){const w=WINS[k];if(!w)return;w.el.style.zIndex=++WZ;winBar()}
+function winOpen(key,o){
+  let w=WINS[key];if(w&&w.el.isConnected){w.min=false;w.el.classList.remove("min");winFocus(key);return w}
+  let layer=document.getElementById("winLayer");if(!layer){layer=document.createElement("div");layer.id="winLayer";document.body.appendChild(layer);const t=document.createElement("div");t.id="taskbar";t.hidden=true;document.body.appendChild(t);
+    t.addEventListener("click",e=>{const b=e.target.closest("[data-wt]");if(!b)return;const x=WINS[b.dataset.wt];if(!x)return;if(x.min||x.el.style.zIndex!=WZ){x.min=false;x.el.classList.remove("min");winFocus(x.key)}else{x.min=true;x.el.classList.add("min");winBar()}})}
+  let sv={};try{sv=JSON.parse(lsGet("bfs-win-"+key,"{}"))}catch(e){}
+  const n=Object.keys(WINS).length,W=Math.min(sv.w||o.w||760,innerWidth-16),H=Math.min(sv.h||o.h||560,innerHeight-90),el=document.createElement("div");
+  el.className="win";el.dataset.w=key;
+  el.style.cssText=`left:${Math.min(Math.max(8,sv.l??((innerWidth-W)/2+n*28)),innerWidth-120)}px;top:${Math.min(Math.max(8,sv.t??(70+n*28)),innerHeight-80)}px;width:${W}px;height:${H}px;z-index:${++WZ}`;
+  el.innerHTML=`<div class="win-h"><span class="win-t">${o.icon||""} ${esc(o.title)}</span><span class="win-bt">${o.help?`<button data-wa="help" title="How to use" aria-label="Help">?</button>`:""}<button data-wa="min" title="Minimize" aria-label="Minimize">–</button><button data-wa="max" title="Maximize" aria-label="Maximize">▢</button><button data-wa="x" title="Close" aria-label="Close">✕</button></span></div><div class="win-b"></div><div class="win-rs" title="Drag to resize"></div>`;
+  layer.appendChild(el);w=WINS[key]={key,el,title:o.title,icon:o.icon,min:false,onclose:o.onclose,body:el.querySelector(".win-b")};
+  const save=()=>{if(el.classList.contains("max"))return;const r=el.getBoundingClientRect();lsSet("bfs-win-"+key,JSON.stringify({l:Math.round(r.left),t:Math.round(r.top),w:Math.round(r.width),h:Math.round(r.height)}))};
+  el.addEventListener("pointerdown",()=>{if(el.style.zIndex!=WZ)winFocus(key)});
+  el.querySelector(".win-h").addEventListener("pointerdown",e=>{
+    if(e.target.closest("button")||el.classList.contains("max")||innerWidth<=700)return;e.preventDefault();const r=el.getBoundingClientRect(),sx=e.clientX-r.left,sy=e.clientY-r.top,h=e.currentTarget;try{h.setPointerCapture(e.pointerId)}catch(x){}
+    const mv=ev=>{el.style.left=Math.min(Math.max(-r.width+90,ev.clientX-sx),innerWidth-90)+"px";el.style.top=Math.min(Math.max(0,ev.clientY-sy),innerHeight-50)+"px"},up=()=>{h.removeEventListener("pointermove",mv);h.removeEventListener("pointerup",up);save()};h.addEventListener("pointermove",mv);h.addEventListener("pointerup",up)});
+  el.querySelector(".win-rs").addEventListener("pointerdown",e=>{
+    if(innerWidth<=700)return;e.preventDefault();const r=el.getBoundingClientRect(),h=e.currentTarget;try{h.setPointerCapture(e.pointerId)}catch(x){}
+    const mv=ev=>{el.style.width=Math.max(340,ev.clientX-r.left+8)+"px";el.style.height=Math.max(240,ev.clientY-r.top+8)+"px"},up=()=>{h.removeEventListener("pointermove",mv);h.removeEventListener("pointerup",up);save()};h.addEventListener("pointermove",mv);h.addEventListener("pointerup",up)});
+  el.querySelector(".win-h").addEventListener("dblclick",e=>{if(!e.target.closest("button"))el.classList.toggle("max")});
+  el.addEventListener("click",e=>{const b=e.target.closest("[data-wa]");if(!b)return;const a=b.dataset.wa;
+    if(a==="x"){delete WINS[key];el.remove();o.onclose&&o.onclose();winBar()}else if(a==="min"){w.min=true;el.classList.add("min");winBar()}else if(a==="max")el.classList.toggle("max");else if(a==="help")helpShow(typeof o.help==="function"?o.help():o.help,b)});
+  o.mount(w.body,w);winBar();return w}
+function winClose(key){const w=WINS[key];if(w){delete WINS[key];w.el.remove();w.onclose&&w.onclose();winBar()}}
+
+/* ---- Tools: one window for every tool ---- */
+const TOOLS=[["reduce","🗜","Reduce size",p=>_openReduce(p)],["convert","🔄","Convert",p=>_openConvert(p)],["paging","🪧","Paging sign",()=>_openPaging()],["temp","🗂","Temp files",()=>_openTemp()],["air","✈","Airline codes",()=>openTagAir()]];
+function toolsCenter(key,pre){
+  if(!TOOLS.some(t=>t[0]===key))key=lsGet("bfs-tool-last","reduce");if(!TOOLS.some(t=>t[0]===key))key="reduce";
+  const w=winOpen("tools",{title:"Tools",icon:"🛠",w:940,h:660,help:()=>"tools:"+lsGet("bfs-tool-last","reduce"),mount(body,win){
+    body.innerHTML=`<div class="tc-top"><div class="tc-tabs" id="tc-tabs">${TOOLS.map(t=>`<button data-t="${t[0]}">${t[1]} <span>${t[2]}</span></button>`).join("")}</div><div class="tc-opt"><span class="hint">Several files:</span><div class="segc" id="tc-dl"><button data-dl="files">Separate files</button><button data-dl="zip">One ZIP</button></div></div></div><div id="tc-pane"></div>`;
+    const dlUI=()=>$$("#tc-dl button",body).forEach(b=>b.classList.toggle("on",b.dataset.dl===(DB.ui.dlMode==="zip"?"zip":"files")));dlUI();
+    body.querySelector("#tc-dl").addEventListener("click",e=>{const b=e.target.closest("[data-dl]");if(b){DB.ui.dlMode=b.dataset.dl;save();dlUI()}});
+    win.show=(k,pre)=>{
+      lsSet("bfs-tool-last",k);$$("#tc-tabs button",body).forEach(b=>b.classList.toggle("on",b.dataset.t===k));
+      const host=body.querySelector("#tc-pane");host.innerHTML="";const pane=document.createElement("div");pane.className="tl-pane";host.appendChild(pane);
+      const orig=window.modal;window.modal=(html,cb)=>{pane.innerHTML=`<div class="tl-in">${html}</div>`;try{cb(pane,()=>{})}catch(e){console.error(e)}};
+      try{TOOLS.find(t=>t[0]===k)[3](pre)}finally{window.modal=orig}};
+    body.querySelector("#tc-tabs").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b)win.show(b.dataset.t)})}});
+  w.show(key,pre)}
+const openReduceTool=pre=>UI2()?toolsCenter("reduce",pre):_openReduce(pre),openConvertTool=pre=>UI2()?toolsCenter("convert",pre):_openConvert(pre),openPagingTool=()=>UI2()?toolsCenter("paging"):_openPaging(),openTempTool=()=>UI2()?toolsCenter("temp"):_openTemp();
+/* several files: separate downloads by default (a ZIP is unpacked again unless "One ZIP" is chosen) */
+const _dlFile0=dlFile;
+dlFile=async function(name,blob,type){
+  if(DB.ui.dlMode!=="zip"&&/^(Reduced|Converted|Temporary|Briefing|Bag)-(files|photos)-[\d-]+\.zip$/.test(name)&&typeof JSZip!=="undefined"){
+    try{const z=await JSZip.loadAsync(blob),es=[];z.forEach((p,f)=>{if(!f.dir)es.push([p.split("/").pop(),f])});
+      if(es.length>1){toast(`Downloading ${es.length} files…`);for(let i=0;i<es.length;i++){const b=await es[i][1].async("blob");setTimeout(()=>_dlFile0(es[i][0],b,b.type),i*450)}return}}catch(e){}}
+  return _dlFile0(name,blob,type)};
+
+/* ---- Interface panel: every part of the look is editable ---- */
+function uiPanel(){
+  winOpen("ui",{title:"Interface",icon:"🎨",w:520,h:660,help:"interface",mount(body){
+    const draw=()=>{
+      const p=uiPref(),all=VSEC().slice().map((s,i)=>({s,i})).sort((a,b)=>{const pa=p.ord.indexOf(a.s.id),pb=p.ord.indexOf(b.s.id);return(pa<0?999:pa)-(pb<0?999:pb)||a.i-b.i}).map(x=>x.s);
+      body.innerHTML=`<div class="ui-p">
+       <div class="lbl">Interface style</div><div class="segc" id="ui-m"><button data-v="2" class="${p.mode!=="1"?"on":""}">✨ New (2.0)</button><button data-v="1" class="${p.mode==="1"?"on":""}">🕰 Classic (v1)</button></div><div class="hint">Classic brings back the v1 layout: top menu, Quick access on Home, separate tool buttons.</div>
+       <div class="ui-2">
+       <div class="lbl">Menu position</div><div class="segc" id="ui-s">${[["full","Sidebar"],["rail","Compact sidebar"],["top","Top bar"]].map(([k,l])=>`<button data-v="${k}" class="${p.side===k?"on":""}">${l}</button>`).join("")}</div>
+       <div class="lbl">Accent colour</div><div class="ui-sw">${UI_ACC.map(([n,c])=>`<button data-c="${c}" title="${n}" class="${p.accent===c?"on":""}" style="background:${c}"></button>`).join("")}<input type="color" id="ui-cc" value="${p.accent||"#0e6fc0"}" title="Pick any colour"><button data-c="" class="ui-rs" title="Default colour">↺</button></div>
+       <div class="lbl">Density</div><div class="segc" id="ui-d">${[["cozy","Comfortable"],["compact","Compact"]].map(([k,l])=>`<button data-v="${k}" class="${p.dens===k?"on":""}">${l}</button>`).join("")}</div>
+       <div class="lbl">Text size <b>${p.fs}%</b></div><input type="range" id="ui-fs" min="90" max="125" step="5" value="${p.fs}">
+       <div class="lbl">Corner roundness <b>${p.rad}px</b></div><input type="range" id="ui-rd" min="4" max="24" step="2" value="${p.rad}">
+       <div class="lbl">Menu items <span class="hint">rename · reorder · hide</span></div>
+       <div class="ui-nl">${all.map((s,i)=>`<div class="ui-nr" data-id="${s.id}"><span>${s.icon}</span><input data-lb="${s.id}" value="${esc(p.lbl[s.id]||s.short)}" maxlength="24" aria-label="Name"><button data-mv="-1" ${i?"":"disabled"} title="Up">▲</button><button data-mv="1" ${i<all.length-1?"":"disabled"} title="Down">▼</button><button data-hd="${s.id}" class="${p.hide.includes(s.id)?"off":""}" title="${p.hide.includes(s.id)?"Show":"Hide"}">${p.hide.includes(s.id)?"🚫":"👁"}</button></div>`).join("")}</div>
+       </div>
+       <div class="row" style="margin-top:14px"><button class="btn danger" id="ui-rst">Reset everything</button></div></div>`};
+    draw();
+    body.addEventListener("click",e=>{
+      const p=uiPref();let b;
+      if(b=e.target.closest("#ui-m [data-v]")){uiSave({mode:b.dataset.v});draw();return}
+      if(b=e.target.closest("#ui-s [data-v]")){uiSave({side:b.dataset.v});draw();return}
+      if(b=e.target.closest("#ui-d [data-v]")){uiSave({dens:b.dataset.v});draw();return}
+      if(b=e.target.closest("[data-c]")){uiSave({accent:b.dataset.c});draw();return}
+      if(b=e.target.closest("[data-hd]")){const id=b.dataset.hd;uiSave({hide:p.hide.includes(id)?p.hide.filter(x=>x!==id):[...p.hide,id]});draw();return}
+      if(b=e.target.closest("[data-mv]")){const row=b.closest("[data-id]"),ids=[...body.querySelectorAll("[data-id]")].map(x=>x.dataset.id),i=ids.indexOf(row.dataset.id),j=i+ +b.dataset.mv;if(j>=0&&j<ids.length){[ids[i],ids[j]]=[ids[j],ids[i]];uiSave({ord:ids});draw()}return}
+      if(e.target.closest("#ui-rst")&&confirm("Reset the interface to the defaults?")){lsSet(UI_KEY,"{}");uiApply();try{renderNav();render()}catch(x){}draw()}});
+    body.addEventListener("input",e=>{
+      if(e.target.id==="ui-cc"){uiSave({accent:e.target.value});return}
+      if(e.target.id==="ui-fs"){uiSave({fs:+e.target.value});e.target.previousElementSibling.querySelector("b").textContent=e.target.value+"%";return}
+      if(e.target.id==="ui-rd"){uiSave({rad:+e.target.value});e.target.previousElementSibling.querySelector("b").textContent=e.target.value+"px";return}
+      const lb=e.target.closest("[data-lb]");if(lb){const p=uiPref(),l={...p.lbl},s=VSEC().find(x=>x.id===lb.dataset.lb),v=lb.value.trim();if(!v||(s&&v===s.short))delete l[lb.dataset.lb];else l[lb.dataset.lb]=v;lsSet(UI_KEY,JSON.stringify({...p,lbl:l}));try{renderNav()}catch(x){}}})}})}
+/* ---- side bar footer: tools, widgets, assistant, settings, interface ---- */
+function uiInit(){
+  const f=document.createElement("div");f.id="sideFoot";
+  f.innerHTML=`<button data-sf="tools" title="Tools"><span class="ni">🛠</span><span class="nl">Tools</span></button><button data-sf="widgets" title="Widgets"><span class="ni">🧩</span><span class="nl">Widgets</span></button><button data-sf="ai" title="Assistant (Alt+A)"><span class="ni">✨</span><span class="nl">Assistant</span></button><button data-sf="gear" title="Settings"><span class="ni">⚙</span><span class="nl">Settings</span></button><button data-sf="ui" title="Interface"><span class="ni">🎨</span><span class="nl">Interface</span></button>`;
+  document.body.appendChild(f);
+  f.addEventListener("click",e=>{const b=e.target.closest("[data-sf]");if(!b)return;const k=b.dataset.sf;
+    if(k==="tools")toolsCenter();else if(k==="widgets")typeof widgetsOpen==="function"&&widgetsOpen();else if(k==="ai")typeof aiOpenPanel==="function"&&(aiPanel.hidden?aiOpenPanel():aiClose());else if(k==="gear")fakeTap(document.getElementById("gearBtn"));else if(k==="ui")uiPanel()});
+  uiApply()}
+setTimeout(uiInit,0);
+/* ============ 🧩 WIDGETS 2.0 — personal, one-tap to add, drag, pin on screen ============ */
+const WG_KEY="bfs-wg2",WG_TZ=[["Asia/Bangkok","Bangkok"],["UTC","UTC"],["Asia/Dubai","Dubai"],["Asia/Qatar","Doha"],["Asia/Singapore","Singapore"],["Asia/Hong_Kong","Hong Kong"],["Asia/Tokyo","Tokyo"],["Europe/London","London"],["Europe/Frankfurt","Frankfurt"],["America/New_York","New York"]];
+const WG_TYPES=[["note","📝","Note","Free text, saved as you type"],["list","✅","Checklist","Tick things off"],["clock","🕒","World clocks","Several time zones"],["links","🔗","Links","Your own quick links"],["airlines","✈","Airlines","One tap to an airline’s policy"],["counter","🔢","Counter","Tap + / −"],["countdown","⏳","Countdown","Time left to a date"],["stats","📊","Today","Counts for today"],["brief","📣","Briefings","Latest team briefings"]];
+const wgAll=()=>{try{return JSON.parse(lsGet(WG_KEY,"[]"))}catch(e){return[]}};
+function wgSet(l,render){lsSet(WG_KEY,JSON.stringify(l));if(render!==false)wgRender();document.dispatchEvent(new Event("wg-change"))}
+const wgPatch=(id,fn)=>{const l=wgAll(),w=l.find(x=>x.id===id);if(w){fn(w);wgSet(l,false)}};
+function wgAdd(type){
+  const t=WG_TYPES.find(x=>x[0]===type),l=wgAll(),d={note:{text:""},list:{items:[]},clock:{zones:["Asia/Bangkok","UTC"]},links:{items:[]},airlines:{ids:[]},counter:{n:0},countdown:{to:""},stats:{},brief:{}}[type];
+  l.push({id:uid("w"),type,title:t[2],pin:false,min:false,x:Math.max(12,innerWidth-340-(l.length%5)*22),y:96+(l.length%5)*22,d});wgSet(l);toast(`${t[2]} added to Home — tap 📍 to keep it on screen`)}
+const wgToday=()=>{const td=todayStr(),isT=r=>dayKey(r.ts)===td,sort=DB.sorting.filter(r=>!isMockRec(r)),j=sort.filter(r=>zoneOf(r)==="jaat");
+  return[["📞","Phone today",DB.phone.filter(isT).length],["⏳","Pending",DB.phone.filter(r=>r.status==="Pending").length],["📦","In JAAT",j.filter(r=>r.status!=="Done").length],["⚠","Due",jDueList().length]]};
+function wgBody(w){
+  const d=w.d||{};
+  if(w.type==="note")return `<textarea class="wg-note" data-wgn="${w.id}" rows="5" placeholder="Write here…">${esc(d.text||"")}</textarea>`;
+  if(w.type==="list")return `<div class="wg-li">${(d.items||[]).map((x,i)=>`<label class="wg-r${x.done?" done":""}"><input type="checkbox" data-wglt="${w.id}:${i}"${x.done?" checked":""}><span>${esc(x.t)}</span><button data-wgld="${w.id}:${i}" aria-label="Delete">✕</button></label>`).join("")||`<div class="hint">Nothing yet</div>`}</div><input class="wg-in" data-wgla="${w.id}" placeholder="Add an item — Enter">${(d.items||[]).some(x=>x.done)?`<button class="btn sm" data-wglc="${w.id}">Clear done</button>`:""}`;
+  if(w.type==="clock")return `<div class="wg-ck">${(d.zones||[]).map((z,i)=>`<div class="wg-r"><b>${esc((WG_TZ.find(t=>t[0]===z)||[0,z])[1])}</b><span data-tz="${z}"></span><button data-wgcx="${w.id}:${i}" aria-label="Remove">✕</button></div>`).join("")}</div><select class="wg-in" data-wgca="${w.id}"><option value="">＋ add a time zone…</option>${WG_TZ.filter(t=>!(d.zones||[]).includes(t[0])).map(t=>`<option value="${t[0]}">${t[1]}</option>`).join("")}</select>`;
+  if(w.type==="links")return `<div class="wg-li">${(d.items||[]).map((x,i)=>`<div class="wg-r"><a href="${esc(safeUrl(x.u)||"#")}" target="_blank" rel="noopener">${esc(x.t)}</a><button data-wgkx="${w.id}:${i}" aria-label="Remove">✕</button></div>`).join("")||`<div class="hint">No links yet</div>`}</div><div class="wg-2"><input class="wg-in" data-wgk1="${w.id}" placeholder="Name"><input class="wg-in" data-wgk2="${w.id}" placeholder="https://…"><button class="btn sm pri" data-wgka="${w.id}">＋</button></div>`;
+  if(w.type==="airlines")return `<div class="wg-ch">${(d.ids||[]).map(id=>{const a=DB.emaildir.find(x=>x.id===id);return a?`<span class="wg-chip"><button data-wgao="${a.id}" title="${esc(a.name)} — open policy">${esc(a.code)}</button><button data-wgax="${w.id}:${a.id}" aria-label="Remove">✕</button></span>`:""}).join("")||`<div class="hint">Add the airlines you use most</div>`}</div><select class="wg-in" data-wgaa="${w.id}"><option value="">＋ add an airline…</option>${DB.emaildir.filter(a=>!(d.ids||[]).includes(a.id)).sort((x,y)=>String(x.code).localeCompare(String(y.code))).map(a=>`<option value="${a.id}">${esc(a.code)} · ${esc(a.name)}</option>`).join("")}</select>`;
+  if(w.type==="counter")return `<div class="wg-cn"><button data-wgcn="${w.id}:-1">−</button><b>${+d.n||0}</b><button data-wgcn="${w.id}:1">＋</button></div><button class="btn sm" data-wgcn="${w.id}:0">Reset</button>`;
+  if(w.type==="countdown")return `<input class="wg-in" type="datetime-local" data-wgcd="${w.id}" value="${esc(d.to||"")}"><div class="wg-big" data-cd="${esc(d.to||"")}">—</div>`;
+  if(w.type==="stats")return `<div class="wg-st">${wgToday().map(([i,l,n])=>`<div><span>${i}</span><b>${n}</b><small>${l}</small></div>`).join("")}</div>`;
+  if(w.type==="brief"){const l=DB.briefings.slice().sort((a,b)=>b.ts.localeCompare(a.ts)).slice(0,3);return `<div class="wg-li">${l.map(b=>`<button class="wg-bf" data-wgbf>${isRead(b)?"":"● "}<b>${esc(b.title)}</b><small>${esc(fmt(b.ts))}</small></button>`).join("")||`<div class="hint">No briefings</div>`}</div>`}
+  return ""}
+function wgCard(w,fl){
+  const t=WG_TYPES.find(x=>x[0]===w.type)||[0,"",""];
+  return `<div class="wgt${w.min?" min":""}${fl?" fl":""}" data-wid="${w.id}"${fl?` style="left:${Math.min(Math.max(0,w.x),innerWidth-120)}px;top:${Math.min(Math.max(60,w.y),innerHeight-60)}px"`:""}><div class="wgt-h"><span class="wgt-i">${t[1]}</span><input class="wgt-ti" data-wgti="${w.id}" value="${esc(w.title)}" maxlength="30" aria-label="Title"><span class="wgt-b"><button data-wgpin="${w.id}" title="${w.pin?"Pinned on screen — tap to move it back to Home":"Keep on screen in every section"}">${w.pin?"📌":"📍"}</button><button data-wgmin="${w.id}" title="${w.min?"Expand":"Collapse"}">${w.min?"▾":"▴"}</button><button data-wgx="${w.id}" title="Remove">✕</button></span></div>${w.min?"":`<div class="wgt-c">${wgBody(w)}</div>`}</div>`}
+function wgRender(){
+  let lay=document.getElementById("wgLayer");if(!lay){lay=document.createElement("div");lay.id="wgLayer";document.body.appendChild(lay)}
+  lay.innerHTML=wgAll().filter(w=>w.pin).map(w=>wgCard(w,true)).join("");wgMountHome();wgTick()}
+function wgMountHome(){
+  document.getElementById("wgHome")?.remove();if(typeof VIEW==="undefined"||VIEW.mode!=="home"||!UI2())return;const main=document.getElementById("main");if(!main)return;
+  const l=wgAll().filter(w=>!w.pin),s=document.createElement("section");s.id="wgHome";s.className="wg-home";
+  s.innerHTML=`<div class="wg-hh"><b>🧩 Your widgets</b><span class="hint">Only you see these · 📍 keeps a widget on screen in every section</span><span style="flex:1"></span><button class="btn sm pri" data-wgopen>＋ Add widget</button></div><div class="wg-grid">${l.map(w=>wgCard(w,false)).join("")||`<div class="empty" style="grid-column:1/-1">No widgets here yet — press ＋ Add widget and pick one.</div>`}</div>`;main.appendChild(s)}
+function wgTick(){
+  document.querySelectorAll("[data-tz]").forEach(e=>{try{const n=new Date();e.textContent=n.toLocaleTimeString("en-GB",{timeZone:e.dataset.tz,hour:"2-digit",minute:"2-digit"})+" · "+n.toLocaleDateString("en-GB",{timeZone:e.dataset.tz,day:"2-digit",month:"short"})}catch(x){}});
+  document.querySelectorAll("[data-cd]").forEach(e=>{const t=e.dataset.cd;if(!t){e.textContent="Pick a date & time";return}const ms=new Date(t)-Date.now();if(ms<=0){e.textContent="Time is up ✓";return}const s=Math.floor(ms/1000);e.textContent=`${Math.floor(s/86400)}d ${String(Math.floor(s%86400/3600)).padStart(2,"0")}h ${String(Math.floor(s%3600/60)).padStart(2,"0")}m ${String(s%60).padStart(2,"0")}s`})}
+setInterval(wgTick,1000);
+function widgetsOpen(){
+  winOpen("widgets",{title:"Widgets",icon:"🧩",w:500,h:560,help:"widgets",mount(body,win){
+    const draw=()=>{const l=wgAll();body.innerHTML=`<div class="hint" style="margin-bottom:8px">Tap a widget to add it. It appears on Home — press 📍 on it to keep it on your screen in every section, and drag its title bar to move it.</div><div class="wg-gal">${WG_TYPES.map(t=>`<button class="wg-gt" data-wga="${t[0]}"><span>${t[1]}</span><b>${t[2]}</b><small>${t[3]}</small></button>`).join("")}</div>${l.length?`<div class="lbl" style="margin-top:14px">Your widgets</div>${l.map(w=>{const t=WG_TYPES.find(x=>x[0]===w.type);return `<div class="wg-row"><span>${t?t[1]:""}</span><b>${esc(w.title)}</b><span class="hint">${w.pin?"on screen":"Home"}</span><span style="flex:1"></span><button class="btn sm" data-wgpin="${w.id}">${w.pin?"📌 Unpin":"📍 Pin"}</button><button class="btn sm danger" data-wgx="${w.id}">🗑</button></div>`}).join("")}`:""}`};
+    draw();const on=()=>{if(!win.el.isConnected)return document.removeEventListener("wg-change",on);draw()};document.addEventListener("wg-change",on);
+    body.addEventListener("click",e=>{const b=e.target.closest("[data-wga]");if(b)wgAdd(b.dataset.wga)})}})}
+document.addEventListener("click",e=>{
+  let b;const L=()=>wgAll();
+  if(e.target.closest("[data-wgopen]")){widgetsOpen();return}
+  if(b=e.target.closest("[data-wgpin]")){const l=L(),w=l.find(x=>x.id===b.dataset.wgpin);if(w){w.pin=!w.pin;if(w.pin){w.x=Math.max(12,innerWidth-340);w.y=96}wgSet(l)}return}
+  if(b=e.target.closest("[data-wgmin]")){const l=L(),w=l.find(x=>x.id===b.dataset.wgmin);if(w){w.min=!w.min;wgSet(l)}return}
+  if(b=e.target.closest("[data-wgx]")){const l=L(),w=l.find(x=>x.id===b.dataset.wgx);if(w&&(!JSON.stringify(w.d).replace(/[\[\]{}",:\w]*/g,"").length||confirm(`Remove “${w.title}”?`)))wgSet(l.filter(x=>x.id!==w.id));return}
+  if(b=e.target.closest("[data-wglt]")){const[id,i]=b.dataset.wglt.split(":");wgPatch(id,w=>{w.d.items[+i].done=b.checked});wgRender();return}
+  if(b=e.target.closest("[data-wgld]")){const[id,i]=b.dataset.wgld.split(":");wgPatch(id,w=>{w.d.items.splice(+i,1)});wgRender();return}
+  if(b=e.target.closest("[data-wglc]")){wgPatch(b.dataset.wglc,w=>{w.d.items=w.d.items.filter(x=>!x.done)});wgRender();return}
+  if(b=e.target.closest("[data-wgcx]")){const[id,i]=b.dataset.wgcx.split(":");wgPatch(id,w=>{w.d.zones.splice(+i,1)});wgRender();return}
+  if(b=e.target.closest("[data-wgkx]")){const[id,i]=b.dataset.wgkx.split(":");wgPatch(id,w=>{w.d.items.splice(+i,1)});wgRender();return}
+  if(b=e.target.closest("[data-wgka]")){const id=b.dataset.wgka,card=b.closest(".wgt"),t=card.querySelector("[data-wgk1]").value.trim(),u=card.querySelector("[data-wgk2]").value.trim();if(!t||!safeUrl(u)){toast("Enter a name and a web address (https://…)");return}wgPatch(id,w=>{w.d.items.push({t,u:safeUrl(u)})});wgRender();return}
+  if(b=e.target.closest("[data-wgao]")){go("hub",{air:b.dataset.wgao,tab:"policy"});return}
+  if(b=e.target.closest("[data-wgax]")){const[id,a]=b.dataset.wgax.split(":");wgPatch(id,w=>{w.d.ids=w.d.ids.filter(x=>x!==a)});wgRender();return}
+  if(b=e.target.closest("[data-wgcn]")){const[id,v]=b.dataset.wgcn.split(":");wgPatch(id,w=>{w.d.n=+v===0?0:(+w.d.n||0)+ +v});wgRender();return}
+  if(e.target.closest("[data-wgbf]")){document.getElementById("bellBtn").click();bellTab="brf";bellPaint();return}
+});
+document.addEventListener("input",e=>{
+  let b;
+  if(b=e.target.closest("[data-wgn]"))wgPatch(b.dataset.wgn,w=>{w.d.text=b.value});
+  else if(b=e.target.closest("[data-wgti]"))wgPatch(b.dataset.wgti,w=>{w.title=b.value})});
+document.addEventListener("keydown",e=>{
+  let b;if(e.key==="Enter"&&(b=e.target.closest("[data-wgla]"))){const t=b.value.trim();if(!t)return;wgPatch(b.dataset.wgla,w=>{w.d.items.push({t,done:false})});wgRender();setTimeout(()=>{const n=document.querySelector(`[data-wgla="${b.dataset.wgla}"]`);n&&n.focus()},0)}});
+document.addEventListener("change",e=>{
+  let b;
+  if((b=e.target.closest("[data-wgca]"))&&b.value){wgPatch(b.dataset.wgca,w=>{w.d.zones.push(b.value)});wgRender()}
+  else if((b=e.target.closest("[data-wgaa]"))&&b.value){wgPatch(b.dataset.wgaa,w=>{w.d.ids.push(b.value)});wgRender()}
+  else if(b=e.target.closest("[data-wgcd]")){wgPatch(b.dataset.wgcd,w=>{w.d.to=b.value});wgRender()}});
+/* drag a pinned widget by its title bar */
+document.addEventListener("pointerdown",e=>{
+  const h=e.target.closest(".wgt.fl .wgt-h");if(!h||e.target.closest("button,input"))return;e.preventDefault();
+  const el=h.parentElement,id=el.dataset.wid,r=el.getBoundingClientRect(),sx=e.clientX-r.left,sy=e.clientY-r.top;try{h.setPointerCapture(e.pointerId)}catch(x){}
+  const mv=ev=>{el.style.left=Math.min(Math.max(0,ev.clientX-sx),innerWidth-100)+"px";el.style.top=Math.min(Math.max(60,ev.clientY-sy),innerHeight-50)+"px"},up=()=>{h.removeEventListener("pointermove",mv);h.removeEventListener("pointerup",up);wgPatch(id,w=>{w.x=parseInt(el.style.left);w.y=parseInt(el.style.top)})};
+  h.addEventListener("pointermove",mv);h.addEventListener("pointerup",up)});
+{const _rnW=render;render=function(){const r=_rnW.apply(this,arguments);try{wgMountHome();helpSoon()}catch(e){}return r}}
+setTimeout(wgRender,50);
+
+/* ============ ❓ HELP — one small "?" per section and sub-section ============ */
+const HELP={
+ home:{t:"Home",h:"<ul><li>Counts for today and a card for every section.</li><li><b>🧩 Your widgets</b>: add notes, checklists, clocks, links… with ＋ Add widget; 📍 keeps one on screen in every section.</li><li>Use the <b>search bar</b> at the top to find a template, airline, document, system user or record.</li><li><b>✨ Assistant</b> understands short commands: “tg ahl”, “qr email”, “find file delay”.</li></ul>"},
+ email:{t:"Email Templates",h:"<ul><li>Ready-made e-mails for every baggage situation. Search or filter, open a template, then pick <b>English / ไทย / 中文</b>.</li><li>Copy the <b>subject</b> or the <b>text</b> with one tap. ⭐ marks your favourites.</li><li>Inside each template, <b>✉ Airline e-mails</b> lets you search station / staff addresses and copy one, a group or several ticked ones.</li><li>＋ New template adds your own (administrator).</li></ul>"},
+ "email:tpl":{t:"Email Templates",h:"<ul><li>Filter by airline, type (AHL, DPR, OHD…) and audience.</li><li>Open a template to see it in English, Thai or Chinese, then copy the subject / text.</li><li>Use <b>✉ Airline e-mails</b> in the template to search and copy an airline’s addresses.</li></ul>"},
+ "email:telex":{t:"Teletype addresses (TELEX)",h:"<ul><li>Teletype addresses per airline for rush-bag messages.</li><li>Click an address to copy it, or use Copy all. The <b>Copy separator</b> (; or ,) is applied to every “Copy all”.</li></ul>"},
+ hub:{t:"Airline Hub",h:"<ul><li>Pick an airline once (list on the left or the search box) and switch tabs: <b>Policy · Documents · Emails · Systems</b> and any tab the administrator added.</li><li>📌 pins an airline, ⭐ favourites it.</li><li>Administrators can ⚙ Customize tabs (rename, hide, add your own).</li></ul>"},
+ "hub:policy":{t:"Policy",h:"<ul><li>One card per topic: AHL (delayed), DPR (damaged), OHD (on-hand), rush bag, compensation, kit, walkie talkie…</li><li>Administrators can edit, drag ⠿ to reorder, attach files (📎) and keep a “Mention” note.</li><li>Changes appear in the 🔔 bell with a detailed change log.</li><li>Quick answer: ask the Assistant “tg ahl”.</li></ul>"},
+ "hub:docs":{t:"Documents",h:"<ul><li>Forms and papers per airline, grouped by category, each with notes and attached files (👁 preview, ⬇ download).</li><li>Administrators add / edit documents and attach files.</li></ul>"},
+ "hub:dir":{t:"Email directory",h:"<ul><li>Station and staff addresses per subject (e.g. BKK Station Staff).</li><li>Click an address to copy it; Copy all uses your ; / , separator.</li></ul>"},
+ "hub:sys":{t:"Systems",h:"<ul><li>System names, links, user IDs and passwords for each airline. <b>Passwords are stored as plain text and visible to everyone who uses the app</b> — keep only shared team logins here.</li><li>Tap Copy to copy a user ID or password; only administrators can add or edit.</li></ul>"},
+ "hub:note":{t:"Custom tab",h:"<ul><li>A tab the administrator created: subjects with details per airline.</li><li>Administrators add, edit, delete and reorder the subjects.</li></ul>"},
+ contact:{t:"Contact History",h:"<ul><li>Record every <b>phone pick-up</b> and <b>office 1st-floor</b> contact: contact, topic, reference, remark and status.</li><li>Use the filters and the dashboard / statistics; edit or delete a record with its buttons.</li><li>Quick start: ask the Assistant “new phone record …”.</li></ul>"},
+ "contact:phone":{t:"Phone Pick-up",h:"<ul><li>＋ New record: contact no., topic, case reference, remark, status.</li><li>Statuses show what is still pending.</li></ul>"},
+ "contact:office":{t:"Office 1st floor",h:"<ul><li>Same as phone records, plus the type of report (AHL / DPR / OHD / Switch).</li></ul>"},
+ sorting:{t:"Sorting Bag Record",h:"<ul><li>Record every bag with photo, tag number (scan the barcode 📷), description (IATA colour / type / elements), flights, AHL and notes. Up to 5 bags at once.</li><li>☑ Select mode: download photos, delete photos or records in bulk. 📄 PDF slips and summaries.</li><li>Records are deleted automatically — see the warning on each record.</li></ul>"},
+ "sorting:tbt":{t:"Sorting Area (TBT)",h:"<ul><li>Bags recorded in the BKK TBT sorting area, forwarded or pending.</li><li>Records are deleted automatically <b>21 days</b> after they were recorded.</li></ul>"},
+ "sorting:jaat":{t:"Office / JAAT",h:"<ul><li>Bags kept in the JAAT room: Pending → Followed → Done, with a due date.</li><li>Take-out alerts appear when a bag is due or over. Done records are deleted after 3 days; Pending / Followed after 10 days.</li></ul>"},
+ "tools:reduce":{t:"Reduce size",h:"<ul><li>Make PDF and image files smaller. Drop files, choose a level, then download. Several files download separately (or as one ZIP — choose at the top).</li></ul>"},
+ "tools:convert":{t:"Convert",h:"<ul><li>Convert PNG / JPEG / WebP / PDF, or combine several into one PDF (drag ⠿ to reorder).</li></ul>"},
+ "tools:paging":{t:"Paging sign",h:"<ul><li>Makes an A4 landscape sign for passengers of a delayed bag: logo, “BAGGAGE DELAY”, flight and date, names and the contact text — sized automatically.</li><li>Administrators set up airline templates (logo, wording).</li></ul>"},
+ "tools:temp":{t:"Temporary files",h:"<ul><li>Attach photos / files that everyone can see. They are deleted automatically after <b>2 days</b>.</li><li>Click a file to preview it; tick several to download or delete together.</li></ul>"},
+ "tools:air":{t:"Airline codes",h:"<ul><li>Maps the first digits of a 10-digit bag tag to the airline’s IATA code, so tags are recognised automatically.</li></ul>"},
+ widgets:{t:"Widgets",h:"<ul><li>Pick a widget to add it. It shows on Home; 📍 keeps it on screen in every section and you can drag its title bar.</li><li>Widgets are saved on this device only.</li></ul>"},
+ interface:{t:"Interface",h:"<ul><li>Change colours, menu position, text size and which menu items you see.</li><li>🕰 Classic (v1) brings the old layout back.</li></ul>"}
+};
+const TIPRE=/(drag|click|tap|double|editable|automatically|reorder|press|hold|swipe)/i;
+function helpShow(key,anchor){
+  const h=HELP[key]||HELP[key.split(":")[0]];if(!h)return;let pop=document.getElementById("helpPop");if(!pop){pop=document.createElement("div");pop.id="helpPop";document.body.appendChild(pop)}
+  const ex=anchor&&anchor.dataset.extra?JSON.parse(anchor.dataset.extra):[];
+  pop.innerHTML=`<div class="hp-h"><b>❓ ${esc(h.t)}</b><button data-hpx aria-label="Close">✕</button></div><div class="hp-b">${h.h}${ex.length?`<div class="hp-x"><b>Tips on this page</b><ul>${ex.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}</div>`;pop.hidden=false;
+  const r=anchor?anchor.getBoundingClientRect():null;if(r&&innerWidth>700){pop.style.left=Math.min(Math.max(8,r.left),innerWidth-380)+"px";pop.style.top=Math.min(r.bottom+8,innerHeight-260)+"px"}else{pop.style.left="";pop.style.top=""}}
+const tabKey=t=>{const on=t.querySelector(".on,.act,[aria-selected=true]");const tx=(on?on.textContent:"").trim();
+  if(t.id==="hb-tabs"){const id=on&&on.dataset.ht;return id==="policy"?"hub:policy":id==="docs"?"hub:docs":id==="dir"?"hub:dir":id==="sys"?"hub:sys":"hub:note"}
+  return /Teletype/.test(tx)?"email:telex":/Email Templ/.test(tx)?"email:tpl":/Phone/.test(tx)?"contact:phone":/Office 1st/.test(tx)?"contact:office":/Sorting Area/.test(tx)?"sorting:tbt":/JAAT/.test(tx)?"sorting:jaat":"hub"};
+function helpInject(){
+  const main=document.getElementById("main");if(!main||!UI2())return;
+  main.querySelectorAll("h1,h2").forEach(h=>{
+    if(h.querySelector(".hq")||!h.offsetParent)return;const t=h.textContent;
+    const key=/Welcome/.test(t)?"home":/Teletype/.test(t)?"email:telex":/Email Template/.test(t)?"email":/Airlines Policy/.test(t)?"hub:policy":/Documents/.test(t)?"hub:docs":/Email Directory/.test(t)?"hub:dir":/Airline Hub/.test(t)?"hub":/Contact History/.test(t)?"contact":/Sorting Bag/.test(t)?"sorting":"";if(!key)return;
+    const b=document.createElement("button");b.className="hq";b.type="button";b.dataset.help=key;b.title="How to use this section";b.textContent="?";h.appendChild(b)});
+  main.querySelectorAll(".tabs,#hb-tabs").forEach(t=>{if(t.querySelector(".hq")||!t.offsetParent)return;const b=document.createElement("button");b.className="hq tq";b.type="button";b.dataset.helpTabs="1";b.title="How to use this tab";b.textContent="?";t.appendChild(b)});
+  /* tip-like descriptions move into the nearest ? button */
+  const hqs=[...main.querySelectorAll(".hq")];
+  main.querySelectorAll(".sec-head .hint,.crumb").forEach(el=>{
+    if(el.dataset.tipDone||el.closest("table,.modal"))return;const tx=el.textContent.trim();if(!TIPRE.test(tx)||tx.length>200)return;
+    const segs=tx.split(" · "),tips=segs.filter(s=>TIPRE.test(s)),keep=segs.filter(s=>!TIPRE.test(s));if(!tips.length)return;
+    let host=null;for(const q of hqs){if(q.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING)host=q;else break}if(!host)return;
+    const cur=host.dataset.extra?JSON.parse(host.dataset.extra):[];tips.forEach(x=>{if(!cur.includes(x))cur.push(x)});host.dataset.extra=JSON.stringify(cur);
+    el.dataset.tipDone="1";if(keep.length)el.textContent=keep.join(" · ");else el.style.display="none"})}
+let helpT=0;const helpSoon=()=>{clearTimeout(helpT);helpT=setTimeout(helpInject,120)};
+document.addEventListener("click",e=>{
+  let b;
+  if(b=e.target.closest("[data-hpx]")){document.getElementById("helpPop").hidden=true;return}
+  if(b=e.target.closest(".hq[data-help]")){helpShow(b.dataset.help,b);return}
+  if(b=e.target.closest(".hq[data-help-tabs],.hq[data-helpTabs],[data-help-tabs]")){}
+  if(b=e.target.closest("[data-help-tabs]")||e.target.closest("[data-helpTabs]")){helpShow(tabKey(b.parentElement),b);return}
+  if(b=e.target.closest("[data-help-key]")){helpShow(b.dataset.helpKey,b);return}
+  const pop=document.getElementById("helpPop");if(pop&&!pop.hidden&&!e.target.closest("#helpPop"))pop.hidden=true},true);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){const p=document.getElementById("helpPop");if(p)p.hidden=true}});
+setTimeout(()=>{const m=document.getElementById("main");if(m)new MutationObserver(helpSoon).observe(m,{childList:true,subtree:true,attributes:true,attributeFilter:["hidden","class"]});helpSoon()},300);
 /* ============ 🗓 UPDATE ROADMAP (administrator only) ============ */
 const RM_ST=[["plan","Planned","#2563eb"],["wip","In progress","#d97706"],["done","Done","#16a34a"],["drop","Dropped","#6b7280"]];
 const rmItems=()=>{const d=DB.settings.find(x=>x.id==="roadmap");return d&&Array.isArray(d.items)?d.items:[]};
@@ -4489,7 +4837,7 @@ function openRoadmap(){
 function buildIndex(){
   const ix=[];
   SECTIONS.forEach(s=>ix.push({sec:s.id,secName:s.short,title:s.name,sub:s.desc,crumb:"Section",text:(s.name+" "+s.desc+" "+s.kw).toLowerCase(),go:()=>go(s.id)}));
-  DB.templates.forEach(t=>ix.push({sec:"email",secName:"Email Templates",title:dEn(t)+(dTh(t)?" · "+dTh(t):""),sub:(t.subject?"Subject: "+t.subject+" — ":"")+t.en.replace(/\s+/g," ").slice(0,110),crumb:`Email Templates › ${airLabel(t.airline)} › ${t.type}`,text:[t.airline,airLabel(t.airline),t.type,t.aud,t.titleEn,t.titleTh,dEn(t),dTh(t),t.subject,t.en,t.th,zhOf(t)].join(" ").toLowerCase(),tags:tagsHTML(t),go:()=>go("email",{tpl:t.id})}));
+  DB.templates.forEach(t=>ix.push({ref:{k:"tpl",id:t.id},sec:"email",secName:"Email Templates",title:dEn(t)+(dTh(t)?" · "+dTh(t):""),sub:(t.subject?"Subject: "+t.subject+" — ":"")+t.en.replace(/\s+/g," ").slice(0,110),crumb:`Email Templates › ${airLabel(t.airline)} › ${t.type}`,text:[t.airline,airLabel(t.airline),t.type,t.aud,t.titleEn,t.titleTh,dEn(t),dTh(t),t.subject,t.en,t.th,zhOf(t)].join(" ").toLowerCase(),tags:tagsHTML(t),go:()=>go("email",{tpl:t.id})}));
   ["phone","office"].forEach(k=>DB[k].forEach(r=>ix.push({sec:"contact",secName:"Contact History",title:`${r.ref||"(no case ref)"} — ${r.topic}`,sub:`${r.contact?r.contact+" · ":""}${r.status} · ${r.remark||""}`.slice(0,120),crumb:`Contact History › ${CFG[k].label} › ${fmt(r.ts)}`,text:[r.ref,r.contact,r.topic,r.rtype,r.remark,r.status,CFG[k].label,"contact history"].join(" ").toLowerCase(),go:()=>go("contact",{tab:k,q:r.ref||r.contact||""})})));
   DB.sorting.filter(r=>!isMockRec(r)).forEach(r=>{const cm=(r.history||[]).filter(x=>/^(Comment|Note):/.test(x.text)).map(x=>x.text);ix.push({sec:"sorting",secName:"Sorting Bag Record",title:`${r.tagNumber} — ${legsTxt(r)}`,sub:`${bagTxt(r)} · ${r.status} · AHL/Email: ${r.ahlCase||"—"}${cm.length?" · "+cm[cm.length-1]:""}`.slice(0,140),crumb:`Sorting Bag Record › Dashboard › ${r.createdAt||""}`,text:[r.tagNumber,r.flightNumber,legsOf(r).map(l=>l.date).join(" "),rColor(r).name,bagTxt(r),(bagTypeInfo(r.bagType)||[])[1],r.ahlCase,r.status,(r.history||[]).map(x=>x.text).join(" "),"sorting bag record tbt"+(r.zone==="jaat"?" office jaat room":"")].join(" ").toLowerCase(),go:()=>go("sorting",{q:r.tagNumber,z:zoneOf(r)})})});
   DB.emaildir.forEach(a=>{const at=airTitle(a),pd=policyFor(a).doc;
@@ -4508,9 +4856,9 @@ function buildIndex(){
   /* airline systems (name / user ID — never the password), the administrator's own hub tabs, and every attached document file */
   DB.emaildir.forEach(a=>{
     const at=`${a.code} · ${a.name}`,ad=adFor(a);
-    (ad.systems||[]).forEach(s=>ix.push({sec:"hub",secName:"Airline Hub",title:`${a.code} · ${s.name}`,sub:`System · User ID: ${s.user||"—"}${s.url?" · "+s.url:""}`,crumb:`Airline Hub › Systems › ${at}`,text:["system systems login user id username account",at,s.name,s.user,s.url,s.note].join(" ").toLowerCase(),copy:s.user||undefined,go:()=>go("hub",{air:a.id,tab:"sys"})}));
+    (ad.systems||[]).forEach(s=>ix.push({sec:"hub",secName:"Airline Hub",title:`${a.code} · ${s.name}`,sub:`System · User ID: ${s.user||"—"}${s.url?" · "+s.url:""}`,crumb:`Airline Hub › Systems › ${at}`,text:["system systems login user id username account",at,s.name,s.user,s.url,s.note].join(" ").toLowerCase(),copy:s.user||undefined,ref:{k:"sys",air:a.id,id:s.id},go:()=>go("hub",{air:a.id,tab:"sys"})}));
     Object.entries(ad.tabs||{}).forEach(([tid,l])=>{const tb=hubTabs(true).find(x=>x.id===tid);if(!tb)return;(l||[]).forEach(it=>ix.push({sec:"hub",secName:"Airline Hub",title:`${a.code} · ${it.title}`,sub:txt(it.text).replace(/\s+/g," ").slice(0,110),crumb:`Airline Hub › ${tb.label} › ${at}`,text:[tb.label,at,it.title,it.text].join(" ").toLowerCase(),go:()=>go("hub",{air:a.id,tab:tid})}))});
-    docFor(a).items.forEach(it=>{const cn=catName(it.cat);[...(it.files||[]),...(it.exFiles||[])].forEach(f=>ix.push({sec:"documents",secName:"Documents",title:f.name,sub:`${at} · ${it.title}`,crumb:`Documents › ${at} › ${cn} › file`,text:["document file attachment",at,cn,it.title,f.name].join(" ").toLowerCase(),go:()=>go("documents",{air:a.id,did:it.id})}))});
+    docFor(a).items.forEach(it=>{const cn=catName(it.cat);[...(it.files||[]),...(it.exFiles||[])].forEach(f=>ix.push({sec:"documents",secName:"Documents",title:f.name,sub:`${at} · ${it.title}`,crumb:`Documents › ${at} › ${cn} › file`,text:["document file attachment",at,cn,it.title,f.name].join(" ").toLowerCase(),ref:{k:"doc",air:a.id,id:it.id},go:()=>go("documents",{air:a.id,did:it.id})}))});
   });
   return ix;
 }
@@ -4832,7 +5180,7 @@ const toolHead=(ic,t,sub)=>`<div class="tl-head"><div class="tl-ic">${ic}</div><
 const keepBar=()=>`<div class="row" style="margin-top:8px;gap:10px;flex-wrap:wrap"><button class="btn sm" id="tp-open">🗂 Add from temporary files</button><label class="chk"><input type="checkbox" id="tp-auto"> Auto-keep results for 2 days (cloud)</label></div><div class="tl-pick" id="tp-pick" hidden></div>`;
 
 /* ---------- 🗜 FILE SIZE REDUCER ---------- */
-function openReduceTool(pre){
+function _openReduce(pre){
   const items=[];let busy=false,kq=Promise.resolve();
   if(!DB.ui.toolLevel)DB.ui.toolLevel="balanced";if(DB.ui.toolFmtV!==2){DB.ui.toolFmt="smart";DB.ui.toolFmtV=2;save()}
   modal(toolHead("🗜","File Size Reducer","Make PDF and image files smaller — many at once. Runs in your browser; nothing is uploaded unless you press ☁ Keep.")+
@@ -4840,7 +5188,7 @@ function openReduceTool(pre){
   `<div class="tl-opts"><div><label>Compression level</label><div class="segc" id="rt-lvl"><button data-l="light">Light</button><button data-l="balanced">Balanced</button><button data-l="strong">Strong</button></div><div class="hint" id="rt-lvh" style="margin-top:4px"></div></div>
    <div><label>Image output format</label><select id="rt-fmt"><option value="smart">Smart — best format for each image (recommended)</option><option value="same">Same as original</option><option value="jpeg">Convert to JPEG (smallest)</option><option value="webp">Convert to WebP</option></select></div></div>
    <div class="note">ℹ️ <b>PDF:</b> Light keeps the text and only re-packs the file; Balanced / Strong re-draw each page as an image, so <b>text can no longer be selected</b>. If a result is not smaller, the original is kept.</div>
-   <div class="tl-sum"><span id="rt-sum" class="hint"></span><span class="row"><button class="btn sm" id="rt-re">▶ Compress again</button><button class="btn sm" id="rt-keep">☁ Keep all (2 days)</button><button class="btn sm pri" id="rt-zip">⬇ Download all (ZIP)</button><button class="btn sm danger" id="rt-clr">Clear</button></span></div><div id="rt-list"></div>`,
+   <div class="tl-sum"><span id="rt-sum" class="hint"></span><span class="row"><button class="btn sm" id="rt-re">▶ Compress again</button><button class="btn sm" id="rt-keep">☁ Keep all (2 days)</button><button class="btn sm pri" id="rt-zip">⬇ Download all</button><button class="btn sm danger" id="rt-clr">Clear</button></span></div><div id="rt-list"></div>`,
   (bg,close)=>{
     bg.firstChild.style.maxWidth="980px";const $b=s=>$(s,bg);
     const opt=()=>({...RL[DB.ui.toolLevel],fmt:DB.ui.toolFmt});
@@ -4944,7 +5292,7 @@ async function convertOne(it,to,note){
   if(to==="pdf2png"||to==="pdf2jpg"){if(!isPdfFile(f))throw new Error("Not a PDF");return pdfToImages(f,to==="pdf2png"?"image/png":"image/jpeg",+DB.ui.cvDpi,q,(p,n)=>note(`page ${p}/${n}`))}
   throw new Error("Unknown conversion");
 }
-function openConvertTool(pre){
+function _openConvert(pre){
   const cvItems=[],cv={combined:null,kept:""};let cbusy=false,cvNote="",kq=Promise.resolve();
   if(!DB.ui.cvTo||!CVT.some(c=>c[0]===DB.ui.cvTo))DB.ui.cvTo="pdfall";if(!DB.ui.cvQ)DB.ui.cvQ="high";if(!DB.ui.cvPs)DB.ui.cvPs="fit";if(!DB.ui.cvDpi)DB.ui.cvDpi=150;
   modal(toolHead("🔄","File Converter","Convert PNG, JPEG, WebP and PDF — or combine photos and PDFs into one PDF. Runs in your browser; nothing is uploaded unless you press ☁ Keep.")+
@@ -5021,7 +5369,7 @@ function openConvertTool(pre){
 }
 
 /* ---------- 🗂 TEMPORARY FILES (cloud, deleted after 2 days) ---------- */
-function openTempTool(){
+function _openTemp(){
   const up=[],SEL=new Set();
   modal(toolHead("🗂","Temporary files","Attach photos and files, or keep results from the other tools. They sync in the cloud and are <b>deleted automatically after 2 days</b>. Everyone who uses this app can see them. Click a file to preview it.")+
   `<div class="tl-drop" id="tp-drop"><span style="font-size:28px">📎</span><div><b>Drop photos / files here</b> or click to attach<br><span class="hint">Any file up to ${fmtSize(TMP_MAX)} · kept for 2 days</span></div><input id="tp-f" type="file" multiple hidden></div>
@@ -5033,7 +5381,7 @@ function openTempTool(){
     const chosen=()=>{const l=tmpLive();return[...SEL].map(id=>l.find(m=>m.id===id)).filter(Boolean)};
     function bar(){
       const sel=chosen(),b=$b("#tp-bar");b.hidden=!sel.length;
-      b.innerHTML=sel.length?`<b>${sel.length} selected</b><span class="hint">${fmtSize(sel.reduce((n,m)=>n+m.size,0))}</span><span style="flex:1"></span><button class="btn sm pri" data-tb="dl" type="button">⬇ Download${sel.length>1?" (ZIP)":""}</button><button class="btn sm danger" data-tb="del" type="button">🗑 Delete</button><button class="btn sm" data-tb="x" type="button">✕ Clear</button>`:"";
+      b.innerHTML=sel.length?`<b>${sel.length} selected</b><span class="hint">${fmtSize(sel.reduce((n,m)=>n+m.size,0))}</span><span style="flex:1"></span><button class="btn sm pri" data-tb="dl" type="button">⬇ Download${sel.length>1?" ("+sel.length+")":""}</button><button class="btn sm danger" data-tb="del" type="button">🗑 Delete</button><button class="btn sm" data-tb="x" type="button">✕ Clear</button>`:"";
       const l=tmpLive();$b("#tp-sa").textContent=l.length&&sel.length===l.length?"☐ Clear selection":"☑ Select all";
     }
     function draw(){
@@ -5295,16 +5643,18 @@ function admPanel(){
   }
   function bind(btn,onClick){
     let st=null;
-    btn.addEventListener("pointerdown",e=>{const r=wrap.getBoundingClientRect();st={x:e.clientX,y:e.clientY,l:r.left,t:r.top,moved:false};btn.setPointerCapture(e.pointerId)});
+    btn.addEventListener("pointerdown",e=>{const r=wrap.getBoundingClientRect();st={x:e.clientX,y:e.clientY,l:r.left,t:r.top,moved:false};try{btn.setPointerCapture(e.pointerId)}catch(x){}});
     btn.addEventListener("pointermove",e=>{if(!st)return;const dx=e.clientX-st.x,dy=e.clientY-st.y;if(locked()){if(Math.hypot(dx,dy)>14)st.moved=true;return}if(!st.moved&&Math.hypot(dx,dy)>6){st.moved=true;closeMenu()}
       if(st.moved){wrap.style.right="auto";wrap.style.bottom="auto";wrap.style.left=st.l+dx+"px";wrap.style.top=st.t+dy+"px";clamp()}});
     btn.addEventListener("pointerup",()=>{if(!st)return;if(st.moved){if(!locked()){const r=wrap.getBoundingClientRect();try{localStorage.setItem(PK,JSON.stringify({l:r.left,t:r.top}))}catch(e){}}}else onClick();st=null});
   }
-  bind($("#toolBtn"),()=>tmenu.hidden?openTMenu():closeMenu());
+  bind($("#toolBtn"),()=>{if(UI2()){closeMenu();toolsCenter()}else tmenu.hidden?openTMenu():closeMenu()});
   tmenu.addEventListener("click",e=>{const i=e.target.closest("[data-tm]");if(!i)return;closeMenu();({reduce:openReduceTool,convert:openConvertTool,paging:openPagingTool,temp:openTempTool})[i.dataset.tm]()});
   bind(gear,()=>menu.hidden?openMenu():closeMenu());lockUI();
   menu.addEventListener("click",e=>{const i=e.target.closest("[data-om]");if(!i)return;closeMenu();
     if(i.dataset.om==="feedback"){openFeedback();return}
+    if(i.dataset.om==="ui"){uiPanel();return}
+    if(i.dataset.om==="widgets"){typeof widgetsOpen==="function"?widgetsOpen():toast("Widgets are loading…");return}
     if(i.dataset.om==="lock"){lsSet(LK,locked()?"0":"1");lockUI();toast(locked()?"Icons locked 🔒":"You can now drag the icons 🔓");return}
     if(i.dataset.om==="admin"){openAdmin();return}
     if(!ADM.on){openAdmin();return}
