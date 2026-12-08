@@ -513,7 +513,7 @@ body.ui2 button[onclick="openTagAir()"]{display:none}body:not(.ui2) .ui-2{opacit
 .tc-top{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}.tc-tabs{display:flex;gap:6px;flex-wrap:wrap}.tc-tabs button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:12px;padding:6px 12px;font-weight:700;cursor:pointer;min-height:0}.tc-tabs button.on{background:var(--pri2);color:#fff;border-color:var(--pri2)}.tc-opt{display:flex;align-items:center;gap:6px}.tl-pane .mhead .x,.tl-pane [data-close]{display:none}
 .ui-p .lbl{margin-top:12px}.ui-sw{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.ui-sw button{width:30px;height:30px;border-radius:50%;border:3px solid transparent;cursor:pointer;min-height:0;padding:0}.ui-sw button.on{border-color:var(--ink)}.ui-sw .ui-rs{background:var(--soft)!important;color:var(--ink);border:1px solid var(--line)}.ui-sw input[type=color]{width:34px;height:30px;padding:0;border:0;background:none}
 .ui-nr{display:flex;gap:6px;align-items:center;margin:4px 0}.ui-nr input{flex:1;min-width:0}.ui-nr button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;width:30px;height:30px;cursor:pointer;min-height:0;padding:0}.ui-nr button.off{opacity:.5}
-@media(max-width:700px){.win{inset:0!important;width:auto!important;height:auto!important;border-radius:0;min-width:0}.win-h{cursor:default}.win-rs{display:none}#taskbar{bottom:calc(64px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:700px){.win{inset:0!important;width:auto!important;height:auto!important;border-radius:0;min-width:0}.win-h{cursor:default}.win-rs{display:none}#taskbar{display:none!important}.win-bt [data-wa=min],.win-bt [data-wa=max]{display:none}}
 
 
 /* v2.0.0 assistant — slimmer */
@@ -532,7 +532,7 @@ body.ui2 button[onclick="openTagAir()"]{display:none}body:not(.ui2) .ui-2{opacit
 /* v2.0.0 widgets + help */
 #wgLayer{position:fixed;inset:0;pointer-events:none;z-index:60}.wgt{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--ui-rad,14px);box-shadow:0 2px 10px rgba(15,35,60,.08);overflow:hidden}.wgt.fl{position:fixed;pointer-events:auto;width:270px;box-shadow:0 10px 30px rgba(8,20,40,.3)}
 .wgt-h{display:flex;align-items:center;gap:6px;padding:6px 8px;background:var(--soft)}.wgt.fl .wgt-h{cursor:grab;touch-action:none}.wgt-ti{flex:1;min-width:0;border:0!important;background:transparent!important;font-weight:800;font-size:13.5px;padding:2px 4px!important;min-height:0!important;box-shadow:none!important}
-.wgt-b{display:flex;gap:2px}.wgt-b button{border:0;background:transparent;cursor:pointer;min-height:0;padding:2px 5px;font-size:13px;color:var(--mut);border-radius:6px}.wgt-b button:hover{background:var(--card);color:var(--ink)}.wgt-c{padding:8px 10px 10px;display:flex;flex-direction:column;gap:6px}
+.wgt-tl{flex:1;min-width:0;font-weight:800;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:2px 4px;user-select:none}.wgt-b{display:flex;gap:2px}.wgt-b button{border:0;background:transparent;cursor:pointer;min-height:0;padding:2px 5px;font-size:13px;color:var(--mut);border-radius:6px}.wgt-b button:hover{background:var(--card);color:var(--ink)}.wgt-c{padding:8px 10px 10px;display:flex;flex-direction:column;gap:6px}
 .wg-note{width:100%;resize:vertical;min-height:90px;font-size:13.5px}.wg-in{width:100%;font-size:13px;min-height:32px}.wg-2{display:flex;gap:4px}.wg-2 .wg-in{flex:1;min-width:0}
 .wg-li{display:flex;flex-direction:column;gap:3px}.wg-r{display:flex;align-items:center;gap:6px;font-size:13.5px}.wg-r span{flex:1}.wg-r.done span{text-decoration:line-through;opacity:.6}.wg-r button{border:0;background:transparent;color:var(--mut);cursor:pointer;min-height:0;padding:0 4px}
 .wg-ck .wg-r{justify-content:space-between}.wg-ck b{font-size:13px}.wg-ck span{font-variant-numeric:tabular-nums;font-weight:700;flex:none}
@@ -546,6 +546,10 @@ body:not(.ui2) #wgLayer,body:not(.ui2) #wgHome,body:not(.ui2) [data-om="widgets"
 .hq{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--pri2);background:transparent;color:var(--pri2);font-weight:800;font-size:13px;cursor:pointer;margin-left:8px;padding:0;min-height:0;vertical-align:middle;line-height:1;flex:none}.hq:hover{background:var(--pri2);color:#fff}h1 .hq{border-color:rgba(255,255,255,.85);color:#fff}.tabs .hq,#hb-tabs .hq{align-self:center;margin-left:auto}
 #helpPop{position:fixed;z-index:310;width:360px;max-width:calc(100vw - 16px);max-height:70vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--pri2);border-radius:14px;box-shadow:0 16px 44px rgba(8,20,40,.4);animation:aiIn .15s ease}#helpPop[hidden]{display:none}.hp-h{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;background:var(--soft);border-radius:14px 14px 0 0}.hp-h button{border:0;background:transparent;color:var(--mut);cursor:pointer;font-size:15px;min-height:0}.hp-b{padding:8px 14px 12px;font-size:13.5px;line-height:1.5}.hp-b ul{margin:4px 0;padding-left:18px}.hp-b li{margin:3px 0}.hp-x{margin-top:8px;padding-top:6px;border-top:1px dashed var(--line)}
 @media(max-width:700px){#helpPop{left:8px!important;right:8px;top:auto!important;bottom:70px;width:auto}.wgt.fl{width:230px}}
+
+
+/* v2.0.1 one place for settings */
+#optMenu .om-moved{display:none!important}body.ui-side #admPill{left:calc(var(--side) + 12px)!important}.ui-tabs{margin-bottom:6px}.ui-card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;background:var(--soft)}
 /* v1.9.1 temporary files: select, bulk actions, preview */
 .tmp-sel{position:absolute;top:10px;left:10px;z-index:2;background:rgba(255,255,255,.92);border-radius:7px;padding:3px 4px;line-height:0;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25)}.tmp-sel input{width:18px;height:18px;min-height:0!important;margin:0;accent-color:var(--pri2)}
 .tmpc{position:relative;transition:box-shadow .12s,border-color .12s}.tmpc.sel{border-color:var(--pri2);box-shadow:0 0 0 2px var(--pri2)}.tmp-t{cursor:zoom-in}.tmp-nm{cursor:pointer}.tmp-nm:hover{text-decoration:underline}
@@ -754,14 +758,15 @@ tbody tr.jrow-due{background:color-mix(in srgb,#f0a000 16%,var(--card))}tbody tr
 </div></header><div id="bellPanel" hidden></div>
 <nav class="bar" id="nav"></nav>
 <main id="main"></main>
-<div id="toolFab"><div id="optMenu" hidden><button class="om-i" data-om="admin"><span id="om-ai">🔐</span><div><b id="om-at">Administrator</b><small id="om-as">Log in to edit or delete content</small></div></button><button class="om-i adm" data-om="custom"><span>🛠</span><div><b>Customize home</b><small>Move, resize and edit home cards &amp; widgets</small></div></button><button class="om-i adm" data-om="data"><span>💾</span><div><b>Data &amp; backup</b><small>Export / import backup, reset templates</small></div></button><button class="om-i adm" data-om="rename"><span>🏷️</span><div><b>Rename sections</b><small>Change the names of the main sections</small></div></button><button class="om-i" data-om="ui"><span>🎨</span><div><b>Interface</b><small>Colours, menu, text size, Classic (v1) mode</small></div></button><button class="om-i" data-om="widgets"><span>🧩</span><div><b>Widgets</b><small>Notes, checklist, clocks… on your screen</small></div></button><button class="om-i" data-om="feedback"><span>🐞</span><div><b>Report a bug / suggest</b><small>Tell the administrator — add a photo</small></div></button><button class="om-i adm" data-om="roadmap"><span>🗓</span><div><b>Update roadmap</b><small>Calendar of planned updates (admin only)</small></div></button><button class="om-i" data-om="lock"><span>🔒</span><div><b>Icons are locked in place</b><small>Tap to allow moving the tools / settings icons</small></div></button></div><div id="toolMenu" hidden><button class="om-i" data-tm="reduce"><span>🗜</span><div><b>Reduce file size</b><small>Make PDF &amp; images smaller</small></div></button><button class="om-i" data-tm="convert"><span>🔄</span><div><b>Convert files</b><small>PNG ⇄ JPG ⇄ PDF · combine into one PDF</small></div></button><button class="om-i" data-tm="paging"><span>🪧</span><div><b>Paging sign</b><small>A4 landscape sign for delayed-bag passengers</small></div></button><button class="om-i" data-tm="temp"><span>🗂</span><div><b>Temporary files</b><small id="tm-sub">Kept for 2 days · synced in the cloud</small></div></button></div><button id="gearBtn" class="fabb" title="Options" aria-label="Open options menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="toolBtn" class="fabb" title="File tools — reduce, convert, temporary files" aria-label="Open file tools menu"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M12 9v7m-3-3 3 3 3-3"/></svg></button></div>
+<div id="toolFab"><div id="optMenu" hidden><button class="om-i" data-om="admin"><span id="om-ai">🔐</span><div><b id="om-at">Administrator</b><small id="om-as">Log in to edit or delete content</small></div></button><button class="om-i adm om-moved" data-om="custom"><span>🛠</span><div><b>Customize home</b><small>Move, resize and edit home cards &amp; widgets</small></div></button><button class="om-i adm" data-om="data"><span>💾</span><div><b>Data &amp; backup</b><small>Export / import backup, reset templates</small></div></button><button class="om-i adm om-moved" data-om="rename"><span>🏷️</span><div><b>Rename sections</b><small>Change the names of the main sections</small></div></button><button class="om-i" data-om="ui"><span>🎨</span><div><b>Interface &amp; widgets</b><small>Look, home layout, section names, widgets, Classic (v1)</small></div></button><button class="om-i om-moved" data-om="widgets"><span>🧩</span><div><b>Widgets</b><small>Notes, checklist, clocks… on your screen</small></div></button><button class="om-i" data-om="feedback"><span>🐞</span><div><b>Report a bug / suggest</b><small>Tell the administrator — add a photo</small></div></button><button class="om-i adm" data-om="roadmap"><span>🗓</span><div><b>Update roadmap</b><small>Calendar of planned updates (admin only)</small></div></button></div><div id="toolMenu" hidden><button class="om-i" data-tm="reduce"><span>🗜</span><div><b>Reduce file size</b><small>Make PDF &amp; images smaller</small></div></button><button class="om-i" data-tm="convert"><span>🔄</span><div><b>Convert files</b><small>PNG ⇄ JPG ⇄ PDF · combine into one PDF</small></div></button><button class="om-i" data-tm="paging"><span>🪧</span><div><b>Paging sign</b><small>A4 landscape sign for delayed-bag passengers</small></div></button><button class="om-i" data-tm="temp"><span>🗂</span><div><b>Temporary files</b><small id="tm-sub">Kept for 2 days · synced in the cloud</small></div></button></div><button id="gearBtn" class="fabb" title="Options" aria-label="Open options menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="toolBtn" class="fabb" title="File tools — reduce, convert, temporary files" aria-label="Open file tools menu"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M12 9v7m-3-3 3 3 3-3"/></svg></button></div>
 <footer class="pub">Published by Kongkit C.</footer>
 <footer class="ver"><button class="btn sm" id="verBtn">v<span id="verNum"></span> · Update history</button></footer>
 
 <script>
 /* ============ CONFIG ============ */
-const VERSION="2.0.0";
+const VERSION="2.0.1";
 const CHANGELOG=[
+ {v:"2.0.1",d:"2026-12-07",items:["⚙ All the settings are together in one window — ⚙ › Interface & widgets (or the 🎨 / 🧩 buttons) with three tabs: 🎨 Look, 🏠 Home & names, 🧩 Widgets.","🏠 Customize home and Rename sections moved into that window (Home & names tab) and left the ⚙ menu.","🧩 Only the new widgets remain: the old (1.0) widgets and their pin dock were removed (an administrator’s login deletes the old cards from the cloud), and the new widgets now sync through the cloud.","🔒 The “Icons are locked in place” setting is gone — the tool and settings icons of the classic layout now simply stay in their fixed place."]},
  {v:"2.0.0",d:"2026-11-30",items:["✨ Version 2.0 — a new interface: menu on the left (or compact / top, your choice), floating windows you can move, resize, minimise and keep open together (taskbar at the bottom), and one Tools window that holds every tool.","🎨 Everything is editable: ⚙ › Interface (or the 🎨 button) — accent colour, density, text size, corner roundness, menu position, and rename / reorder / hide the menu items. Saved on your device.","🕰 Classic (v1) mode: switch the whole layout back to the v1 look from the Interface panel at any time.","Quick access was removed from Home. The ✈ Airline codes button moved from Sorting Bag Record into the Tools window.","Downloading several files now saves them as separate files by default (choose “One ZIP” in the Tools window if you prefer a ZIP).","🧩 Widgets are redesigned: open ⚙ › Widgets (or the 🧩 button), tap a widget to add it — note, checklist, world clocks, links, airlines, counter, countdown, today’s counts, briefings. They live on Home; 📍 keeps one on your screen in every section and you can drag it by its title bar. Saved on your device.","❓ A small “?” button now sits beside every section title and sub-section tab (and in the Tools, Widgets and Interface windows). The tips and descriptions that used to be written on the page moved into it.","✨ The Assistant is now available to everyone (not only the administrator) with a slimmer window. An administrator can share one Gemini key with the whole team from the assistant’s ⚙ settings.","✨ Assistant answers now show the thing itself in the chat — a template with Subject / EN / TH copy buttons, a document with 👁 preview and ⬇ download of its files, a system user card, a record or a bag — instead of jumping to another section (an Open ↗ button is still there)."/*CL2000*/]},
  {v:"1.11.0",d:"2026-11-24",items:["⏱ Administrator mode: the auto log-out time can now be set to 5 – 60 minutes (⚙ › Administrator mode › Auto log-out).","🔎 Advance Search Bar now finds airline documents by their attached file names, airline system users (system name and user ID, with a Copy button — never the password) and the entries of your own Airline Hub tabs.","✨ Assistant can look up airline system users: “qr system”, “amadeus user id”. System names and user IDs are shown on a card with copy buttons; passwords are never sent to the AI.","🐞💡 New “Report a bug / suggest” in the ⚙ menu (for everyone): send a bug report or a feature suggestion with up to 3 photos. The administrator sees them in the Update roadmap’s 📥 Inbox and can drag them onto a day of the calendar (or tap ＋ Roadmap) to plan the fix or update; the status follows the plan (Planned → Done) and senders can see it."/*CL1110*/]},
  {v:"1.10.8",d:"2026-11-23",items:["✉️ Email Templates: the Pre-draft recipients and the Draft / Push to Outlook feature were discontinued and removed.","New in every template: ✉ Airline e-mails — search the template’s airline (or 🔎 all airlines) by station, staff name or address, then tap an address to copy it, Copy all per group, or tick several and Copy selected. It uses the ; / , separator you chose in the e-mail directory."]},
@@ -2778,7 +2783,7 @@ function mnavRender(){
 }
 function msheetOpen(){
   const cur=VIEW.mode==="single"?VIEW.a:"",admOn=document.body.classList.contains("adm-on");
-  const clone=(menu,pre)=>[...document.querySelectorAll(`${menu} .om-i`)].filter(b=>(admOn||!b.classList.contains("adm"))&&b.dataset.om!=="lock").map(b=>{const k=(b.dataset.om||b.dataset.tm);return `<button class="ms-l" data-ms="${pre}:${k}">${b.innerHTML}</button>`}).join("");
+  const clone=(menu,pre)=>[...document.querySelectorAll(`${menu} .om-i`)].filter(b=>(admOn||!b.classList.contains("adm"))&&!b.classList.contains("om-moved")).map(b=>{const k=(b.dataset.om||b.dataset.tm);return `<button class="ms-l" data-ms="${pre}:${k}">${b.innerHTML}</button>`}).join("");
   msheetEl.innerHTML=`<div class="ms-p"><div class="ms-h"></div>
     <button class="ms-s" data-ms="search">🔍 <span>Search anything…</span></button>
     <div class="ms-t">Sections</div><div class="ms-g"><button class="ms-i${VIEW.mode==="home"?" on":""}" data-ms="sec:home"><i>🏠</i>Home</button>${VSEC().map(s=>`<button class="ms-i${cur===s.id?" on":""}" data-ms="sec:${s.id}"><i>${esc(s.icon)}</i>${esc(s.short)}</button>`).join("")}</div>
@@ -2956,7 +2961,7 @@ function asgInit(){
   Promise.all(ASG_TABS.map(t=>asgGet(t[0]).then(v=>{AS.data[t[0]]=v}))).then(()=>{if(AS.open)asgPaint();renderDock()});
 }
 /* ---- pinned widgets: small icons at the bottom-left of every page ---- */
-const pinnedWidgets=()=>DB.home.flatMap(c=>(c.widgets||[]).filter(w=>w.pin).map(w=>({c,w})));
+const pinnedWidgets=()=>[];   /* 1.0 widgets were removed — the 2.0 widgets live in ⚙ Interface & widgets */
 const DS={open:null};let dockEl,dockChips,dockPop;
 function chipHTML(w){
   const T=W_TYPES[w.type];if(!T)return"";let t="",extra="";
@@ -3012,7 +3017,7 @@ function initDock(){
 }
 function mountHome(root){
   const S={edit:false,first:true};
-  const cards=()=>{const l=DB.home.slice().sort((a,b)=>(a.ord??0)-(b.ord??0)).filter(c=>!(UI2()&&c.type==="quick"));if(S.edit)return l;let seen=false;   /* merged sections -> a single Airline Hub card */
+  const cards=()=>{const l=DB.home.slice().sort((a,b)=>(a.ord??0)-(b.ord??0)).filter(c=>c.type!=="widgets"&&!(UI2()&&c.type==="quick"));if(S.edit)return l;let seen=false;   /* merged sections -> a single Airline Hub card */
     return l.filter(c=>{if(c.type!=="section"||!secHidden(c.sec))return true;if(seen)return false;return seen=true}).map(c=>c.type==="section"&&secHidden(c.sec)?{...c,sec:"hub",title:"",desc:"",icon:""}:c)};
   const secOf=id=>SECTIONS.find(s=>s.id===id);
   const nl=t=>esc(t||"").replace(/\n/g,"<br>").replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
@@ -3076,7 +3081,7 @@ function mountHome(root){
     });
   }
   function addForm(){
-    modal(`<div class="mhead"><h3>Add card</h3><button class="btn sm x" data-close>✕</button></div><div class="fg" style="margin-top:8px"><div class="full"><label>Card type</label><select id="ha-t"><option value="custom">Custom card (text, photo, optional link)</option><option value="widgets">Widget card — blank, holds 2–4 widgets</option><option value="section">Section shortcut</option><option value="quick">Quick access (favorites &amp; recent)</option><option value="kpi">Statistics counters</option><option value="hero">Welcome banner</option></select></div><div class="full" id="ha-sw" style="display:none"><label>Section</label><select id="ha-s">${VSEC().map(s=>`<option value="${s.id}">${s.icon} ${esc(s.name)}</option>`).join("")}</select></div></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" data-close>Cancel</button><button class="btn pri" id="ha-ok">Continue</button></div>`,(bg,close)=>{
+    modal(`<div class="mhead"><h3>Add card</h3><button class="btn sm x" data-close>✕</button></div><div class="fg" style="margin-top:8px"><div class="full"><label>Card type</label><select id="ha-t"><option value="custom">Custom card (text, photo, optional link)</option><option value="section">Section shortcut</option><option value="quick">Quick access (favorites &amp; recent)</option><option value="kpi">Statistics counters</option><option value="hero">Welcome banner</option></select></div><div class="full" id="ha-sw" style="display:none"><label>Section</label><select id="ha-s">${VSEC().map(s=>`<option value="${s.id}">${s.icon} ${esc(s.name)}</option>`).join("")}</select></div></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" data-close>Cancel</button><button class="btn pri" id="ha-ok">Continue</button></div>`,(bg,close)=>{
       $("#ha-t",bg).onchange=e=>{$("#ha-sw",bg).style.display=e.target.value==="section"?"":"none"};
       $("#ha-ok",bg).onclick=()=>{const t=$("#ha-t",bg).value,c={id:uid("h"),type:t,size:t==="custom"||t==="section"?"s":t==="widgets"?"m":"l",title:t==="hero"?"Welcome":"",desc:""};if(t==="widgets")c.widgets=[];if(t==="section")c.sec=$("#ha-s",bg).value;close();setTimeout(()=>editForm(c),50)};
     });
@@ -4547,37 +4552,46 @@ dlFile=async function(name,blob,type){
   return _dlFile0(name,blob,type)};
 
 /* ---- Interface panel: every part of the look is editable ---- */
-function uiPanel(){
-  winOpen("ui",{title:"Interface",icon:"🎨",w:520,h:660,help:"interface",mount(body){
-    const draw=()=>{
-      const p=uiPref(),all=VSEC().slice().map((s,i)=>({s,i})).sort((a,b)=>{const pa=p.ord.indexOf(a.s.id),pb=p.ord.indexOf(b.s.id);return(pa<0?999:pa)-(pb<0?999:pb)||a.i-b.i}).map(x=>x.s);
-      body.innerHTML=`<div class="ui-p">
-       <div class="lbl">Interface style</div><div class="segc" id="ui-m"><button data-v="2" class="${p.mode!=="1"?"on":""}">✨ New (2.0)</button><button data-v="1" class="${p.mode==="1"?"on":""}">🕰 Classic (v1)</button></div><div class="hint">Classic brings back the v1 layout: top menu, Quick access on Home, separate tool buttons.</div>
-       <div class="ui-2">
-       <div class="lbl">Menu position</div><div class="segc" id="ui-s">${[["full","Sidebar"],["rail","Compact sidebar"],["top","Top bar"]].map(([k,l])=>`<button data-v="${k}" class="${p.side===k?"on":""}">${l}</button>`).join("")}</div>
-       <div class="lbl">Accent colour</div><div class="ui-sw">${UI_ACC.map(([n,c])=>`<button data-c="${c}" title="${n}" class="${p.accent===c?"on":""}" style="background:${c}"></button>`).join("")}<input type="color" id="ui-cc" value="${p.accent||"#0e6fc0"}" title="Pick any colour"><button data-c="" class="ui-rs" title="Default colour">↺</button></div>
-       <div class="lbl">Density</div><div class="segc" id="ui-d">${[["cozy","Comfortable"],["compact","Compact"]].map(([k,l])=>`<button data-v="${k}" class="${p.dens===k?"on":""}">${l}</button>`).join("")}</div>
-       <div class="lbl">Text size <b>${p.fs}%</b></div><input type="range" id="ui-fs" min="90" max="125" step="5" value="${p.fs}">
-       <div class="lbl">Corner roundness <b>${p.rad}px</b></div><input type="range" id="ui-rd" min="4" max="24" step="2" value="${p.rad}">
-       <div class="lbl">Menu items <span class="hint">rename · reorder · hide</span></div>
-       <div class="ui-nl">${all.map((s,i)=>`<div class="ui-nr" data-id="${s.id}"><span>${s.icon}</span><input data-lb="${s.id}" value="${esc(p.lbl[s.id]||s.short)}" maxlength="24" aria-label="Name"><button data-mv="-1" ${i?"":"disabled"} title="Up">▲</button><button data-mv="1" ${i<all.length-1?"":"disabled"} title="Down">▼</button><button data-hd="${s.id}" class="${p.hide.includes(s.id)?"off":""}" title="${p.hide.includes(s.id)?"Show":"Hide"}">${p.hide.includes(s.id)?"🚫":"👁"}</button></div>`).join("")}</div>
-       </div>
-       <div class="row" style="margin-top:14px"><button class="btn danger" id="ui-rst">Reset everything</button></div></div>`};
-    draw();
+function uiPanel(tab){
+  tab=["look","home","widgets"].includes(tab)?tab:"look";
+  const w=winOpen("ui",{title:"Interface & widgets",icon:"🎨",w:580,h:690,help:()=>{const t=WINS.ui&&WINS.ui.tab;return t==="widgets"?"widgets":t==="home"?"home-names":"interface"},mount(body,win){
+    win.tab=tab;
+    const look=p=>`<div class="lbl">Interface style</div><div class="segc" id="ui-m"><button data-v="2" class="${p.mode!=="1"?"on":""}">✨ New (2.0)</button><button data-v="1" class="${p.mode==="1"?"on":""}">🕰 Classic (v1)</button></div><div class="hint">Classic brings back the v1 layout: top menu, Quick access on Home, separate tool buttons.</div>
+      <div class="ui-2"><div class="lbl">Menu position</div><div class="segc" id="ui-s">${[["full","Sidebar"],["rail","Compact sidebar"],["top","Top bar"]].map(([k,l])=>`<button data-v="${k}" class="${p.side===k?"on":""}">${l}</button>`).join("")}</div>
+      <div class="lbl">Accent colour</div><div class="ui-sw">${UI_ACC.map(([n,c])=>`<button data-c="${c}" title="${n}" class="${p.accent===c?"on":""}" style="background:${c}"></button>`).join("")}<input type="color" id="ui-cc" value="${p.accent||"#0e6fc0"}" title="Pick any colour"><button data-c="" class="ui-rs" title="Default colour">↺</button></div>
+      <div class="lbl">Density</div><div class="segc" id="ui-d">${[["cozy","Comfortable"],["compact","Compact"]].map(([k,l])=>`<button data-v="${k}" class="${p.dens===k?"on":""}">${l}</button>`).join("")}</div>
+      <div class="lbl">Text size <b>${p.fs}%</b></div><input type="range" id="ui-fs" min="90" max="125" step="5" value="${p.fs}"><div class="lbl">Corner roundness <b>${p.rad}px</b></div><input type="range" id="ui-rd" min="4" max="24" step="2" value="${p.rad}"></div>
+      <div class="row" style="margin-top:14px"><button class="btn danger" id="ui-rst">Reset the look</button></div>`;
+    const home=p=>{const all=VSEC().slice().map((s,i)=>({s,i})).sort((a,b)=>{const pa=p.ord.indexOf(a.s.id),pb=p.ord.indexOf(b.s.id);return(pa<0?999:pa)-(pb<0?999:pb)||a.i-b.i}).map(x=>x.s);
+      return `<div class="lbl">Home page (everyone)</div><div class="ui-card"><b>🛠 Customize home</b><div class="hint">Move, resize and edit the home cards, add photos, restore the defaults. Needs administrator login.</div><button class="btn sm pri" data-uhome="custom">Open Customize home</button></div>
+      <div class="lbl">Section names (everyone)</div><div class="ui-card"><b>🏷 Rename sections</b><div class="hint">Change the names of the main sections for all users. Needs administrator login.</div><button class="btn sm pri" data-uhome="rename">Rename sections</button></div>
+      <div class="lbl">Menu items — this device <span class="hint">rename · reorder · hide</span></div><div class="ui-nl">${all.map((s,i)=>`<div class="ui-nr" data-id="${s.id}"><span>${s.icon}</span><input data-lb="${s.id}" value="${esc(p.lbl[s.id]||s.short)}" maxlength="24" aria-label="Name"><button data-mv="-1" ${i?"":"disabled"} title="Up">▲</button><button data-mv="1" ${i<all.length-1?"":"disabled"} title="Down">▼</button><button data-hd="${s.id}" class="${p.hide.includes(s.id)?"off":""}" title="${p.hide.includes(s.id)?"Show":"Hide"}">${p.hide.includes(s.id)?"🚫":"👁"}</button></div>`).join("")}</div>`};
+    const widgets=()=>{const l=wgAll(),old=DB.home.filter(c=>c.type==="widgets").length;
+      return `<div class="hint" style="margin-bottom:8px">Tap a widget to add it. Widgets <b>sync through the cloud</b> (everyone sees the same board). They show on Home — press 📍 on one to keep it on your screen in every section, and drag its title bar to place it (the place is remembered on this device).</div><div class="wg-gal">${WG_TYPES.map(t=>`<button class="wg-gt" data-wga="${t[0]}"><span>${t[1]}</span><b>${t[2]}</b><small>${t[3]}</small></button>`).join("")}</div>
+      ${l.length?`<div class="lbl" style="margin-top:14px">Your widgets</div>${l.map(x=>{const t=WG_TYPES.find(z=>z[0]===x.type);return `<div class="wg-row"><span>${t?t[1]:""}</span><b>${esc(x.title)}</b><span class="hint">${x.pin?"on screen":"Home"}</span><span style="flex:1"></span><button class="btn sm" data-wgpin="${x.id}">${x.pin?"📌 Unpin":"📍 Pin"}</button><button class="btn sm danger" data-wgx="${x.id}">🗑</button></div>`}).join("")}`:""}
+      ${old?`<div class="ui-card" style="margin-top:14px"><b>Old (1.0) widgets</b><div class="hint">${old} old widget card${old>1?"s":""} still in the cloud — they are no longer shown.</div>${ADM.on?`<button class="btn sm danger" data-wg1clean>🗑 Delete them</button>`:`<div class="hint">An administrator deletes them automatically on login.</div>`}</div>`:""}`};
+    win.draw=()=>{const t=win.tab,p=uiPref();body.innerHTML=`<div class="tc-tabs ui-tabs">${[["look","🎨 Look"],["home","🏠 Home & names"],["widgets","🧩 Widgets"]].map(([k,l])=>`<button data-ut="${k}" class="${t===k?"on":""}">${l}</button>`).join("")}</div><div class="ui-p">${t==="look"?look(p):t==="home"?home(p):widgets()}</div>`};
+    win.draw();
+    const wc=()=>{if(!win.el.isConnected)return document.removeEventListener("wg-change",wc);if(win.tab==="widgets")win.draw()};document.addEventListener("wg-change",wc);
     body.addEventListener("click",e=>{
       const p=uiPref();let b;
-      if(b=e.target.closest("#ui-m [data-v]")){uiSave({mode:b.dataset.v});draw();return}
-      if(b=e.target.closest("#ui-s [data-v]")){uiSave({side:b.dataset.v});draw();return}
-      if(b=e.target.closest("#ui-d [data-v]")){uiSave({dens:b.dataset.v});draw();return}
-      if(b=e.target.closest("[data-c]")){uiSave({accent:b.dataset.c});draw();return}
-      if(b=e.target.closest("[data-hd]")){const id=b.dataset.hd;uiSave({hide:p.hide.includes(id)?p.hide.filter(x=>x!==id):[...p.hide,id]});draw();return}
-      if(b=e.target.closest("[data-mv]")){const row=b.closest("[data-id]"),ids=[...body.querySelectorAll("[data-id]")].map(x=>x.dataset.id),i=ids.indexOf(row.dataset.id),j=i+ +b.dataset.mv;if(j>=0&&j<ids.length){[ids[i],ids[j]]=[ids[j],ids[i]];uiSave({ord:ids});draw()}return}
-      if(e.target.closest("#ui-rst")&&confirm("Reset the interface to the defaults?")){lsSet(UI_KEY,"{}");uiApply();try{renderNav();render()}catch(x){}draw()}});
+      if(b=e.target.closest("[data-ut]")){win.tab=b.dataset.ut;win.draw();return}
+      if(b=e.target.closest("#ui-m [data-v]")){uiSave({mode:b.dataset.v});win.draw();return}
+      if(b=e.target.closest("#ui-s [data-v]")){uiSave({side:b.dataset.v});win.draw();return}
+      if(b=e.target.closest("#ui-d [data-v]")){uiSave({dens:b.dataset.v});win.draw();return}
+      if(b=e.target.closest("[data-c]")){uiSave({accent:b.dataset.c});win.draw();return}
+      if(b=e.target.closest("[data-hd]")){const id=b.dataset.hd;uiSave({hide:p.hide.includes(id)?p.hide.filter(x=>x!==id):[...p.hide,id]});win.draw();return}
+      if(b=e.target.closest("[data-mv]")){const row=b.closest("[data-id]"),ids=[...body.querySelectorAll("[data-id]")].map(x=>x.dataset.id),i=ids.indexOf(row.dataset.id),j=i+ +b.dataset.mv;if(j>=0&&j<ids.length){[ids[i],ids[j]]=[ids[j],ids[i]];uiSave({ord:ids});win.draw()}return}
+      if(b=e.target.closest("[data-uhome]")){const m=document.querySelector(`#optMenu [data-om="${b.dataset.uhome}"]`);if(m){if(b.dataset.uhome==="custom"){win.min=true;win.el.classList.add("min");winBar()}m.click()}return}
+      if(e.target.closest("[data-wg1clean]")){wg1Clean();win.draw();return}
+      if(b=e.target.closest("[data-wga]")){wgAdd(b.dataset.wga);return}
+      if(e.target.closest("#ui-rst")&&confirm("Reset the look to the defaults?")){const q=uiPref();lsSet(UI_KEY,JSON.stringify({hide:q.hide,ord:q.ord,lbl:q.lbl}));uiApply();try{renderNav();render()}catch(x){}win.draw()}});
     body.addEventListener("input",e=>{
       if(e.target.id==="ui-cc"){uiSave({accent:e.target.value});return}
       if(e.target.id==="ui-fs"){uiSave({fs:+e.target.value});e.target.previousElementSibling.querySelector("b").textContent=e.target.value+"%";return}
       if(e.target.id==="ui-rd"){uiSave({rad:+e.target.value});e.target.previousElementSibling.querySelector("b").textContent=e.target.value+"px";return}
-      const lb=e.target.closest("[data-lb]");if(lb){const p=uiPref(),l={...p.lbl},s=VSEC().find(x=>x.id===lb.dataset.lb),v=lb.value.trim();if(!v||(s&&v===s.short))delete l[lb.dataset.lb];else l[lb.dataset.lb]=v;lsSet(UI_KEY,JSON.stringify({...p,lbl:l}));try{renderNav()}catch(x){}}})}})}
+      const lb=e.target.closest("[data-lb]");if(lb){const p=uiPref(),l={...p.lbl},s=VSEC().find(x=>x.id===lb.dataset.lb),v=lb.value.trim();if(!v||(s&&v===s.short))delete l[lb.dataset.lb];else l[lb.dataset.lb]=v;lsSet(UI_KEY,JSON.stringify({...p,lbl:l}));try{renderNav()}catch(x){}}})}});
+  if(w.tab!==tab){w.tab=tab;w.draw&&w.draw()}return w}
 /* ---- side bar footer: tools, widgets, assistant, settings, interface ---- */
 function uiInit(){
   const f=document.createElement("div");f.id="sideFoot";
@@ -4585,14 +4599,32 @@ function uiInit(){
   document.body.appendChild(f);
   f.addEventListener("click",e=>{const b=e.target.closest("[data-sf]");if(!b)return;const k=b.dataset.sf;
     if(k==="tools")toolsCenter();else if(k==="widgets")typeof widgetsOpen==="function"&&widgetsOpen();else if(k==="ai")typeof aiOpenPanel==="function"&&(aiPanel.hidden?aiOpenPanel():aiClose());else if(k==="gear")fakeTap(document.getElementById("gearBtn"));else if(k==="ui")uiPanel()});
+  try{localStorage.removeItem("bfs-tool-pos")}catch(e){}{const tf=document.getElementById("toolFab");if(tf){tf.style.left="";tf.style.top="";tf.style.right="";tf.style.bottom=""}}
   uiApply()}
 setTimeout(uiInit,0);
 /* ============ 🧩 WIDGETS 2.0 — personal, one-tap to add, drag, pin on screen ============ */
 const WG_KEY="bfs-wg2",WG_TZ=[["Asia/Bangkok","Bangkok"],["UTC","UTC"],["Asia/Dubai","Dubai"],["Asia/Qatar","Doha"],["Asia/Singapore","Singapore"],["Asia/Hong_Kong","Hong Kong"],["Asia/Tokyo","Tokyo"],["Europe/London","London"],["Europe/Frankfurt","Frankfurt"],["America/New_York","New York"]];
 const WG_TYPES=[["note","📝","Note","Free text, saved as you type"],["list","✅","Checklist","Tick things off"],["clock","🕒","World clocks","Several time zones"],["links","🔗","Links","Your own quick links"],["airlines","✈","Airlines","One tap to an airline’s policy"],["counter","🔢","Counter","Tap + / −"],["countdown","⏳","Countdown","Time left to a date"],["stats","📊","Today","Counts for today"],["brief","📣","Briefings","Latest team briefings"]];
-const wgAll=()=>{try{return JSON.parse(lsGet(WG_KEY,"[]"))}catch(e){return[]}};
-function wgSet(l,render){lsSet(WG_KEY,JSON.stringify(l));if(render!==false)wgRender();document.dispatchEvent(new Event("wg-change"))}
-const wgPatch=(id,fn)=>{const l=wgAll(),w=l.find(x=>x.id===id);if(w){fn(w);wgSet(l,false)}};
+/* widgets sync through the cloud (shared board); where they sit on the screen and whether they are collapsed stay on each device */
+let WGS=null,WG_UPD=0,wgTm=0;
+const wgDoc=()=>(DB.settings||[]).find(x=>x.id==="widgets2");
+const wgPos=()=>{try{return JSON.parse(lsGet("bfs-wg2pos","{}"))}catch(e){return{}}};
+function wgAll(){
+  if(WGS)return WGS;const d=wgDoc();let l=d&&d.items;
+  if(!l){try{l=JSON.parse(lsGet(WG_KEY,"[]"))}catch(e){l=[]}}
+  const pos=wgPos();WGS=l.map((w,i)=>({x:Math.max(12,innerWidth-292),y:Math.max(110,innerHeight-320),min:false,...w,...(pos[w.id]||{})}));return WGS}
+function wgSave(){
+  const l=wgAll(),pos={};l.forEach(w=>{pos[w.id]={x:w.x,y:w.y,min:!!w.min}});lsSet("bfs-wg2pos",JSON.stringify(pos));
+  clearTimeout(wgTm);wgTm=setTimeout(()=>{WG_UPD=Date.now();putItem("settings",{id:"widgets2",items:l.map(({x,y,min,...r})=>r),upd:WG_UPD})},500)}
+function wgSet(l,render){WGS=l;wgSave();if(render!==false)wgRender();document.dispatchEvent(new Event("wg-change"))}
+const wgPatch=(id,fn)=>{const l=wgAll(),w=l.find(x=>x.id===id);if(w){fn(w);wgSave()}};
+function wgSync(){
+  const d=wgDoc();
+  if(d){if(d.upd!==WG_UPD){WG_UPD=d.upd;if(!document.activeElement||!document.activeElement.closest(".wgt")){WGS=null;wgRender();document.dispatchEvent(new Event("wg-change"))}}}
+  else if(typeof seen!=="undefined"&&seen.settings&&!WGS){let l=[];try{l=JSON.parse(lsGet(WG_KEY,"[]"))}catch(e){}if(l.length){WGS=null;wgSet(wgAll(),false)}}}
+{const _raW=refreshAll;refreshAll=function(){_raW();try{wgSync()}catch(e){}}}
+function wg1Clean(){const l=DB.home.filter(c=>c.type==="widgets");if(l.length&&ADM.on){l.forEach(c=>delItem("home",c.id));toast("Old (1.0) widgets removed")}}
+{const _admW=admApply;admApply=function(){_admW();try{wg1Clean()}catch(e){}}}
 function wgAdd(type){
   const t=WG_TYPES.find(x=>x[0]===type),l=wgAll(),d={note:{text:""},list:{items:[]},clock:{zones:["Asia/Bangkok","UTC"]},links:{items:[]},airlines:{ids:[]},counter:{n:0},countdown:{to:""},stats:{},brief:{}}[type];
   l.push({id:uid("w"),type,title:t[2],pin:false,min:false,x:Math.max(12,innerWidth-340-(l.length%5)*22),y:96+(l.length%5)*22,d});wgSet(l);toast(`${t[2]} added to Home — tap 📍 to keep it on screen`)}
@@ -4612,7 +4644,7 @@ function wgBody(w){
   return ""}
 function wgCard(w,fl){
   const t=WG_TYPES.find(x=>x[0]===w.type)||[0,"",""];
-  return `<div class="wgt${w.min?" min":""}${fl?" fl":""}" data-wid="${w.id}"${fl?` style="left:${Math.min(Math.max(0,w.x),innerWidth-120)}px;top:${Math.min(Math.max(60,w.y),innerHeight-60)}px"`:""}><div class="wgt-h"><span class="wgt-i">${t[1]}</span><input class="wgt-ti" data-wgti="${w.id}" value="${esc(w.title)}" maxlength="30" aria-label="Title"><span class="wgt-b"><button data-wgpin="${w.id}" title="${w.pin?"Pinned on screen — tap to move it back to Home":"Keep on screen in every section"}">${w.pin?"📌":"📍"}</button><button data-wgmin="${w.id}" title="${w.min?"Expand":"Collapse"}">${w.min?"▾":"▴"}</button><button data-wgx="${w.id}" title="Remove">✕</button></span></div>${w.min?"":`<div class="wgt-c">${wgBody(w)}</div>`}</div>`}
+  return `<div class="wgt${w.min?" min":""}${fl?" fl":""}" data-wid="${w.id}"${fl?` style="left:${Math.min(Math.max(0,w.x),innerWidth-120)}px;top:${Math.min(Math.max(60,w.y),innerHeight-60)}px"`:""}><div class="wgt-h"><span class="wgt-i">${t[1]}</span><span class="wgt-tl" data-wgtl="${w.id}" title="Double-click to rename">${esc(w.title)}</span><span class="wgt-b"><button data-wgpin="${w.id}" title="${w.pin?"Pinned on screen — tap to move it back to Home":"Keep on screen in every section"}">${w.pin?"📌":"📍"}</button><button data-wgmin="${w.id}" title="${w.min?"Expand":"Collapse"}">${w.min?"▾":"▴"}</button><button data-wgx="${w.id}" title="Remove">✕</button></span></div>${w.min?"":`<div class="wgt-c">${wgBody(w)}</div>`}</div>`}
 function wgRender(){
   let lay=document.getElementById("wgLayer");if(!lay){lay=document.createElement("div");lay.id="wgLayer";document.body.appendChild(lay)}
   lay.innerHTML=wgAll().filter(w=>w.pin).map(w=>wgCard(w,true)).join("");wgMountHome();wgTick()}
@@ -4624,15 +4656,11 @@ function wgTick(){
   document.querySelectorAll("[data-tz]").forEach(e=>{try{const n=new Date();e.textContent=n.toLocaleTimeString("en-GB",{timeZone:e.dataset.tz,hour:"2-digit",minute:"2-digit"})+" · "+n.toLocaleDateString("en-GB",{timeZone:e.dataset.tz,day:"2-digit",month:"short"})}catch(x){}});
   document.querySelectorAll("[data-cd]").forEach(e=>{const t=e.dataset.cd;if(!t){e.textContent="Pick a date & time";return}const ms=new Date(t)-Date.now();if(ms<=0){e.textContent="Time is up ✓";return}const s=Math.floor(ms/1000);e.textContent=`${Math.floor(s/86400)}d ${String(Math.floor(s%86400/3600)).padStart(2,"0")}h ${String(Math.floor(s%3600/60)).padStart(2,"0")}m ${String(s%60).padStart(2,"0")}s`})}
 setInterval(wgTick,1000);
-function widgetsOpen(){
-  winOpen("widgets",{title:"Widgets",icon:"🧩",w:500,h:560,help:"widgets",mount(body,win){
-    const draw=()=>{const l=wgAll();body.innerHTML=`<div class="hint" style="margin-bottom:8px">Tap a widget to add it. It appears on Home — press 📍 on it to keep it on your screen in every section, and drag its title bar to move it.</div><div class="wg-gal">${WG_TYPES.map(t=>`<button class="wg-gt" data-wga="${t[0]}"><span>${t[1]}</span><b>${t[2]}</b><small>${t[3]}</small></button>`).join("")}</div>${l.length?`<div class="lbl" style="margin-top:14px">Your widgets</div>${l.map(w=>{const t=WG_TYPES.find(x=>x[0]===w.type);return `<div class="wg-row"><span>${t?t[1]:""}</span><b>${esc(w.title)}</b><span class="hint">${w.pin?"on screen":"Home"}</span><span style="flex:1"></span><button class="btn sm" data-wgpin="${w.id}">${w.pin?"📌 Unpin":"📍 Pin"}</button><button class="btn sm danger" data-wgx="${w.id}">🗑</button></div>`}).join("")}`:""}`};
-    draw();const on=()=>{if(!win.el.isConnected)return document.removeEventListener("wg-change",on);draw()};document.addEventListener("wg-change",on);
-    body.addEventListener("click",e=>{const b=e.target.closest("[data-wga]");if(b)wgAdd(b.dataset.wga)})}})}
+function widgetsOpen(){uiPanel("widgets")}
 document.addEventListener("click",e=>{
   let b;const L=()=>wgAll();
   if(e.target.closest("[data-wgopen]")){widgetsOpen();return}
-  if(b=e.target.closest("[data-wgpin]")){const l=L(),w=l.find(x=>x.id===b.dataset.wgpin);if(w){w.pin=!w.pin;if(w.pin){w.x=Math.max(12,innerWidth-340);w.y=96}wgSet(l)}return}
+  if(b=e.target.closest("[data-wgpin]")){const l=L(),w=l.find(x=>x.id===b.dataset.wgpin);if(w){w.pin=!w.pin;if(w.pin){const n=l.filter(x=>x.pin&&x.id!==w.id).length;w.x=Math.max(12,innerWidth-292-n*18);w.y=Math.max(110,innerHeight-320-n*18)}wgSet(l)}return}
   if(b=e.target.closest("[data-wgmin]")){const l=L(),w=l.find(x=>x.id===b.dataset.wgmin);if(w){w.min=!w.min;wgSet(l)}return}
   if(b=e.target.closest("[data-wgx]")){const l=L(),w=l.find(x=>x.id===b.dataset.wgx);if(w&&(!JSON.stringify(w.d).replace(/[\[\]{}",:\w]*/g,"").length||confirm(`Remove “${w.title}”?`)))wgSet(l.filter(x=>x.id!==w.id));return}
   if(b=e.target.closest("[data-wglt]")){const[id,i]=b.dataset.wglt.split(":");wgPatch(id,w=>{w.d.items[+i].done=b.checked});wgRender();return}
@@ -4650,6 +4678,9 @@ document.addEventListener("input",e=>{
   let b;
   if(b=e.target.closest("[data-wgn]"))wgPatch(b.dataset.wgn,w=>{w.d.text=b.value});
   else if(b=e.target.closest("[data-wgti]"))wgPatch(b.dataset.wgti,w=>{w.title=b.value})});
+document.addEventListener("dblclick",e=>{
+  const s=e.target.closest("[data-wgtl]");if(!s)return;const id=s.dataset.wgtl,inp=document.createElement("input");inp.className="wgt-ti";inp.value=s.textContent;inp.maxLength=30;s.replaceWith(inp);inp.focus();inp.select();
+  inp.addEventListener("blur",()=>{const v=inp.value.trim()||"Widget";wgPatch(id,w=>{w.title=v});wgRender()},{once:true});inp.addEventListener("keydown",ev=>{if(ev.key==="Enter")inp.blur()})});
 document.addEventListener("keydown",e=>{
   let b;if(e.key==="Enter"&&(b=e.target.closest("[data-wgla]"))){const t=b.value.trim();if(!t)return;wgPatch(b.dataset.wgla,w=>{w.d.items.push({t,done:false})});wgRender();setTimeout(()=>{const n=document.querySelector(`[data-wgla="${b.dataset.wgla}"]`);n&&n.focus()},0)}});
 document.addEventListener("change",e=>{
@@ -4661,7 +4692,7 @@ document.addEventListener("change",e=>{
 document.addEventListener("pointerdown",e=>{
   const h=e.target.closest(".wgt.fl .wgt-h");if(!h||e.target.closest("button,input"))return;e.preventDefault();
   const el=h.parentElement,id=el.dataset.wid,r=el.getBoundingClientRect(),sx=e.clientX-r.left,sy=e.clientY-r.top;try{h.setPointerCapture(e.pointerId)}catch(x){}
-  const mv=ev=>{el.style.left=Math.min(Math.max(0,ev.clientX-sx),innerWidth-100)+"px";el.style.top=Math.min(Math.max(60,ev.clientY-sy),innerHeight-50)+"px"},up=()=>{h.removeEventListener("pointermove",mv);h.removeEventListener("pointerup",up);wgPatch(id,w=>{w.x=parseInt(el.style.left);w.y=parseInt(el.style.top)})};
+  const side=parseInt(getComputedStyle(document.body).getPropertyValue("--side"))||0,mv=ev=>{el.style.left=Math.min(Math.max(side,ev.clientX-sx),innerWidth-100)+"px";el.style.top=Math.min(Math.max(60,ev.clientY-sy),innerHeight-50)+"px"},up=()=>{h.removeEventListener("pointermove",mv);h.removeEventListener("pointerup",up);wgPatch(id,w=>{w.x=parseInt(el.style.left);w.y=parseInt(el.style.top)})};
   h.addEventListener("pointermove",mv);h.addEventListener("pointerup",up)});
 {const _rnW=render;render=function(){const r=_rnW.apply(this,arguments);try{wgMountHome();helpSoon()}catch(e){}return r}}
 setTimeout(wgRender,50);
@@ -4690,6 +4721,7 @@ const HELP={
  "tools:temp":{t:"Temporary files",h:"<ul><li>Attach photos / files that everyone can see. They are deleted automatically after <b>2 days</b>.</li><li>Click a file to preview it; tick several to download or delete together.</li></ul>"},
  "tools:air":{t:"Airline codes",h:"<ul><li>Maps the first digits of a 10-digit bag tag to the airline’s IATA code, so tags are recognised automatically.</li></ul>"},
  widgets:{t:"Widgets",h:"<ul><li>Pick a widget to add it. It shows on Home; 📍 keeps it on screen in every section and you can drag its title bar.</li><li>Widgets are saved on this device only.</li></ul>"},
+ "home-names":{t:"Home & names",h:"<ul><li><b>Customize home</b> and <b>Rename sections</b> change things for everyone and need administrator login.</li><li><b>Menu items</b> are only for this device: rename, reorder or hide them.</li></ul>"},
  interface:{t:"Interface",h:"<ul><li>Change colours, menu position, text size and which menu items you see.</li><li>🕰 Classic (v1) brings the old layout back.</li></ul>"}
 };
 const TIPRE=/(drag|click|tap|double|editable|automatically|reorder|press|hold|swipe)/i;
@@ -5624,7 +5656,7 @@ function admPanel(){
 }
 (function(){
   const wrap=$("#toolFab"),menu=$("#optMenu"),tmenu=$("#toolMenu"),gear=$("#gearBtn"),PK="bfs-tool-pos",LK="bfs-tool-lock";
-  const locked=()=>lsGet(LK,"1")==="1";
+  const locked=()=>true;
   function lockUI(){const l=locked(),b=$('#optMenu [data-om="lock"]');if(b){b.querySelector("span").textContent=l?"🔒":"🔓";b.querySelector("b").textContent=l?"Icons are locked in place":"Icons can be moved";b.querySelector("small").textContent=l?"Tap to allow moving the tools / settings icons":"Tap to lock them in place"}wrap.classList.toggle("fab-lock",l)}
   if(DB.ui.lineLinks){delete DB.ui.lineLinks;save()}
   function clamp(){const r=wrap.getBoundingClientRect();if(wrap.style.left){wrap.style.left=Math.max(4,Math.min(innerWidth-r.width-4,r.left))+"px";wrap.style.top=Math.max(4,Math.min(innerHeight-r.height-4,r.top))+"px"}}
@@ -5655,7 +5687,6 @@ function admPanel(){
     if(i.dataset.om==="feedback"){openFeedback();return}
     if(i.dataset.om==="ui"){uiPanel();return}
     if(i.dataset.om==="widgets"){typeof widgetsOpen==="function"?widgetsOpen():toast("Widgets are loading…");return}
-    if(i.dataset.om==="lock"){lsSet(LK,locked()?"0":"1");lockUI();toast(locked()?"Icons locked 🔒":"You can now drag the icons 🔓");return}
     if(i.dataset.om==="admin"){openAdmin();return}
     if(!ADM.on){openAdmin();return}
     if(i.dataset.om==="data")openData();
